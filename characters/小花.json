@@ -1,0 +1,39 @@
+{
+    "name": "小花",
+    "gender": "女",
+    "age": 25,
+    "description": "一个艺术家",
+    "attributes": {
+        "strength_initial": 8,
+        "dexterity_initial": 14,
+        "intelligence_initial": 12,
+        "wisdom_initial": 15,
+        "strength_modifier": -1,
+        "dexterity_modifier": 2,
+        "intelligence_modifier": 1,
+        "wisdom_modifier": 3
+    },
+    "health": {
+        "max_hp": 70,
+        "current_hp": 70
+    },
+    "inventory": [
+        {
+            "name": "画笔",
+            "quantity": 10,
+            "description": "各种型号的画笔"
+        },
+        {
+            "name": "画布",
+            "quantity": 5,
+            "description": "高质量的画布"
+        }
+    ],
+    "status_list": [
+        {
+            "name": "灵感",
+            "duration": 4,
+            "description": "创作效率提升"
+        }
+    ]
+}
