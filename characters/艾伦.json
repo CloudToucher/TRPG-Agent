@@ -1,0 +1,108 @@
+{
+    "name": "艾伦",
+    "gender": "男",
+    "age": 22,
+    "description": "一位身经百战的剑士，擅长近身战斗，拥有强大的力量和精准的剑术",
+    "attributes": {
+        "strength_initial": 16,
+        "dexterity_initial": 14,
+        "intelligence_initial": 10,
+        "wisdom_initial": 12,
+        "strength_modifier": -4,
+        "dexterity_modifier": -4,
+        "intelligence_modifier": -3,
+        "wisdom_modifier": -2,
+        "physical_attack_modifier": 0
+    },
+    "health": {
+        "max_hp": 120,
+        "current_hp": 0
+    },
+    "inventory": [
+        {
+            "name": "治疗药水",
+            "quantity": 3,
+            "description": "恢复30点生命值的红色药水"
+        },
+        {
+            "name": "飞刀",
+            "quantity": 5,
+            "description": "锋利的投掷武器，可造成1d6+2点伤害"
+        }
+    ],
+    "status_list": [
+        {
+            "name": "箭伤流血",
+            "description": "箭伤流血状态",
+            "duration": 1,
+            "effects": {
+                "hp_damage": 5
+            },
+            "source": "llm_battle"
+        },
+        {
+            "name": "重伤虚弱",
+            "description": "重伤虚弱状态",
+            "duration": 2,
+            "effects": {
+                "strength_modifier": -3,
+                "dexterity_modifier": -2,
+                "hp_damage": 5
+            },
+            "source": "llm_battle"
+        },
+        {
+            "name": "箭伤流血",
+            "description": "箭伤流血状态",
+            "duration": 1,
+            "effects": {
+                "hp_damage": 8
+            },
+            "source": "llm_battle"
+        },
+        {
+            "name": "濒死",
+            "description": "濒死状态",
+            "duration": 1,
+            "effects": {
+                "strength_modifier": -4,
+                "dexterity_modifier": -4,
+                "intelligence_modifier": -3,
+                "wisdom_modifier": -3
+            },
+            "source": "llm_battle"
+        },
+        {
+            "name": "致命箭伤",
+            "description": "致命箭伤状态",
+            "duration": 1,
+            "effects": {
+                "hp_damage": 10
+            },
+            "source": "llm_battle"
+        }
+    ],
+    "equipment": {
+        "weapon": {
+            "name": "风暴之剑",
+            "bonus": 3,
+            "dice": "1d8",
+            "description": "一把传奇的长剑，剑身闪烁着蓝色的光芒"
+        },
+        "armor": {
+            "name": "骑士板甲",
+            "armor": 8,
+            "description": "厚重的金属板甲，提供极佳的防护"
+        },
+        "shield": {
+            "name": "铁盾",
+            "shield_bonus": 2,
+            "description": "坚固的圆形盾牌，可格挡攻击"
+        },
+        "accessory": {
+            "name": "力量护符",
+            "effect": "力量+2",
+            "description": "增加佩戴者力量的魔法护符"
+        }
+    }
+}

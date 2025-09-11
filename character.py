@@ -2,10 +2,10 @@ import json
 import os
 
 class Character:
-    def __init__(self, name, gender, age, description, 
+    def __init__(self, name, gender, age, description,
                  strength_initial, dexterity_initial, intelligence_initial, wisdom_initial,
                  strength_modifier=0, dexterity_modifier=0, intelligence_modifier=0, wisdom_modifier=0,
-                 max_hp=100, current_hp=None, inventory=None, status_list=None):
+                 physical_attack_modifier=0, max_hp=100, current_hp=None, inventory=None, status_list=None):
         # 基本信息
         self.name = name
         self.gender = gender
@@ -22,6 +22,7 @@ class Character:
         self.dexterity_modifier = dexterity_modifier
         self.intelligence_modifier = intelligence_modifier
         self.wisdom_modifier = wisdom_modifier
+        self.physical_attack_modifier = physical_attack_modifier
         
         # 生命值
         self.max_hp = max_hp
@@ -33,10 +34,10 @@ class Character:
         
         # 装备
         self.equipment = {
-            "weapon": None,  # 武器: {"name": "长剑", "damage": "1d8", "bonus": 2, "description": "一把锋利的长剑"}
-            "armor": None,   # 盔甲: {"name": "皮甲", "defense": 3, "description": "一件轻便的皮甲"}
-            "shield": None,  # 盾牌: {"name": "木盾", "defense": 1, "description": "一个简单的木盾"}
-            "accessory": None  # 饰品: {"name": "护符", "effect": "提高感知+1", "description": "一个神秘的护符"}
+            "weapon": None,  # 武器: {"name": "长剑", "bonus": 3, "dice": "1d8", "description": "一把锋利的长剑"}
+            "armor": None,   # 盔甲: {"name": "皮甲", "armor": 4, "description": "一件轻便的皮甲"}
+            "shield": None,  # 盾牌: {"name": "铁盾", "shield_bonus": 2, "description": "一个简单的木盾"}
+            "accessory": None  # 饰品: {"name": "护符", "effect": "力量+2", "description": "一个神秘的护符"}
         }
     
     def get_character_status(self):
@@ -56,6 +57,8 @@ class Character:
         attr_str += f"敏捷: {dexterity} (初始{self.dexterity_initial} 修正{self.dexterity_modifier}), "
         attr_str += f"智力: {intelligence} (初始{self.intelligence_initial} 修正{self.intelligence_modifier}), "
         attr_str += f"感知: {wisdom} (初始{self.wisdom_initial} 修正{self.wisdom_modifier})"
+        if self.physical_attack_modifier != 0:
+            attr_str += f"\n物理攻击修正: {self.physical_attack_modifier}"
         
         # 格式化生命值字符串
         hp_str = f"生命值: {self.current_hp}/{self.max_hp}"
@@ -235,16 +238,16 @@ class Character:
         defense = 0
         # 计算盔甲防御
         if self.equipment["armor"]:
-            defense += self.equipment["armor"].get("defense", 0)
+            defense += self.equipment["armor"].get("armor", 0)
         # 计算盾牌防御
         if self.equipment["shield"]:
-            defense += self.equipment["shield"].get("defense", 0)
+            defense += self.equipment["shield"].get("shield_bonus", 0)
         return defense
     
     def get_weapon_damage(self):
-        """获取武器伤害公式"""
+        """获取武器骰子伤害"""
         if self.equipment["weapon"]:
-            return self.equipment["weapon"].get("damage", "1d4")
+            return self.equipment["weapon"].get("dice", "1d4")
         return "1d4"  # 默认徒手伤害
     
     def get_attack_bonus(self):
@@ -273,6 +276,7 @@ class Character:
                 "dexterity_modifier": self.dexterity_modifier,
                 "intelligence_modifier": self.intelligence_modifier,
                 "wisdom_modifier": self.wisdom_modifier,
+                "physical_attack_modifier": self.physical_attack_modifier,
             },
             "health": {
                 "max_hp": self.max_hp,
@@ -286,27 +290,53 @@ class Character:
     @classmethod
     def from_dict(cls, data):
         """从字典创建角色对象"""
-        character = cls(
-            name=data["name"],
-            gender=data["gender"],
-            age=data["age"],
-            description=data["description"],
-            strength_initial=data["attributes"]["strength_initial"],
-            dexterity_initial=data["attributes"]["dexterity_initial"],
-            intelligence_initial=data["attributes"]["intelligence_initial"],
-            wisdom_initial=data["attributes"]["wisdom_initial"],
-            strength_modifier=data["attributes"]["strength_modifier"],
-            dexterity_modifier=data["attributes"]["dexterity_modifier"],
-            intelligence_modifier=data["attributes"]["intelligence_modifier"],
-            wisdom_modifier=data["attributes"]["wisdom_modifier"],
-            max_hp=data["health"]["max_hp"],
-            current_hp=data["health"]["current_hp"],
-            inventory=data["inventory"],
-            status_list=data["status_list"]
-        )
-        
-        # 加载装备数据（如果有）
-        if "equipment" in data:
-            character.equipment = data["equipment"]
-        
-        return character
+        try:
+            # 验证必需的字段
+            required_fields = ["name", "gender", "age", "description", "attributes", "health"]
+            for field in required_fields:
+                if field not in data:
+                    raise ValueError(f"缺少必需字段: {field}")
+
+            # 验证属性字段
+            attr_fields = ["strength_initial", "dexterity_initial", "intelligence_initial", "wisdom_initial",
+                          "strength_modifier", "dexterity_modifier", "intelligence_modifier", "wisdom_modifier"]
+            for field in attr_fields:
+                if field not in data["attributes"]:
+                    raise ValueError(f"缺少属性字段: {field}")
+
+            character = cls(
+                name=data["name"],
+                gender=data["gender"],
+                age=data["age"],
+                description=data["description"],
+                strength_initial=data["attributes"]["strength_initial"],
+                dexterity_initial=data["attributes"]["dexterity_initial"],
+                intelligence_initial=data["attributes"]["intelligence_initial"],
+                wisdom_initial=data["attributes"]["wisdom_initial"],
+                strength_modifier=data["attributes"]["strength_modifier"],
+                dexterity_modifier=data["attributes"]["dexterity_modifier"],
+                intelligence_modifier=data["attributes"]["intelligence_modifier"],
+                wisdom_modifier=data["attributes"]["wisdom_modifier"],
+                physical_attack_modifier=data["attributes"].get("physical_attack_modifier", 0),
+                max_hp=data["health"]["max_hp"],
+                current_hp=data["health"]["current_hp"],
+                inventory=data.get("inventory", []),
+                status_list=data.get("status_list", [])
+            )
+
+            # 加载装备数据（如果有）
+            if "equipment" in data:
+                if isinstance(data["equipment"], dict):
+                    character.equipment = data["equipment"]
+                else:
+                    print(f"警告：装备数据格式不正确，使用默认装备")
+                    # 使用默认装备
+
+            print(f"成功创建角色对象: {character.name}")
+            return character
+
+        except Exception as e:
+            print(f"创建角色对象时出错: {e}")
+            import traceback
+            traceback.print_exc()
+            return None
