@@ -1,0 +1,123 @@
+{
+  "event": {
+    "id": "npc-71a4fb05113146f6b64b5d1d5e10e97e",
+    "expected_revision": 32,
+    "actor": "感染者10",
+    "reason": "已声明 NPC 行为规则自动执行一个动作",
+    "narration": "感染者10 · 尝试移动，实际前进 3 格",
+    "action": "move",
+    "destination": [
+      7,
+      5
+    ]
+  },
+  "receipt": {
+    "id": "npc-71a4fb05113146f6b64b5d1d5e10e97e",
+    "signature": "3c327f323f95892097e9224bcf5172e4d0703be46f845ae8e9e44b5165663f48",
+    "status": "written",
+    "at": "2026-11-07T23:54:55+08:00",
+    "action": "move",
+    "narration": "感染者10 · 尝试移动，实际前进 3 格",
+    "rolls": [
+      {
+        "expr_raw": "1d8 | 感染者10 进入火区灼伤",
+        "expr_resolved": "(1)d8 = 1d8",
+        "label": "感染者10 进入火区灼伤",
+        "dice_count": 1,
+        "rolls": [
+          3
+        ],
+        "explodes": [],
+        "all_rolls": [
+          3
+        ],
+        "total": 3,
+        "breakdown": "3=3",
+        "crits_count": 0,
+        "fumbles_count": 0,
+        "is_crit": false,
+        "is_fumble": false,
+        "dn": null,
+        "check_result": null,
+        "pool_remaining": null,
+        "warning": null,
+        "source": "local_formula_d8",
+        "evaluated_total": 3,
+        "policy": "sum"
+      }
+    ],
+    "details": [
+      {
+        "entity": "感染者10",
+        "field": "hp",
+        "old": 17,
+        "new": 14,
+        "max": 17
+      },
+      {
+        "environment_hits": [
+          {
+            "target": "感染者10",
+            "target_name": "感染者10",
+            "damage": 3,
+            "effect": "fire",
+            "phase": "enter",
+            "position": [
+              7,
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "actor": "感染者10",
+        "path": [
+          [
+            7,
+            2
+          ],
+          [
+            7,
+            3
+          ],
+          [
+            7,
+            4
+          ],
+          [
+            7,
+            5
+          ]
+        ],
+        "cost": 3,
+        "costs": [
+          "sub"
+        ],
+        "intended_destination": [
+          7,
+          5
+        ],
+        "stopped": "",
+        "intended_path": [
+          [
+            7,
+            2
+          ],
+          [
+            7,
+            3
+          ],
+          [
+            7,
+            4
+          ],
+          [
+            7,
+            5
+          ]
+        ],
+        "expected_cost": 3
+      }
+    ]
+  }
+}

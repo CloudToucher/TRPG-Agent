@@ -1,0 +1,16 @@
+{
+  "id": "0c84a4bf-9502-4f2d-88ad-5b18a9502ce7",
+  "kind": "free",
+  "text": "隔离验证：敌人阶段暂停，询问后继续。",
+  "payload": {},
+  "card_revision": "1ad4efcf5ee729691e0197f1a34d8e93817700e0bde4b90f5a310b711b7eeb2e",
+  "combat_id": "browser-start-0001",
+  "turn": 2,
+  "viewer": "验证角色",
+  "status": "written",
+  "signature": "7970fb6c6de340cd723815439b53fa05e46c40d74827603096ef9600b75da3b0",
+  "created_at": "2026-11-04T22:12:18+08:00",
+  "submitted_revision": 9,
+  "reply": "【隔离验证】reply 已由本地 DM 裁决。",
+  "event_id": "qa-0bfe01bea3d7488e8acc7128061e9fe1"
+}

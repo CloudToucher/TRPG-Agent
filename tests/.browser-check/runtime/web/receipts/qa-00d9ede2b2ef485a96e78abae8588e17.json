@@ -1,0 +1,137 @@
+{
+  "event": {
+    "id": "qa-00d9ede2b2ef485a96e78abae8588e17",
+    "expected_revision": 7,
+    "action": "attack",
+    "reason": "隔离浏览器验收；不影响正式剧情",
+    "narration": "【隔离验证】attack 已由本地 DM 裁决。",
+    "actor": "验证角色",
+    "request_id": "a6094914-a0da-4bc0-94e2-5273224bbed8",
+    "target": "村民感染者F",
+    "kind": "pistol",
+    "defense": "tank",
+    "burst": false,
+    "aim": false
+  },
+  "receipt": {
+    "id": "qa-00d9ede2b2ef485a96e78abae8588e17",
+    "signature": "02949bd58da5ca2329cacecf12278357761c3ac454c89f1054518d71903f74fc",
+    "status": "written",
+    "at": "2026-11-04T22:12:08+08:00",
+    "action": "attack",
+    "narration": "【隔离验证】attack 已由本地 DM 裁决。",
+    "rolls": [
+      {
+        "expr_raw": "5d8 | 验证角色→村民感染者F 命中",
+        "expr_resolved": "(5)d8 = 5d8",
+        "label": "验证角色→村民感染者F 命中",
+        "dice_count": 5,
+        "rolls": [
+          1,
+          3,
+          2,
+          3,
+          7
+        ],
+        "explodes": [],
+        "all_rolls": [
+          1,
+          3,
+          2,
+          3,
+          7
+        ],
+        "total": 16,
+        "breakdown": "1+3+2+3+7=16",
+        "crits_count": 0,
+        "fumbles_count": 1,
+        "is_crit": false,
+        "is_fumble": false,
+        "dn": null,
+        "check_result": null,
+        "pool_remaining": null,
+        "warning": null,
+        "source": "local_formula_d8",
+        "evaluated_total": 16,
+        "policy": "sum"
+      },
+      {
+        "expr_raw": "8d8 | 验证角色→村民感染者F 伤害",
+        "expr_resolved": "(8)d8 = 8d8",
+        "label": "验证角色→村民感染者F 伤害",
+        "dice_count": 8,
+        "rolls": [
+          7,
+          6,
+          2,
+          5,
+          2,
+          8,
+          4,
+          3
+        ],
+        "explodes": [
+          {
+            "index": 5,
+            "trigger": 8,
+            "bonus_roll": 5
+          }
+        ],
+        "all_rolls": [
+          7,
+          6,
+          2,
+          5,
+          2,
+          8,
+          4,
+          3,
+          5
+        ],
+        "total": 42,
+        "breakdown": "7+6+2+5+2+8+4+3+5(追骰)=42",
+        "crits_count": 1,
+        "fumbles_count": 0,
+        "is_crit": false,
+        "is_fumble": false,
+        "dn": null,
+        "check_result": null,
+        "pool_remaining": null,
+        "warning": null,
+        "source": "local_formula_d8",
+        "evaluated_total": 42,
+        "policy": "sum"
+      }
+    ],
+    "details": [
+      {
+        "entity": "验证角色",
+        "field": "equipment.ammo.current_mag",
+        "old": 3,
+        "new": 2,
+        "max": null
+      },
+      {
+        "entity": "村民感染者F",
+        "field": "hp",
+        "old": 13,
+        "new": -29,
+        "max": 13
+      },
+      {
+        "hit": true,
+        "damage": 42,
+        "attack": 16,
+        "defense": 3.0,
+        "geometry": {
+          "distance": 3,
+          "cover": 1,
+          "range_penalty": 0,
+          "high": false,
+          "rubble_dn": 0,
+          "surround_positions": 0
+        }
+      }
+    ]
+  }
+}

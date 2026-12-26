@@ -1,0 +1,41 @@
+{
+  "event": {
+    "id": "54baa4ac-2e25-47c3-8ff6-b460c7e248c2",
+    "expected_revision": 2,
+    "action": "move",
+    "actor": "验证角色",
+    "_input_signature": "9b9f43b1e082a1f70ea8287198a6883082af6f1f29cf6cf89303530d0399a65f",
+    "reason": "网页玩家操作；按已实现规则执行",
+    "narration": "验证角色 · move",
+    "destination": [
+      2,
+      2
+    ]
+  },
+  "receipt": {
+    "id": "54baa4ac-2e25-47c3-8ff6-b460c7e248c2",
+    "signature": "a11e4fe46195f9f7d8a3f783c28ab67412d98f23e4b5700bdcab0bc636538b2d",
+    "status": "written",
+    "at": "2026-11-04T22:50:34+08:00",
+    "action": "move",
+    "narration": "验证角色 · move",
+    "rolls": [],
+    "details": [
+      {
+        "actor": "验证角色",
+        "path": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        "cost": 1
+      }
+    ],
+    "input_signature": "9b9f43b1e082a1f70ea8287198a6883082af6f1f29cf6cf89303530d0399a65f"
+  }
+}

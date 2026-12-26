@@ -1,0 +1,19 @@
+{
+  "event": {
+    "id": "fire-map-expand-20261107",
+    "expected_revision": 27,
+    "action": "sync",
+    "reason": "用户要求扩大实战地图；保留正在进行的战局和既有火区",
+    "narration": "窄道后方接着一片院落，侧面的装卸区留出了转移空间。"
+  },
+  "receipt": {
+    "id": "fire-map-expand-20261107",
+    "signature": "bf968800364d745f0701cc9035e96cc20ec1729b3f2ff62016a1f270c475200c",
+    "status": "written",
+    "at": "2026-11-07T23:30:24+08:00",
+    "action": "sync",
+    "narration": "窄道后方接着一片院落，侧面的装卸区留出了转移空间。",
+    "rolls": [],
+    "details": []
+  }
+}

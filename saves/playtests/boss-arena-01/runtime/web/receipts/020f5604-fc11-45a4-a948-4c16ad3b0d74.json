@@ -1,0 +1,22 @@
+{
+  "event": {
+    "id": "020f5604-fc11-45a4-a948-4c16ad3b0d74",
+    "expected_revision": 3,
+    "action": "game_guard",
+    "actor": "凛",
+    "_input_signature": "b7604436f02393e65469a61f557bca26b64a74667c30ce5a5f71107f5e7b8b25",
+    "reason": "网页玩家操作；按已实现规则执行",
+    "narration": "凛 · 防御姿态；到下回合开始前闪避 +2d8"
+  },
+  "receipt": {
+    "id": "020f5604-fc11-45a4-a948-4c16ad3b0d74",
+    "signature": "c5bd3a7c04974e201b96beb48f194d86ce3986a1a6ef7accc5d92ea78cb82090",
+    "status": "written",
+    "at": "2026-11-10T20:05:38+08:00",
+    "action": "game_guard",
+    "narration": "凛 · 防御姿态；到下回合开始前闪避 +2d8",
+    "rolls": [],
+    "details": [],
+    "input_signature": "b7604436f02393e65469a61f557bca26b64a74667c30ce5a5f71107f5e7b8b25"
+  }
+}

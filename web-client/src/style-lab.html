@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#ffffff" />
+    <title>破碎向量 · 白石雕塑打样</title>
+    <link rel="icon" type="image/svg+xml" href="/public/favicon.svg" />
+    <style>
+      /* 打样页自带样式：不引用、不修改正式战场的 tactics.css。白灰黑 + 一点橙，卡片感。 */
+      :root{--ink:#242629;--muted:#6d7276;--line:#d9dcde;--soft:#eef0f1;--paper:#f7f7f5;--orange:#e8642c;--cyan:#2aa9bd;--ochre:#a8432b;
+        --sans:'Segoe UI','Microsoft YaHei','Noto Sans CJK SC',sans-serif;--mono:ui-monospace,Consolas,'Cascadia Mono',monospace}
+      *{box-sizing:border-box}
+      html,body{margin:0;min-height:100%;background:var(--paper);color:var(--ink);font-family:var(--sans)}
+      #gl{position:fixed;inset:0;width:100vw;height:100vh;z-index:0;display:block;pointer-events:none}
+      main{position:relative;z-index:1}
+      .top{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:18px;padding:12px 28px;background:#fff;border-bottom:1px solid var(--line)}
+      .top b{font-size:15px;letter-spacing:4px}
+      .top span{font-size:12px;color:var(--muted)}
+      .top nav{margin-left:auto;display:flex;gap:6px}
+      .top nav a{font-size:12px;color:var(--ink);text-decoration:none;padding:6px 11px;border:1px solid var(--line);background:#fff}
+      .top nav a:hover{border-color:var(--orange);color:var(--orange)}
+      .intro{padding:22px 28px 4px;display:flex;gap:28px;align-items:flex-end;flex-wrap:wrap;background:var(--paper)}
+      .intro h1{margin:0;font-size:22px;font-weight:600;letter-spacing:2px}
+      .intro p{margin:8px 0 0;font-size:12.5px;line-height:1.75;color:var(--muted);max-width:780px}
+      .swatches{display:flex;gap:12px;flex-wrap:wrap;font-size:11.5px;color:var(--muted)}
+      .swatches i{display:inline-block;width:12px;height:12px;margin-right:5px;vertical-align:-2px;border:1px solid #0002}
+      section{padding:20px 28px 6px}
+      section>h2{margin:0;display:flex;align-items:baseline;gap:12px;font-size:16px;font-weight:600;letter-spacing:2px;background:var(--paper)}
+      section>h2 small{font-size:12px;font-weight:400;letter-spacing:0;color:var(--muted)}
+      .cards{display:grid;gap:16px;margin-top:14px;grid-template-columns:repeat(auto-fill,minmax(460px,1fr))}
+      .cards.wide{grid-template-columns:repeat(auto-fill,minmax(680px,1fr))}
+      .cards.single{grid-template-columns:1fr}
+      .card{display:flex;flex-direction:column;border:1px solid var(--line);box-shadow:0 1px 2px #1d262a0d,0 10px 28px #1d262a0d;overflow:hidden}
+      .card header{display:flex;align-items:center;gap:10px;padding:9px 12px;background:#fff;border-bottom:1px solid var(--line)}
+      .card header code{font:600 11px/1 var(--mono);letter-spacing:1px;color:#fff;background:var(--ink);padding:5px 8px}
+      .card header b{font-size:14px;letter-spacing:1px}
+      .card header .tools{margin-left:auto;display:flex;gap:4px}
+      button,select{font:inherit;font-size:12px;color:var(--ink);background:#fff;border:1px solid var(--line);cursor:pointer}
+      button:hover,select:hover{border-color:var(--orange)}
+      .tools button{width:26px;height:26px;padding:0}
+      .view{position:relative;height:380px;cursor:grab;touch-action:none;background:transparent}
+      .view:active{cursor:grabbing}
+      .cards.wide .view{height:430px}
+      .cards.single .view{height:min(80vh,860px)}
+      .labels{position:absolute;inset:0;overflow:hidden;pointer-events:none}
+      .tag{position:absolute;transform:translate(-50%,-100%);white-space:nowrap;font-size:11px;line-height:1;padding:4px 7px;background:#fffffff2;border:1px solid var(--line);color:var(--ink)}
+      .tag.party{border-left:3px solid var(--cyan)}.tag.enemy{border-left:3px solid var(--ochre)}.tag.neutral{border-left:3px solid #6b7074}
+      .tag.state{border-bottom:2px solid var(--orange)}
+      .card footer{display:flex;gap:12px;align-items:center;flex-wrap:wrap;padding:9px 12px 10px;background:#fff;border-top:1px solid var(--line);font-size:12px;line-height:1.65;color:var(--muted)}
+      .card footer p{margin:0;flex:1;min-width:260px}
+      .card footer select{padding:4px 6px;max-width:210px}
+      body.only .intro,body.only section>h2,body.only .top nav{display:none}
+      body.only section{padding:10px}
+      body.only .cards{margin:0;grid-template-columns:1fr}
+      body.only .view{height:calc(100vh - 50px - 20px - 46px - 48px)!important}
+      #fail{position:fixed;inset:70px 28px auto;z-index:99;padding:16px;background:#fff;border:1px solid var(--ochre);font-size:13px}
+    </style>
+  </head>
+  <body>
+    <canvas id="gl"></canvas>
+    <main>
+      <header class="top"><b>破碎向量</b><span>STYLE LAB · 白石雕塑打样 · 只做展示，不读存档，不改正式战场</span>
+        <nav><a href="#S">S 场景</a><a href="#A">A 地块</a><a href="#T">主题</a><a href="#B">B 棋子</a><a href="#C">C 状态</a><a href="#D">D 合成</a><a href="/">返回战场</a></nav></header>
+      <div class="intro">
+        <div><h1>一次打多种样，挑完再铺开</h1>
+          <p>每张卡片都是实时渲染：左键拖动旋转，滚轮缩放，⌂ 复位。材质只有白 / 灰 / 黑三阶哑光石材（flatShading，无金属、无自发光），几何零曲面；光照是一盏强主光 + 低环境光 + 一点冷轮廓光，PCF 阴影，没有 bloom、没有雾。挑选时直接报键名，例如「A3 + B1 + C2」。</p></div>
+        <div class="swatches"><span><i style="background:#f2f1ec"></i>白</span><span><i style="background:#a9aeaf"></i>灰</span><span><i style="background:#191b1d"></i>黑</span><span><i style="background:#ef6a2c"></i>橙 · 主行动 / 强调</span><span><i style="background:#2aa9bd"></i>青 · 己方 / 可移动</span><span><i style="background:#a8432b"></i>赭红 · 敌方 / 目标</span></div>
+      </div>
+      <section id="S"><h2>S · 展示场景<small>完整地图：地形、布景与微动态合在一起看；布景本身就是棋盘的延伸。卡片底部有“机位”按钮（飞到局部看细节）和标注开关</small></h2><div class="cards single" data-part="S"></div></section>
+      <section id="A"><h2>A · 地块语言<small>同一块 5×5 示例地形：普通地面 / 墙 / 掩体 / 高台 / 碎石 / 崎岖 / 水面 / 黑暗区</small></h2><div class="cards" data-part="A"></div></section>
+      <section id="T"><h2>A · 主题变体<small>如何在地图上呈现特色：地块本身的纹样 + 地图范围之外的构筑</small></h2><div class="cards" data-part="T"></div></section>
+      <section id="B"><h2>B · 棋子语言<small>同一组六枚：持枪者 / 重盾者 / 医者 / 术士 / 四足怪 / Boss 巨躯；底座统一，阵营只看底座色带</small></h2><div class="cards wide" data-part="B"></div></section>
+      <section id="C"><h2>C · 战术状态<small>同一块地上的七种状态：可移动 / 主行动格 / 射程 / 遮挡 / 目标 / 技能范围 / 悬停</small></h2><div class="cards" data-part="C"></div></section>
+      <section id="D"><h2>D · 整体合成<small>13×11 战场 + 8 枚棋子；卡片底部可切换 A / B / C 的任意组合</small></h2><div class="cards single" data-part="D"></div></section>
+      <div style="height:48px"></div>
+    </main>
+    <script type="importmap">{"imports":{"three":"/vendor/three.module.js","three/addons/":"/vendor/"}}</script>
+    <script type="module" src="/src/style-lab.js"></script>
+  </body>
+</html>

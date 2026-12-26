@@ -1,0 +1,21 @@
+{
+  "event": {
+    "id": "npc-7c78bbabff5a41b1a8d504f6ca21be7e",
+    "expected_revision": 70,
+    "actor": "感染者06",
+    "reason": "已声明 NPC 行为规则自动执行一个动作",
+    "narration": "感染者06 结束回合",
+    "action": "end_turn",
+    "durations_resolved": true
+  },
+  "receipt": {
+    "id": "npc-7c78bbabff5a41b1a8d504f6ca21be7e",
+    "signature": "7c4b05ae24cf80d15cb3e6dbac1c690aa6fbbc1f4c99c87bdc3ce9baeba8228e",
+    "status": "written",
+    "at": "2026-11-08T00:19:35+08:00",
+    "action": "end_turn",
+    "narration": "感染者06 结束回合",
+    "rolls": [],
+    "details": []
+  }
+}

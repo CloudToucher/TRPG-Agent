@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#142126" />
+    <meta name="description" content="破碎向量 · 战术地图生成 Demo" />
+    <title>破碎向量 · 战术地图生成 Demo</title>
+    <link rel="icon" type="image/svg+xml" href="/public/favicon.svg" />
+    <link rel="stylesheet" href="/src/tactical-map-demo.css" />
+  </head>
+  <body>
+    <div class="demo-app">
+      <header class="demo-topbar">
+        <div class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></div>
+        <div>
+          <div class="eyebrow">ALABASTER TACTICS / MAP LAB</div>
+          <h1>战术地图生成 Demo</h1>
+        </div>
+        <div class="topbar-note">独立实验场 · 不读取正式存档</div>
+      </header>
+
+      <main class="demo-main">
+        <section class="map-stage" aria-label="地图预览">
+          <div class="stage-head">
+            <div>
+              <div id="scene-kicker" class="scene-kicker">01 / 城市救援</div>
+              <h2 id="scene-title">余风城 · 急救站</h2>
+              <p id="scene-subtitle">大灾变第三日 / 余风城东街</p>
+            </div>
+            <div class="stage-status">
+              <span id="ready-dot" class="status-dot pending"></span>
+              <span id="ready-label">准备渲染</span>
+            </div>
+          </div>
+          <div id="canvas-wrap" class="canvas-wrap">
+            <canvas id="map-canvas" aria-label="可旋转、可缩放的三维战术地图"></canvas>
+            <div id="map-labels" class="map-labels" aria-hidden="true"></div>
+            <div class="canvas-vignette"></div>
+            <div class="canvas-hint">拖动旋转 · Shift / 右键平移 · 滚轮缩放 · 点击格子查看规则</div>
+          </div>
+          <div class="stage-foot">
+            <div class="mode-summary"><span id="mode-label">场景视图</span><span class="separator">/</span><span id="view-label">总览机位</span></div>
+            <div class="stage-foot-actions">
+              <button id="download-shot" class="quiet-button" type="button">下载当前 PNG</button>
+              <button id="copy-json" class="quiet-button" type="button">复制地图 JSON</button>
+            </div>
+          </div>
+        </section>
+
+        <aside class="control-panel" aria-label="地图控制台">
+          <section class="panel-section scenario-section">
+            <div class="section-title-row"><h3>场景样本</h3><span class="mono" id="scenario-count">3 / 3</span></div>
+            <div id="scenario-tabs" class="scenario-tabs"></div>
+          </section>
+
+          <section class="panel-section objective-section">
+            <div class="section-title-row"><h3>当前任务</h3><span class="objective-chip">DEMO</span></div>
+            <p id="scene-description" class="scene-description"></p>
+            <div class="objective-box"><span class="target-mark">◇</span><div><small>目标</small><strong id="objective-text"></strong></div></div>
+          </section>
+
+          <section class="panel-section controls-section">
+            <div class="section-title-row"><h3>观察方式</h3><span class="mono">LOCAL</span></div>
+            <div class="control-row">
+              <span class="control-label">视图</span>
+              <div class="segmented" role="group" aria-label="视图模式">
+                <button data-mode="scene" class="is-active" type="button">场景</button>
+                <button data-mode="tactical" type="button">战术</button>
+              </div>
+            </div>
+            <div class="control-row">
+              <span class="control-label">机位</span>
+              <div class="segmented" role="group" aria-label="相机机位">
+                <button data-view="overview" class="is-active" type="button">总览</button>
+                <button data-view="top" type="button">俯视</button>
+                <button data-view="detail" type="button">重点</button>
+              </div>
+            </div>
+            <div class="seed-row">
+              <label for="seed-input">Seed</label>
+              <input id="seed-input" inputmode="numeric" type="number" step="1" />
+              <button id="regenerate" class="accent-button" type="button">重新生成</button>
+            </div>
+            <p class="microcopy">骨架由场景模板决定，Seed 影响地表细节、碎石、晶簇和局部装饰。</p>
+          </section>
+
+          <section class="panel-section rhythm-section">
+            <div class="section-title-row"><h3>节奏示意</h3><span class="orange-label">未接战斗结算</span></div>
+            <div id="phase-buttons" class="phase-buttons" role="group" aria-label="节奏示意阶段">
+              <button data-phase="0" class="is-active" type="button"><b>01</b><span>准备</span></button>
+              <button data-phase="1" type="button"><b>02</b><span>接近</span></button>
+              <button data-phase="2" type="button"><b>03</b><span>抵达</span></button>
+            </div>
+            <p id="phase-note" class="phase-note"></p>
+          </section>
+
+          <section class="panel-section audit-section">
+            <div class="section-title-row"><h3>生成审计</h3><span id="audit-badge" class="audit-badge pending">检查中</span></div>
+            <div class="audit-grid">
+              <div><small>六边格</small><strong id="audit-cells">—</strong></div>
+              <div><small>可行走</small><strong id="audit-walkable">—</strong></div>
+              <div><small>路线</small><strong id="audit-route">—</strong></div>
+              <div><small>三角面</small><strong id="audit-triangles">—</strong></div>
+            </div>
+            <p id="audit-message" class="audit-message">正在等待首帧。</p>
+          </section>
+
+          <section class="panel-section selected-section">
+            <div class="section-title-row"><h3>格子检查</h3><span id="selected-key" class="mono">未选择</span></div>
+            <div id="selected-empty" class="selected-empty">点击地图中的格子，查看地形、移动规则和局部路径。</div>
+            <div id="selected-detail" class="selected-detail" hidden>
+              <div class="selected-title"><span id="selected-name"></span><span id="selected-terrain"></span></div>
+              <div class="selected-metrics"><span>高度 <b id="selected-height">—</b></span><span>区域 <b id="selected-zone">—</b></span><span>状态 <b id="selected-state">—</b></span></div>
+              <p id="selected-rule"></p>
+            </div>
+          </section>
+
+          <section class="panel-section legend-section">
+            <div class="section-title-row"><h3>图例</h3><span class="mono">RULES</span></div>
+            <div class="legend-grid">
+              <span><i class="legend-swatch ground"></i>平地</span>
+              <span><i class="legend-swatch rough"></i>碎石 / 代价 2</span>
+              <span><i class="legend-swatch high"></i>高台</span>
+              <span><i class="legend-swatch block"></i>阻挡 / 掩体</span>
+              <span><i class="legend-swatch water"></i>深水</span>
+              <span><i class="legend-swatch hazard"></i>预警区</span>
+            </div>
+          </section>
+
+          <section class="panel-section architecture-section">
+            <div class="section-title-row"><h3>边界说明</h3><span class="mono">ISOLATED DEMO</span></div>
+            <ul>
+              <li>地图生成与规则审计独立于正式存档。</li>
+              <li>场景视图负责地点记忆，战术视图负责地形与路线。</li>
+              <li>当前节奏按钮只移动领队棋子，不代表实时战斗或正式回合结算。</li>
+            </ul>
+          </section>
+        </aside>
+      </main>
+
+      <footer class="demo-footer">
+        <span>破碎向量 / 战术地图生成实验</span>
+        <span id="footer-seed" class="mono">seed —</span>
+        <span>地图美化验收页</span>
+      </footer>
+    </div>
+    <script type="module" src="/src/tactical-map-demo.js"></script>
+  </body>
+</html>

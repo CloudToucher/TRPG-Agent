@@ -1,0 +1,23 @@
+{
+  "event": {
+    "id": "npc-082bc89176a8461c867fba9c4440c414",
+    "expected_revision": 17,
+    "actor": "村民感染者G",
+    "reason": "已声明 NPC 行为规则自动执行一个动作",
+    "narration": "村民感染者G 攻击 验证角色，请选择防御",
+    "action": "game_wait_defense",
+    "target": "验证角色",
+    "kind": "melee",
+    "defense": "evade"
+  },
+  "receipt": {
+    "id": "npc-082bc89176a8461c867fba9c4440c414",
+    "signature": "13d8eed3cd35794ba129f5189480504464256039a7a129d79e4c88b8b4ec95cb",
+    "status": "written",
+    "at": "2026-11-04T22:58:14+08:00",
+    "action": "game_wait_defense",
+    "narration": "村民感染者G 攻击 验证角色，请选择防御",
+    "rolls": [],
+    "details": []
+  }
+}

@@ -1,0 +1,1 @@
+{"id": "qa-345f03644bac42f7823ff4d4a9a9aa1f", "expected_revision": 8, "action": "end_turn", "reason": "隔离浏览器验收；不影响正式剧情", "narration": "【隔离验证】end_turn 已由本地 DM 裁决。", "actor": "验证角色"}

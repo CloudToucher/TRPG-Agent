@@ -1,0 +1,21 @@
+{
+  "event": {
+    "id": "npc-fdfcc2775b8c42a1b18e7b70ce2a8c91",
+    "expected_revision": 7,
+    "actor": "黑棘·狙手",
+    "reason": "已声明 NPC 行为规则自动执行一个动作",
+    "narration": "黑棘·狙手 结束回合",
+    "action": "end_turn",
+    "durations_resolved": true
+  },
+  "receipt": {
+    "id": "npc-fdfcc2775b8c42a1b18e7b70ce2a8c91",
+    "signature": "cd8b743daf1f298b5277def4688fbff05dcd1e5a82f29ce9864b9b90445e0922",
+    "status": "written",
+    "at": "2026-11-10T20:05:48+08:00",
+    "action": "end_turn",
+    "narration": "黑棘·狙手 结束回合",
+    "rolls": [],
+    "details": []
+  }
+}

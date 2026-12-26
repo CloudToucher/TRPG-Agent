@@ -1,0 +1,22 @@
+{
+  "event": {
+    "id": "e6b9ff39-3883-47e6-a8a2-47874e5548dc",
+    "expected_revision": 144,
+    "action": "game_guard",
+    "actor": "三军",
+    "_input_signature": "f795ca0d9b66de31e793f1cc68df904965bb8d12dff74ae947fc282deef1b6f0",
+    "reason": "网页玩家操作；按已实现规则执行",
+    "narration": "三军 · 防御姿态；到下回合开始前闪避 +2d8"
+  },
+  "receipt": {
+    "id": "e6b9ff39-3883-47e6-a8a2-47874e5548dc",
+    "signature": "d398d55f75dd304dbf70b3fe427b9af9d7e7e85ead66a7db05c4b24961201691",
+    "status": "written",
+    "at": "2026-11-09T01:57:22+08:00",
+    "action": "game_guard",
+    "narration": "三军 · 防御姿态；到下回合开始前闪避 +2d8",
+    "rolls": [],
+    "details": [],
+    "input_signature": "f795ca0d9b66de31e793f1cc68df904965bb8d12dff74ae947fc282deef1b6f0"
+  }
+}

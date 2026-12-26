@@ -1,0 +1,24 @@
+{
+  "event": {
+    "id": "qa-345f03644bac42f7823ff4d4a9a9aa1f",
+    "expected_revision": 8,
+    "action": "end_turn",
+    "reason": "隔离浏览器验收；不影响正式剧情",
+    "narration": "【隔离验证】end_turn 已由本地 DM 裁决。",
+    "actor": "验证角色"
+  },
+  "receipt": {
+    "id": "qa-345f03644bac42f7823ff4d4a9a9aa1f",
+    "signature": "ba77e16fec2455d90665c282397fbe71976efdc98a8390862ba6d8425090a91e",
+    "status": "written",
+    "at": "2026-11-04T22:12:09+08:00",
+    "action": "end_turn",
+    "narration": "【隔离验证】end_turn 已由本地 DM 裁决。",
+    "rolls": [],
+    "details": [
+      {
+        "note": "下一单位失去行动能力；等待DM advance确认，不会自动跳过"
+      }
+    ]
+  }
+}

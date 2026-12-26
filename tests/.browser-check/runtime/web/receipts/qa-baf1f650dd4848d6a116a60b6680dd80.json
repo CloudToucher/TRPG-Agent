@@ -1,0 +1,39 @@
+{
+  "event": {
+    "id": "qa-baf1f650dd4848d6a116a60b6680dd80",
+    "expected_revision": 13,
+    "action": "move",
+    "reason": "隔离浏览器验收；不影响正式剧情",
+    "narration": "【隔离验证】move 已由本地 DM 裁决。",
+    "actor": "村民感染者G",
+    "destination": [
+      7,
+      4
+    ]
+  },
+  "receipt": {
+    "id": "qa-baf1f650dd4848d6a116a60b6680dd80",
+    "signature": "a07956f8e8af1b9612c44341b685cd3a19509bdacb8aed432d6548c366ab62d3",
+    "status": "written",
+    "at": "2026-11-04T22:13:27+08:00",
+    "action": "move",
+    "narration": "【隔离验证】move 已由本地 DM 裁决。",
+    "rolls": [],
+    "details": [
+      {
+        "cost": 1,
+        "path": [
+          [
+            8,
+            4
+          ],
+          [
+            7,
+            4
+          ]
+        ],
+        "warnings": []
+      }
+    ]
+  }
+}

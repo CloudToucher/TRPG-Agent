@@ -1,0 +1,2 @@
+http://127.0.0.1:50675
+AI DM：在 Claude Code 运行 python tools/web_bridge.py context；网页暂停后直接回原对话。

@@ -1,0 +1,418 @@
+{
+  "event": {
+    "id": "cbe799b7-3cfd-488d-8216-e869d1042dbf",
+    "expected_revision": 5,
+    "action": "game_throw",
+    "actor": "三军",
+    "_input_signature": "7838155fa82b66c73dc25f9040a41db819c85a4b1f1b3edbfae1745bc454d128",
+    "reason": "网页玩家操作；按已实现规则执行",
+    "narration": "三军 · 燃烧瓶碎裂，火焰铺开；8 个目标受初始灼伤",
+    "item_id": "54cae1e5574535d0",
+    "destination": [
+      6,
+      5
+    ],
+    "use_main": false
+  },
+  "receipt": {
+    "id": "cbe799b7-3cfd-488d-8216-e869d1042dbf",
+    "signature": "a2cc097a12b50e46a52d3283da9270238c71fdeb35a1d4d32a7b9ce79ca270b0",
+    "status": "written",
+    "at": "2026-11-07T23:19:31+08:00",
+    "action": "game_throw",
+    "narration": "三军 · 燃烧瓶碎裂，火焰铺开；8 个目标受初始灼伤",
+    "rolls": [
+      {
+        "expr_raw": "3d8 vs DN18 | 三军 投掷 燃烧瓶",
+        "expr_resolved": "(3)d8 = 3d8",
+        "label": "三军 投掷 燃烧瓶",
+        "dice_count": 3,
+        "rolls": [
+          3,
+          5,
+          8
+        ],
+        "explodes": [
+          {
+            "index": 2,
+            "trigger": 8,
+            "bonus_roll": 8
+          },
+          {
+            "index": 2,
+            "trigger": 8,
+            "bonus_roll": 6
+          }
+        ],
+        "all_rolls": [
+          3,
+          5,
+          8,
+          8,
+          6
+        ],
+        "total": 30,
+        "breakdown": "3+5+8+8(追骰)+6(追骰)=30",
+        "crits_count": 2,
+        "fumbles_count": 0,
+        "is_crit": true,
+        "is_fumble": false,
+        "dn": 18,
+        "check_result": "大成功",
+        "pool_remaining": null,
+        "warning": null,
+        "source": "local_formula_d8",
+        "evaluated_total": 30,
+        "policy": "sum"
+      },
+      {
+        "expr_raw": "1d8 | 三军 → 感染者01 爆炸伤害",
+        "expr_resolved": "(1)d8 = 1d8",
+        "label": "三军 → 感染者01 爆炸伤害",
+        "dice_count": 1,
+        "rolls": [
+          3
+        ],
+        "explodes": [],
+        "all_rolls": [
+          3
+        ],
+        "total": 3,
+        "breakdown": "3=3",
+        "crits_count": 0,
+        "fumbles_count": 0,
+        "is_crit": false,
+        "is_fumble": false,
+        "dn": null,
+        "check_result": null,
+        "pool_remaining": null,
+        "warning": null,
+        "source": "local_formula_d8",
+        "evaluated_total": 3,
+        "policy": "sum"
+      },
+      {
+        "expr_raw": "1d8 | 三军 → 感染者02 爆炸伤害",
+        "expr_resolved": "(1)d8 = 1d8",
+        "label": "三军 → 感染者02 爆炸伤害",
+        "dice_count": 1,
+        "rolls": [
+          2
+        ],
+        "explodes": [],
+        "all_rolls": [
+          2
+        ],
+        "total": 2,
+        "breakdown": "2=2",
+        "crits_count": 0,
+        "fumbles_count": 0,
+        "is_crit": false,
+        "is_fumble": false,
+        "dn": null,
+        "check_result": null,
+        "pool_remaining": null,
+        "warning": null,
+        "source": "local_formula_d8",
+        "evaluated_total": 2,
+        "policy": "sum"
+      },
+      {
+        "expr_raw": "1d8 | 三军 → 感染者03 爆炸伤害",
+        "expr_resolved": "(1)d8 = 1d8",
+        "label": "三军 → 感染者03 爆炸伤害",
+        "dice_count": 1,
+        "rolls": [
+          1
+        ],
+        "explodes": [],
+        "all_rolls": [
+          1
+        ],
+        "total": 1,
+        "breakdown": "1=1",
+        "crits_count": 0,
+        "fumbles_count": 1,
+        "is_crit": false,
+        "is_fumble": false,
+        "dn": null,
+        "check_result": null,
+        "pool_remaining": null,
+        "warning": null,
+        "source": "local_formula_d8",
+        "evaluated_total": 1,
+        "policy": "sum"
+      },
+      {
+        "expr_raw": "1d8 | 三军 → 感染者04 爆炸伤害",
+        "expr_resolved": "(1)d8 = 1d8",
+        "label": "三军 → 感染者04 爆炸伤害",
+        "dice_count": 1,
+        "rolls": [
+          7
+        ],
+        "explodes": [],
+        "all_rolls": [
+          7
+        ],
+        "total": 7,
+        "breakdown": "7=7",
+        "crits_count": 0,
+        "fumbles_count": 0,
+        "is_crit": false,
+        "is_fumble": false,
+        "dn": null,
+        "check_result": null,
+        "pool_remaining": null,
+        "warning": null,
+        "source": "local_formula_d8",
+        "evaluated_total": 7,
+        "policy": "sum"
+      },
+      {
+        "expr_raw": "1d8 | 三军 → 感染者05 爆炸伤害",
+        "expr_resolved": "(1)d8 = 1d8",
+        "label": "三军 → 感染者05 爆炸伤害",
+        "dice_count": 1,
+        "rolls": [
+          2
+        ],
+        "explodes": [],
+        "all_rolls": [
+          2
+        ],
+        "total": 2,
+        "breakdown": "2=2",
+        "crits_count": 0,
+        "fumbles_count": 0,
+        "is_crit": false,
+        "is_fumble": false,
+        "dn": null,
+        "check_result": null,
+        "pool_remaining": null,
+        "warning": null,
+        "source": "local_formula_d8",
+        "evaluated_total": 2,
+        "policy": "sum"
+      },
+      {
+        "expr_raw": "1d8 | 三军 → 感染者06 爆炸伤害",
+        "expr_resolved": "(1)d8 = 1d8",
+        "label": "三军 → 感染者06 爆炸伤害",
+        "dice_count": 1,
+        "rolls": [
+          5
+        ],
+        "explodes": [],
+        "all_rolls": [
+          5
+        ],
+        "total": 5,
+        "breakdown": "5=5",
+        "crits_count": 0,
+        "fumbles_count": 0,
+        "is_crit": false,
+        "is_fumble": false,
+        "dn": null,
+        "check_result": null,
+        "pool_remaining": null,
+        "warning": null,
+        "source": "local_formula_d8",
+        "evaluated_total": 5,
+        "policy": "sum"
+      },
+      {
+        "expr_raw": "1d8 | 三军 → 感染者07 爆炸伤害",
+        "expr_resolved": "(1)d8 = 1d8",
+        "label": "三军 → 感染者07 爆炸伤害",
+        "dice_count": 1,
+        "rolls": [
+          3
+        ],
+        "explodes": [],
+        "all_rolls": [
+          3
+        ],
+        "total": 3,
+        "breakdown": "3=3",
+        "crits_count": 0,
+        "fumbles_count": 0,
+        "is_crit": false,
+        "is_fumble": false,
+        "dn": null,
+        "check_result": null,
+        "pool_remaining": null,
+        "warning": null,
+        "source": "local_formula_d8",
+        "evaluated_total": 3,
+        "policy": "sum"
+      },
+      {
+        "expr_raw": "1d8 | 三军 → 感染者08 爆炸伤害",
+        "expr_resolved": "(1)d8 = 1d8",
+        "label": "三军 → 感染者08 爆炸伤害",
+        "dice_count": 1,
+        "rolls": [
+          6
+        ],
+        "explodes": [],
+        "all_rolls": [
+          6
+        ],
+        "total": 6,
+        "breakdown": "6=6",
+        "crits_count": 0,
+        "fumbles_count": 0,
+        "is_crit": false,
+        "is_fumble": false,
+        "dn": null,
+        "check_result": null,
+        "pool_remaining": null,
+        "warning": null,
+        "source": "local_formula_d8",
+        "evaluated_total": 6,
+        "policy": "sum"
+      }
+    ],
+    "details": [
+      {
+        "entity": "感染者01",
+        "field": "hp",
+        "old": 17,
+        "new": 14,
+        "max": 17
+      },
+      {
+        "entity": "感染者02",
+        "field": "hp",
+        "old": 7,
+        "new": 5,
+        "max": 17
+      },
+      {
+        "entity": "感染者03",
+        "field": "hp",
+        "old": 17,
+        "new": 16,
+        "max": 17
+      },
+      {
+        "entity": "感染者04",
+        "field": "hp",
+        "old": 17,
+        "new": 10,
+        "max": 17
+      },
+      {
+        "entity": "感染者05",
+        "field": "hp",
+        "old": 17,
+        "new": 15,
+        "max": 17
+      },
+      {
+        "entity": "感染者06",
+        "field": "hp",
+        "old": 17,
+        "new": 12,
+        "max": 17
+      },
+      {
+        "entity": "感染者07",
+        "field": "hp",
+        "old": 17,
+        "new": 14,
+        "max": 17
+      },
+      {
+        "entity": "感染者08",
+        "field": "hp",
+        "old": 17,
+        "new": 11,
+        "max": 17
+      },
+      {
+        "throwable": "燃烧瓶",
+        "animation": "molotov-impact",
+        "center": [
+          6,
+          5
+        ],
+        "cells": [
+          "6,3",
+          "6,4",
+          "6,5",
+          "6,6",
+          "6,7",
+          "7,3",
+          "7,4",
+          "7,5",
+          "7,6"
+        ],
+        "hits": [
+          {
+            "target": "感染者01",
+            "target_name": "感染者01",
+            "hit": true,
+            "damage": 3,
+            "damage_dice": 1
+          },
+          {
+            "target": "感染者02",
+            "target_name": "感染者02",
+            "hit": true,
+            "damage": 2,
+            "damage_dice": 1
+          },
+          {
+            "target": "感染者03",
+            "target_name": "感染者03",
+            "hit": true,
+            "damage": 1,
+            "damage_dice": 1
+          },
+          {
+            "target": "感染者04",
+            "target_name": "感染者04",
+            "hit": true,
+            "damage": 7,
+            "damage_dice": 1
+          },
+          {
+            "target": "感染者05",
+            "target_name": "感染者05",
+            "hit": true,
+            "damage": 2,
+            "damage_dice": 1
+          },
+          {
+            "target": "感染者06",
+            "target_name": "感染者06",
+            "hit": true,
+            "damage": 5,
+            "damage_dice": 1
+          },
+          {
+            "target": "感染者07",
+            "target_name": "感染者07",
+            "hit": true,
+            "damage": 3,
+            "damage_dice": 1
+          },
+          {
+            "target": "感染者08",
+            "target_name": "感染者08",
+            "hit": true,
+            "damage": 6,
+            "damage_dice": 1
+          }
+        ],
+        "distance": 4,
+        "scatter": null,
+        "duration_rounds": 3,
+        "zone_id": "fire:cbe799b7-3cfd-488d-8216-e869d1042dbf"
+      }
+    ],
+    "input_signature": "7838155fa82b66c73dc25f9040a41db819c85a4b1f1b3edbfae1745bc454d128"
+  }
+}

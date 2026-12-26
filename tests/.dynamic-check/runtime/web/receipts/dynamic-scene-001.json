@@ -1,0 +1,67 @@
+{
+  "event": {
+    "id": "dynamic-scene-001",
+    "expected_revision": 0,
+    "action": "scene",
+    "reason": "isolated test",
+    "narration": "隔离验证 · 当前真实敌人卡副本",
+    "scene": "隔离验证战场",
+    "viewer": "验证角色",
+    "rules": {
+      "untrained": "sum"
+    },
+    "board": {
+      "cols": 9,
+      "rows": 7,
+      "terrain": {
+        "3,0": {
+          "type": "wall"
+        }
+      }
+    },
+    "units": [
+      {
+        "path": "characters/active/验证角色.md",
+        "type": "player",
+        "side": "party",
+        "position": [
+          1,
+          2
+        ]
+      },
+      {
+        "path": "assets/active_enemies/村民感染者F.md",
+        "type": "enemy",
+        "side": "enemy",
+        "position": [
+          5,
+          2
+        ],
+        "disclose": [
+          "hp"
+        ],
+        "group": "villagers"
+      },
+      {
+        "path": "assets/active_enemies/村民感染者G.md",
+        "type": "enemy",
+        "side": "enemy",
+        "position": [
+          6,
+          2
+        ],
+        "group": "villagers"
+      }
+    ]
+  },
+  "receipt": {
+    "id": "dynamic-scene-001",
+    "signature": "7e80c94d7ca7bf345e092de888fb27cb3559e63ed361be517c6a1e5d2bea4ba9",
+    "status": "written",
+    "at": "2026-11-04T22:48:28+08:00",
+    "action": "scene",
+    "narration": "隔离验证 · 当前真实敌人卡副本",
+    "rolls": [],
+    "details": []
+  }
+}

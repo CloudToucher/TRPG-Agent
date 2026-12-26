@@ -1,0 +1,334 @@
+{
+  "event": "440132bf-cd34-4140-9e4a-dcbe603fdf01",
+  "battle": "dynamic-browser-start",
+  "outcome": "defeat",
+  "text": "队伍已失去行动能力。结果已保存，交回当前剧情。",
+  "status": "awaiting_dm_story",
+  "units": {
+    "验证角色": {
+      "id": "验证角色",
+      "name": "验证角色",
+      "controller": "[玩家名]",
+      "role": "[前排/远程/侦查/支援/谈判]",
+      "stats": {
+        "agi": 5,
+        "con": 4,
+        "ep": 20,
+        "ep_max": 20,
+        "hp": -10,
+        "hp_max": 29,
+        "int": 1,
+        "per": 4,
+        "pp": 0,
+        "sp": 4,
+        "sp_max": 4,
+        "str": 4,
+        "wil": 1
+      },
+      "skills": {
+        "block": 1,
+        "construct": 0,
+        "evade": 1,
+        "first_aid": 1,
+        "melee": 2,
+        "shoot": 2
+      },
+      "equipment": {
+        "ammo": {
+          "current_mag": 7,
+          "mag_capacity": 8,
+          "magazines": [
+            2,
+            2
+          ],
+          "spare_mags": 2
+        },
+        "armor": 0,
+        "base_dmg": 3,
+        "weapon": ".45ACP手枪"
+      },
+      "tier": 0,
+      "inventory": [
+        {
+          "name": "瓶装水",
+          "quantity": 2,
+          "weight": "",
+          "note": "",
+          "row": 2903,
+          "item_id": "44bc85155f99eaad"
+        },
+        {
+          "name": "罐头食物",
+          "quantity": 1,
+          "weight": "",
+          "note": "",
+          "row": 2920,
+          "item_id": "86442843e4ecc888"
+        },
+        {
+          "name": "绷带",
+          "quantity": 2,
+          "weight": "",
+          "note": "",
+          "row": 2938,
+          "item_id": "4a985452a474f28e"
+        }
+      ],
+      "load_limit": 20,
+      "equipment_rows": [
+        [
+          "栏位",
+          "武器名",
+          "基础骰数",
+          "特性",
+          "耐久"
+        ],
+        [
+          "主武器",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "栏位",
+          "防具名",
+          "护甲骰数(DM裁量)",
+          "特性",
+          "耐久"
+        ],
+        [
+          "身体",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "status_rows": [
+        [
+          "状态项",
+          "当前"
+        ],
+        [
+          "感染值",
+          "0/10"
+        ],
+        [
+          "饥饿等级",
+          "0/4"
+        ],
+        [
+          "口渴等级",
+          "0/4"
+        ],
+        [
+          "经验值",
+          "0"
+        ],
+        [
+          "等级",
+          "1"
+        ],
+        [
+          "效果名",
+          "来源",
+          "具体效果",
+          "剩余轮数",
+          "结束时"
+        ],
+        [
+          "（无活跃效果）",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "status": [],
+      "item_rules": {},
+      "abilities": [],
+      "behavior": "manual",
+      "combat_rules": {},
+      "revision": "2da33115186e934cbe358f37d37702fb47a105918c6affb9a8d17719f2d509a2",
+      "path": "characters/active/验证角色.md",
+      "type": "player",
+      "side": "party",
+      "position": [
+        2,
+        2
+      ],
+      "disclose": [],
+      "known_info": "",
+      "group": null,
+      "speed": 3,
+      "removed": false,
+      "initiative": 10,
+      "actions": {
+        "main": 0,
+        "sub": 1,
+        "reaction": 1,
+        "movement": 2,
+        "move_started": false
+      }
+    },
+    "村民感染者F": {
+      "id": "村民感染者F",
+      "name": "村民感染者F",
+      "controller": "未标注",
+      "role": "",
+      "stats": {
+        "str": 3,
+        "agi": 2,
+        "con": 3,
+        "per": 2,
+        "int": 1,
+        "wil": 1,
+        "hp": -33,
+        "hp_max": 13,
+        "sp": 0,
+        "sp_max": 0,
+        "ep": 0,
+        "ep_max": 0,
+        "pp": 0
+      },
+      "skills": {
+        "melee": 0,
+        "shoot": 0,
+        "evade": 0,
+        "block": 0
+      },
+      "equipment": {
+        "weapon": "扑击",
+        "base_dmg": 1,
+        "armor": 0
+      },
+      "tier": 1,
+      "inventory": [],
+      "load_limit": 15,
+      "equipment_rows": [],
+      "status_rows": [],
+      "status": [],
+      "item_rules": {},
+      "abilities": [],
+      "behavior": "aggressive_nearest",
+      "combat_rules": {},
+      "revision": "e62802d91283b1b667d9717348913a5a5ff70fa960a3ef6cb044e99a54dc737a",
+      "path": "assets/active_enemies/村民感染者F.md",
+      "type": "enemy",
+      "side": "enemy",
+      "position": [
+        5,
+        2
+      ],
+      "disclose": [
+        "hp"
+      ],
+      "known_info": "",
+      "group": "villagers",
+      "speed": 3,
+      "removed": false,
+      "initiative": 4,
+      "actions": {
+        "main": 0,
+        "sub": 0,
+        "reaction": 0,
+        "movement": 0,
+        "move_started": false
+      }
+    },
+    "村民感染者G": {
+      "id": "村民感染者G",
+      "name": "村民感染者G",
+      "controller": "未标注",
+      "role": "",
+      "stats": {
+        "str": 3,
+        "agi": 2,
+        "con": 3,
+        "per": 2,
+        "int": 1,
+        "wil": 1,
+        "hp": 13,
+        "hp_max": 13,
+        "sp": 0,
+        "sp_max": 0,
+        "ep": 0,
+        "ep_max": 0,
+        "pp": 0
+      },
+      "skills": {
+        "melee": 0,
+        "shoot": 0,
+        "evade": 0,
+        "block": 0
+      },
+      "equipment": {
+        "weapon": "扑击",
+        "base_dmg": 1,
+        "armor": 0
+      },
+      "tier": 1,
+      "inventory": [],
+      "load_limit": 15,
+      "equipment_rows": [],
+      "status_rows": [],
+      "status": [],
+      "item_rules": {},
+      "abilities": [],
+      "behavior": "aggressive_nearest",
+      "combat_rules": {},
+      "revision": "6b4f7323bf9ec3fa64b6f31c71174c7137d161dbf8dd35e8724c30adc58523ac",
+      "path": "assets/active_enemies/村民感染者G.md",
+      "type": "enemy",
+      "side": "enemy",
+      "position": [
+        2,
+        3
+      ],
+      "disclose": [],
+      "known_info": "",
+      "group": "villagers",
+      "speed": 3,
+      "removed": false,
+      "initiative": 4,
+      "actions": {
+        "main": 0,
+        "sub": 1,
+        "reaction": 1,
+        "movement": 3,
+        "move_started": false
+      }
+    }
+  },
+  "requests": [
+    {
+      "id": "8865a831-fd28-4605-a300-1c49694e4036",
+      "kind": "free",
+      "text": "暂停观察：这个想法先记下，不消耗回合。",
+      "payload": {},
+      "card_revision": "1ad4efcf5ee729691e0197f1a34d8e93817700e0bde4b90f5a310b711b7eeb2e",
+      "combat_id": "dynamic-browser-start",
+      "turn": 2,
+      "viewer": "验证角色",
+      "status": "waiting_dm",
+      "signature": "850db30ab20cdaeb1231653a8c448b849047e81a34d2ddeaddeeac067b9c1d79",
+      "created_at": "2026-11-04T22:53:46+08:00",
+      "submitted_revision": 5
+    },
+    {
+      "id": "036c0318-f4ac-4ebd-bc46-8b9957ee819c",
+      "kind": "free",
+      "text": "服务中断验证：这条便条只应出现一次。",
+      "payload": {},
+      "card_revision": "53ddb60e5160838344f736558be95134ace34fc5dc9df5b4e0d3d18b768df327",
+      "combat_id": "dynamic-browser-start",
+      "turn": 4,
+      "viewer": "验证角色",
+      "status": "waiting_dm",
+      "signature": "4577af61e0292b508cd7474b2fe2717370bfab781ba351b3c4d58bde7775ee8f",
+      "created_at": "2026-11-04T22:57:05+08:00",
+      "submitted_revision": 12
+    }
+  ]
+}

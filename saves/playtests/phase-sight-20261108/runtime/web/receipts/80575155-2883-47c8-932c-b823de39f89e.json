@@ -1,0 +1,81 @@
+{
+  "event": {
+    "id": "80575155-2883-47c8-932c-b823de39f89e",
+    "expected_revision": 100,
+    "action": "game_throw",
+    "actor": "三军",
+    "_input_signature": "a1e5d3e82749f92bd1362308c2656d1e0a69045aa99ddc8bde35ab68f278f72e",
+    "reason": "网页玩家操作；按已实现规则执行",
+    "narration": "三军 · 手雷落地，下一名单位行动前爆炸",
+    "item_id": "38ce07b3f9d20f54",
+    "destination": [
+      7,
+      10
+    ],
+    "use_main": false
+  },
+  "receipt": {
+    "id": "80575155-2883-47c8-932c-b823de39f89e",
+    "signature": "9a148d73d149b744a9c3f8ed3c34a39b14dd28357145180e7b3b5e874c2fc335",
+    "status": "written",
+    "at": "2026-11-08T01:44:37+08:00",
+    "action": "game_throw",
+    "narration": "三军 · 手雷落地，下一名单位行动前爆炸",
+    "rolls": [
+      {
+        "expr_raw": "3d8 vs DN8 | 三军 投掷 手雷",
+        "expr_resolved": "(3)d8 = 3d8",
+        "label": "三军 投掷 手雷",
+        "dice_count": 3,
+        "rolls": [
+          2,
+          3,
+          3
+        ],
+        "explodes": [],
+        "all_rolls": [
+          2,
+          3,
+          3
+        ],
+        "total": 8,
+        "breakdown": "2+3+3=8",
+        "crits_count": 0,
+        "fumbles_count": 0,
+        "is_crit": false,
+        "is_fumble": false,
+        "dn": 8,
+        "check_result": "擦过",
+        "pool_remaining": null,
+        "warning": null,
+        "source": "local_formula_d8",
+        "evaluated_total": 8,
+        "policy": "sum"
+      }
+    ],
+    "details": [
+      {
+        "throwable": "手雷",
+        "animation": "grenade-throw",
+        "center": [
+          7,
+          10
+        ],
+        "cells": [
+          "6,10",
+          "6,11",
+          "7,10",
+          "7,11",
+          "7,9",
+          "8,10",
+          "8,9"
+        ],
+        "distance": 2,
+        "scatter": null,
+        "armed": true,
+        "zone_id": "grenade:80575155-2883-47c8-932c-b823de39f89e"
+      }
+    ],
+    "input_signature": "a1e5d3e82749f92bd1362308c2656d1e0a69045aa99ddc8bde35ab68f278f72e"
+  }
+}

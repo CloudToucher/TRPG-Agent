@@ -1,0 +1,1850 @@
+{
+  "schema": 1,
+  "revision": 30,
+  "viewer": "验证角色",
+  "scene": "隔离验证战场",
+  "narration": "隔离验收完成：战斗结果已接回叙事，角色与弹药继续使用已保存状态。",
+  "mode": "story",
+  "units": {
+    "验证角色": {
+      "id": "验证角色",
+      "name": "验证角色",
+      "controller": "[玩家名]",
+      "role": "[前排/远程/侦查/支援/谈判]",
+      "stats": {
+        "agi": 5,
+        "con": 4,
+        "ep": 20,
+        "ep_max": 20,
+        "hp": -10,
+        "hp_max": 29,
+        "int": 1,
+        "per": 4,
+        "pp": 0,
+        "sp": 4,
+        "sp_max": 4,
+        "str": 4,
+        "wil": 1
+      },
+      "skills": {
+        "block": 1,
+        "construct": 0,
+        "evade": 1,
+        "first_aid": 1,
+        "melee": 2,
+        "shoot": 2
+      },
+      "equipment": {
+        "ammo": {
+          "current_mag": 7,
+          "mag_capacity": 8,
+          "magazines": [
+            2,
+            2
+          ],
+          "spare_mags": 2
+        },
+        "armor": 0,
+        "base_dmg": 3,
+        "weapon": ".45ACP手枪"
+      },
+      "tier": 0,
+      "inventory": [
+        {
+          "name": "瓶装水",
+          "quantity": 2,
+          "weight": "",
+          "note": "",
+          "row": 2903,
+          "item_id": "44bc85155f99eaad"
+        },
+        {
+          "name": "罐头食物",
+          "quantity": 1,
+          "weight": "",
+          "note": "",
+          "row": 2920,
+          "item_id": "86442843e4ecc888"
+        },
+        {
+          "name": "绷带",
+          "quantity": 2,
+          "weight": "",
+          "note": "",
+          "row": 2938,
+          "item_id": "4a985452a474f28e"
+        }
+      ],
+      "load_limit": 20,
+      "equipment_rows": [
+        [
+          "栏位",
+          "武器名",
+          "基础骰数",
+          "特性",
+          "耐久"
+        ],
+        [
+          "主武器",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "栏位",
+          "防具名",
+          "护甲骰数(DM裁量)",
+          "特性",
+          "耐久"
+        ],
+        [
+          "身体",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "status_rows": [
+        [
+          "状态项",
+          "当前"
+        ],
+        [
+          "感染值",
+          "0/10"
+        ],
+        [
+          "饥饿等级",
+          "0/4"
+        ],
+        [
+          "口渴等级",
+          "0/4"
+        ],
+        [
+          "经验值",
+          "0"
+        ],
+        [
+          "等级",
+          "1"
+        ],
+        [
+          "效果名",
+          "来源",
+          "具体效果",
+          "剩余轮数",
+          "结束时"
+        ],
+        [
+          "（无活跃效果）",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "status": [],
+      "item_rules": {},
+      "abilities": [],
+      "behavior": "manual",
+      "combat_rules": {},
+      "revision": "2da33115186e934cbe358f37d37702fb47a105918c6affb9a8d17719f2d509a2",
+      "path": "characters/active/验证角色.md",
+      "type": "player",
+      "side": "party",
+      "position": [
+        2,
+        2
+      ],
+      "disclose": [],
+      "known_info": "",
+      "group": null,
+      "speed": 3,
+      "removed": false,
+      "initiative": 10,
+      "actions": {
+        "main": 0,
+        "sub": 1,
+        "reaction": 1,
+        "movement": 2,
+        "move_started": false
+      }
+    },
+    "村民感染者F": {
+      "id": "村民感染者F",
+      "name": "村民感染者F",
+      "controller": "未标注",
+      "role": "",
+      "stats": {
+        "str": 3,
+        "agi": 2,
+        "con": 3,
+        "per": 2,
+        "int": 1,
+        "wil": 1,
+        "hp": -33,
+        "hp_max": 13,
+        "sp": 0,
+        "sp_max": 0,
+        "ep": 0,
+        "ep_max": 0,
+        "pp": 0
+      },
+      "skills": {
+        "melee": 0,
+        "shoot": 0,
+        "evade": 0,
+        "block": 0
+      },
+      "equipment": {
+        "weapon": "扑击",
+        "base_dmg": 1,
+        "armor": 0
+      },
+      "tier": 1,
+      "inventory": [],
+      "load_limit": 15,
+      "equipment_rows": [],
+      "status_rows": [],
+      "status": [],
+      "item_rules": {},
+      "abilities": [],
+      "behavior": "aggressive_nearest",
+      "combat_rules": {},
+      "revision": "e62802d91283b1b667d9717348913a5a5ff70fa960a3ef6cb044e99a54dc737a",
+      "path": "assets/active_enemies/村民感染者F.md",
+      "type": "enemy",
+      "side": "enemy",
+      "position": [
+        5,
+        2
+      ],
+      "disclose": [
+        "hp"
+      ],
+      "known_info": "",
+      "group": "villagers",
+      "speed": 3,
+      "removed": false,
+      "initiative": 4,
+      "actions": {
+        "main": 0,
+        "sub": 0,
+        "reaction": 0,
+        "movement": 0,
+        "move_started": false
+      }
+    },
+    "村民感染者G": {
+      "id": "村民感染者G",
+      "name": "村民感染者G",
+      "controller": "未标注",
+      "role": "",
+      "stats": {
+        "str": 3,
+        "agi": 2,
+        "con": 3,
+        "per": 2,
+        "int": 1,
+        "wil": 1,
+        "hp": 13,
+        "hp_max": 13,
+        "sp": 0,
+        "sp_max": 0,
+        "ep": 0,
+        "ep_max": 0,
+        "pp": 0
+      },
+      "skills": {
+        "melee": 0,
+        "shoot": 0,
+        "evade": 0,
+        "block": 0
+      },
+      "equipment": {
+        "weapon": "扑击",
+        "base_dmg": 1,
+        "armor": 0
+      },
+      "tier": 1,
+      "inventory": [],
+      "load_limit": 15,
+      "equipment_rows": [],
+      "status_rows": [],
+      "status": [],
+      "item_rules": {},
+      "abilities": [],
+      "behavior": "aggressive_nearest",
+      "combat_rules": {},
+      "revision": "6b4f7323bf9ec3fa64b6f31c71174c7137d161dbf8dd35e8724c30adc58523ac",
+      "path": "assets/active_enemies/村民感染者G.md",
+      "type": "enemy",
+      "side": "enemy",
+      "position": [
+        2,
+        3
+      ],
+      "disclose": [],
+      "known_info": "",
+      "group": "villagers",
+      "speed": 3,
+      "removed": false,
+      "initiative": 4,
+      "actions": {
+        "main": 0,
+        "sub": 1,
+        "reaction": 1,
+        "movement": 3,
+        "move_started": false
+      }
+    }
+  },
+  "board": {
+    "cols": 9,
+    "rows": 7,
+    "terrain": {
+      "3,0": {
+        "type": "wall"
+      }
+    }
+  },
+  "combat": {
+    "id": "dynamic-browser-start",
+    "order": [
+      "验证角色",
+      "村民感染者F",
+      "村民感染者G"
+    ],
+    "cursor": 2,
+    "round": 3,
+    "turn": 9,
+    "paused": false,
+    "pending_effects": [],
+    "attackers": {
+      "验证角色": [
+        "村民感染者G"
+      ]
+    },
+    "ended_at": "2026-11-04T23:12:27+08:00"
+  },
+  "requests": {
+    "8865a831-fd28-4605-a300-1c49694e4036": {
+      "id": "8865a831-fd28-4605-a300-1c49694e4036",
+      "kind": "free",
+      "text": "暂停观察：这个想法先记下，不消耗回合。",
+      "payload": {},
+      "card_revision": "1ad4efcf5ee729691e0197f1a34d8e93817700e0bde4b90f5a310b711b7eeb2e",
+      "combat_id": "dynamic-browser-start",
+      "turn": 2,
+      "viewer": "验证角色",
+      "status": "waiting_dm",
+      "signature": "850db30ab20cdaeb1231653a8c448b849047e81a34d2ddeaddeeac067b9c1d79",
+      "created_at": "2026-11-04T22:53:46+08:00",
+      "submitted_revision": 5
+    },
+    "036c0318-f4ac-4ebd-bc46-8b9957ee819c": {
+      "id": "036c0318-f4ac-4ebd-bc46-8b9957ee819c",
+      "kind": "free",
+      "text": "服务中断验证：这条便条只应出现一次。",
+      "payload": {},
+      "card_revision": "53ddb60e5160838344f736558be95134ace34fc5dc9df5b4e0d3d18b768df327",
+      "combat_id": "dynamic-browser-start",
+      "turn": 4,
+      "viewer": "验证角色",
+      "status": "waiting_dm",
+      "signature": "4577af61e0292b508cd7474b2fe2717370bfab781ba351b3c4d58bde7775ee8f",
+      "created_at": "2026-11-04T22:57:05+08:00",
+      "submitted_revision": 12
+    }
+  },
+  "events": [
+    {
+      "id": "dynamic-scene-001",
+      "at": "2026-11-04T22:48:28+08:00",
+      "action": "scene",
+      "narration": "隔离验证 · 当前真实敌人卡副本",
+      "rolls": []
+    },
+    {
+      "id": "dynamic-browser-start",
+      "at": "2026-11-04T22:48:28+08:00",
+      "action": "start",
+      "narration": "隔离验证：真实敌人副本；测试玩家不是正式角色",
+      "rolls": [
+        {
+          "expr_raw": "5d8 | 验证角色 先攻",
+          "expr_resolved": "(5)d8 = 5d8",
+          "label": "验证角色 先攻",
+          "dice_count": 5,
+          "rolls": [
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "explodes": [],
+          "all_rolls": [
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "total": 10,
+          "breakdown": "2+2+2+2+2=10",
+          "crits_count": 0,
+          "fumbles_count": 0,
+          "is_crit": false,
+          "is_fumble": false,
+          "dn": null,
+          "check_result": null,
+          "pool_remaining": null,
+          "warning": null,
+          "source": "local_formula_d8",
+          "evaluated_total": 10,
+          "policy": "sum"
+        },
+        {
+          "expr_raw": "2d8 | 村民感染者F 先攻",
+          "expr_resolved": "(2)d8 = 2d8",
+          "label": "村民感染者F 先攻",
+          "dice_count": 2,
+          "rolls": [
+            2,
+            2
+          ],
+          "explodes": [],
+          "all_rolls": [
+            2,
+            2
+          ],
+          "total": 4,
+          "breakdown": "2+2=4",
+          "crits_count": 0,
+          "fumbles_count": 0,
+          "is_crit": false,
+          "is_fumble": false,
+          "dn": null,
+          "check_result": null,
+          "pool_remaining": null,
+          "warning": null,
+          "source": "local_formula_d8",
+          "evaluated_total": 4,
+          "policy": "sum"
+        }
+      ]
+    },
+    {
+      "id": "54baa4ac-2e25-47c3-8ff6-b460c7e248c2",
+      "at": "2026-11-04T22:50:34+08:00",
+      "action": "move",
+      "narration": "验证角色 · move",
+      "rolls": []
+    },
+    {
+      "id": "54dc7073-a0d3-4f91-8091-1492fc6d5980",
+      "at": "2026-11-04T22:52:38+08:00",
+      "action": "attack",
+      "narration": "验证角色 · attack",
+      "rolls": [
+        {
+          "expr_raw": "5d8 | 验证角色→村民感染者F 命中",
+          "expr_resolved": "(5)d8 = 5d8",
+          "label": "验证角色→村民感染者F 命中",
+          "dice_count": 5,
+          "rolls": [
+            1,
+            2,
+            3,
+            2,
+            2
+          ],
+          "explodes": [],
+          "all_rolls": [
+            1,
+            2,
+            3,
+            2,
+            2
+          ],
+          "total": 10,
+          "breakdown": "1+2+3+2+2=10",
+          "crits_count": 0,
+          "fumbles_count": 1,
+          "is_crit": false,
+          "is_fumble": false,
+          "dn": null,
+          "check_result": null,
+          "pool_remaining": null,
+          "warning": null,
+          "source": "local_formula_d8",
+          "evaluated_total": 10,
+          "policy": "sum"
+        },
+        {
+          "expr_raw": "2d8 | 村民感染者F evade",
+          "expr_resolved": "(2)d8 = 2d8",
+          "label": "村民感染者F evade",
+          "dice_count": 2,
+          "rolls": [
+            1,
+            3
+          ],
+          "explodes": [],
+          "all_rolls": [
+            1,
+            3
+          ],
+          "total": 4,
+          "breakdown": "1+3=4",
+          "crits_count": 0,
+          "fumbles_count": 1,
+          "is_crit": false,
+          "is_fumble": false,
+          "dn": null,
+          "check_result": null,
+          "pool_remaining": null,
+          "warning": null,
+          "source": "local_formula_d8",
+          "evaluated_total": 4,
+          "policy": "sum"
+        },
+        {
+          "expr_raw": "8d8 | 验证角色→村民感染者F 伤害",
+          "expr_resolved": "(8)d8 = 8d8",
+          "label": "验证角色→村民感染者F 伤害",
+          "dice_count": 8,
+          "rolls": [
+            6,
+            6,
+            8,
+            6,
+            1,
+            7,
+            4,
+            6
+          ],
+          "explodes": [
+            {
+              "index": 2,
+              "trigger": 8,
+              "bonus_roll": 2
+            }
+          ],
+          "all_rolls": [
+            6,
+            6,
+            8,
+            6,
+            1,
+            7,
+            4,
+            6,
+            2
+          ],
+          "total": 46,
+          "breakdown": "6+6+8+6+1+7+4+6+2(追骰)=46",
+          "crits_count": 1,
+          "fumbles_count": 1,
+          "is_crit": false,
+          "is_fumble": false,
+          "dn": null,
+          "check_result": null,
+          "pool_remaining": null,
+          "warning": null,
+          "source": "local_formula_d8",
+          "evaluated_total": 46,
+          "policy": "sum"
+        }
+      ]
+    },
+    {
+      "id": "6018c103-15f0-43d0-9e5c-0a321b84d607",
+      "at": "2026-11-04T22:53:45+08:00",
+      "action": "end_turn",
+      "narration": "验证角色 · end_turn",
+      "rolls": []
+    },
+    {
+      "id": "bbd3fd4a-56d7-4f1c-a0e2-859e6fe69c25",
+      "at": "2026-11-04T22:54:06+08:00",
+      "action": "pause",
+      "narration": "NPC 将从已保存的位置继续行动。",
+      "rolls": []
+    },
+    {
+      "id": "npc-0670f6eeed794153979546559bc0d7a9",
+      "at": "2026-11-04T22:54:06+08:00",
+      "action": "advance",
+      "narration": "村民感染者F 行动",
+      "rolls": []
+    },
+    {
+      "id": "npc-2947b40e206648d1a42aa0d294f73505",
+      "at": "2026-11-04T22:54:07+08:00",
+      "action": "move",
+      "narration": "村民感染者G 移动",
+      "rolls": []
+    },
+    {
+      "id": "npc-45ca0f67c76f459f874bb6470f562b1b",
+      "at": "2026-11-04T22:54:08+08:00",
+      "action": "end_turn",
+      "narration": "村民感染者G 行动",
+      "rolls": []
+    },
+    {
+      "id": "b6af2f99-9429-4a4c-8ab6-b31254543dba",
+      "at": "2026-11-04T22:55:14+08:00",
+      "action": "pause",
+      "narration": "NPC行动已暂停，可回 Claude Code 对话。",
+      "rolls": []
+    },
+    {
+      "id": "8acb474a-449c-4d89-8f2b-f8a81aaccc27",
+      "at": "2026-11-04T22:55:46+08:00",
+      "action": "reload",
+      "narration": "验证角色 · reload",
+      "rolls": []
+    },
+    {
+      "id": "977f751b-859e-4cbc-b797-015d5c509cf2",
+      "at": "2026-11-04T22:58:10+08:00",
+      "action": "end_turn",
+      "narration": "验证角色 · 结束回合",
+      "rolls": [],
+      "actor": "验证角色"
+    },
+    {
+      "id": "c9d55056-e5fe-40df-8198-d56b1a503440",
+      "at": "2026-11-04T22:58:11+08:00",
+      "action": "pause",
+      "narration": "NPC 将从已保存的位置继续行动。",
+      "rolls": []
+    },
+    {
+      "id": "npc-3fe2e98c09a74fbbafa110d3b68de64d",
+      "at": "2026-11-04T22:58:12+08:00",
+      "action": "advance",
+      "narration": "村民感染者F 行动",
+      "rolls": [],
+      "actor": "村民感染者F"
+    },
+    {
+      "id": "npc-100c44ab7337406982ba07fd14db5216",
+      "at": "2026-11-04T22:58:13+08:00",
+      "action": "move",
+      "narration": "村民感染者G 移动",
+      "rolls": [],
+      "actor": "村民感染者G",
+      "path": [
+        [
+          3,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ]
+    },
+    {
+      "id": "npc-082bc89176a8461c867fba9c4440c414",
+      "at": "2026-11-04T22:58:14+08:00",
+      "action": "game_wait_defense",
+      "narration": "村民感染者G 攻击 验证角色，请选择防御",
+      "rolls": [],
+      "actor": "村民感染者G",
+      "target": "验证角色"
+    },
+    {
+      "id": "ecbc4c86-999d-495d-9906-f11ba7387f51",
+      "at": "2026-11-04T23:01:25+08:00",
+      "action": "pause",
+      "narration": "NPC行动已暂停，可回 Claude Code 对话。",
+      "rolls": []
+    },
+    {
+      "id": "2bbde515-36e7-46bd-a438-eef8c746de89",
+      "at": "2026-11-04T23:07:36+08:00",
+      "action": "pause",
+      "narration": "NPC 将从已保存的位置继续行动。",
+      "rolls": []
+    },
+    {
+      "id": "9316f59c-9f74-4dfc-ab2f-ca8c51f7e68b",
+      "at": "2026-11-04T23:07:37+08:00",
+      "action": "attack",
+      "narration": "验证角色 · 防御",
+      "rolls": [
+        {
+          "expr_raw": "3d8 | 村民感染者G→验证角色 命中",
+          "expr_resolved": "(3)d8 = 3d8",
+          "label": "村民感染者G→验证角色 命中",
+          "dice_count": 3,
+          "rolls": [
+            5,
+            6,
+            6
+          ],
+          "explodes": [],
+          "all_rolls": [
+            5,
+            6,
+            6
+          ],
+          "total": 17,
+          "breakdown": "5+6+6=17",
+          "crits_count": 0,
+          "fumbles_count": 0,
+          "is_crit": false,
+          "is_fumble": false,
+          "dn": null,
+          "check_result": null,
+          "pool_remaining": null,
+          "warning": null,
+          "source": "local_formula_d8",
+          "evaluated_total": 17,
+          "policy": "sum"
+        },
+        {
+          "expr_raw": "5d8 | 验证角色 evade",
+          "expr_resolved": "(5)d8 = 5d8",
+          "label": "验证角色 evade",
+          "dice_count": 5,
+          "rolls": [
+            6,
+            3,
+            2,
+            1,
+            1
+          ],
+          "explodes": [],
+          "all_rolls": [
+            6,
+            3,
+            2,
+            1,
+            1
+          ],
+          "total": 13,
+          "breakdown": "6+3+2+1+1=13",
+          "crits_count": 0,
+          "fumbles_count": 2,
+          "is_crit": false,
+          "is_fumble": false,
+          "dn": null,
+          "check_result": null,
+          "pool_remaining": null,
+          "warning": null,
+          "source": "local_formula_d8",
+          "evaluated_total": 13,
+          "policy": "sum"
+        },
+        {
+          "expr_raw": "4d8 | 村民感染者G→验证角色 伤害",
+          "expr_resolved": "(4)d8 = 4d8",
+          "label": "村民感染者G→验证角色 伤害",
+          "dice_count": 4,
+          "rolls": [
+            6,
+            7,
+            3,
+            6
+          ],
+          "explodes": [],
+          "all_rolls": [
+            6,
+            7,
+            3,
+            6
+          ],
+          "total": 22,
+          "breakdown": "6+7+3+6=22",
+          "crits_count": 0,
+          "fumbles_count": 0,
+          "is_crit": false,
+          "is_fumble": false,
+          "dn": null,
+          "check_result": null,
+          "pool_remaining": null,
+          "warning": null,
+          "source": "local_formula_d8",
+          "evaluated_total": 22,
+          "policy": "sum"
+        }
+      ],
+      "actor": "村民感染者G",
+      "target": "验证角色"
+    },
+    {
+      "id": "npc-5a666cc1487648a69330d06f4071f8ae",
+      "at": "2026-11-04T23:07:37+08:00",
+      "action": "end_turn",
+      "narration": "村民感染者G 行动",
+      "rolls": [],
+      "actor": "村民感染者G"
+    },
+    {
+      "id": "c777003b-d1fe-4c0e-be59-6d0f3d5048d4",
+      "at": "2026-11-04T23:09:20+08:00",
+      "action": "attack",
+      "narration": "验证角色 · 攻击",
+      "rolls": [
+        {
+          "expr_raw": "3d8 | 验证角色→村民感染者G 命中",
+          "expr_resolved": "(3)d8 = 3d8",
+          "label": "验证角色→村民感染者G 命中",
+          "dice_count": 3,
+          "rolls": [
+            4,
+            6,
+            1
+          ],
+          "explodes": [],
+          "all_rolls": [
+            4,
+            6,
+            1
+          ],
+          "total": 11,
+          "breakdown": "4+6+1=11",
+          "crits_count": 0,
+          "fumbles_count": 1,
+          "is_crit": false,
+          "is_fumble": false,
+          "dn": null,
+          "check_result": null,
+          "pool_remaining": null,
+          "warning": null,
+          "source": "local_formula_d8",
+          "evaluated_total": 11,
+          "policy": "sum"
+        },
+        {
+          "expr_raw": "2d8 | 村民感染者G evade",
+          "expr_resolved": "(2)d8 = 2d8",
+          "label": "村民感染者G evade",
+          "dice_count": 2,
+          "rolls": [
+            8,
+            3
+          ],
+          "explodes": [
+            {
+              "index": 0,
+              "trigger": 8,
+              "bonus_roll": 8
+            },
+            {
+              "index": 0,
+              "trigger": 8,
+              "bonus_roll": 8
+            },
+            {
+              "index": 0,
+              "trigger": 8,
+              "bonus_roll": 7
+            }
+          ],
+          "all_rolls": [
+            8,
+            3,
+            8,
+            8,
+            7
+          ],
+          "total": 34,
+          "breakdown": "8+3+8(追骰)+8(追骰)+7(追骰)=34",
+          "crits_count": 3,
+          "fumbles_count": 0,
+          "is_crit": false,
+          "is_fumble": false,
+          "dn": null,
+          "check_result": null,
+          "pool_remaining": null,
+          "warning": null,
+          "source": "local_formula_d8",
+          "evaluated_total": 34,
+          "policy": "sum"
+        }
+      ],
+      "actor": "验证角色",
+      "target": "村民感染者G"
+    },
+    {
+      "id": "qa-special-resolution-001",
+      "at": "2026-11-04T23:10:57+08:00",
+      "action": "patch",
+      "narration": "隔离验收：特殊效果由测试 DM 回传确认，继续原游标。",
+      "rolls": []
+    },
+    {
+      "id": "41bf93f1-ccc6-4e73-9f18-faf691608bc2",
+      "at": "2026-11-04T23:11:11+08:00",
+      "action": "end_turn",
+      "narration": "验证角色 · 结束回合",
+      "rolls": [],
+      "actor": "验证角色"
+    },
+    {
+      "id": "def90d67-ccfb-40ac-a831-86c7fb752cf7",
+      "at": "2026-11-04T23:11:11+08:00",
+      "action": "pause",
+      "narration": "NPC 将从已保存的位置继续行动。",
+      "rolls": []
+    },
+    {
+      "id": "npc-603092b5610e473792e7744eaf6935f3",
+      "at": "2026-11-04T23:11:11+08:00",
+      "action": "advance",
+      "narration": "村民感染者F 行动",
+      "rolls": [],
+      "actor": "村民感染者F"
+    },
+    {
+      "id": "npc-a7e986698c864464afcb18840eed828c",
+      "at": "2026-11-04T23:11:13+08:00",
+      "action": "game_wait_defense",
+      "narration": "村民感染者G 攻击 验证角色，请选择防御",
+      "rolls": [],
+      "actor": "村民感染者G",
+      "target": "验证角色"
+    },
+    {
+      "id": "440132bf-cd34-4140-9e4a-dcbe603fdf01",
+      "at": "2026-11-04T23:12:27+08:00",
+      "action": "attack",
+      "narration": "队伍已失去行动能力。结果已保存，交回当前剧情。",
+      "rolls": [
+        {
+          "expr_raw": "3d8 | 村民感染者G→验证角色 命中",
+          "expr_resolved": "(3)d8 = 3d8",
+          "label": "村民感染者G→验证角色 命中",
+          "dice_count": 3,
+          "rolls": [
+            3,
+            2,
+            2
+          ],
+          "explodes": [],
+          "all_rolls": [
+            3,
+            2,
+            2
+          ],
+          "total": 7,
+          "breakdown": "3+2+2=7",
+          "crits_count": 0,
+          "fumbles_count": 0,
+          "is_crit": false,
+          "is_fumble": false,
+          "dn": null,
+          "check_result": null,
+          "pool_remaining": null,
+          "warning": null,
+          "source": "local_formula_d8",
+          "evaluated_total": 7,
+          "policy": "sum"
+        },
+        {
+          "expr_raw": "4d8 | 村民感染者G→验证角色 伤害",
+          "expr_resolved": "(4)d8 = 4d8",
+          "label": "村民感染者G→验证角色 伤害",
+          "dice_count": 4,
+          "rolls": [
+            4,
+            7,
+            3,
+            3
+          ],
+          "explodes": [],
+          "all_rolls": [
+            4,
+            7,
+            3,
+            3
+          ],
+          "total": 17,
+          "breakdown": "4+7+3+3=17",
+          "crits_count": 0,
+          "fumbles_count": 0,
+          "is_crit": false,
+          "is_fumble": false,
+          "dn": null,
+          "check_result": null,
+          "pool_remaining": null,
+          "warning": null,
+          "source": "local_formula_d8",
+          "evaluated_total": 17,
+          "policy": "sum"
+        }
+      ],
+      "actor": "村民感染者G",
+      "target": "验证角色"
+    },
+    {
+      "id": "qa-story-received-001",
+      "at": "2026-11-04T23:15:43+08:00",
+      "action": "story",
+      "narration": "隔离验收完成：战斗结果已接回叙事，角色与弹药继续使用已保存状态。",
+      "rolls": []
+    }
+  ],
+  "receipts": {
+    "dynamic-scene-001": {
+      "id": "dynamic-scene-001",
+      "signature": "7e80c94d7ca7bf345e092de888fb27cb3559e63ed361be517c6a1e5d2bea4ba9",
+      "status": "written",
+      "at": "2026-11-04T22:48:28+08:00",
+      "action": "scene",
+      "narration": "隔离验证 · 当前真实敌人卡副本",
+      "rolls": [],
+      "details": []
+    },
+    "dynamic-browser-start": {
+      "id": "dynamic-browser-start",
+      "signature": "12dde058b12778da296595539110c6ceec96e2421d2c86e5d8f47b3e1c44813f",
+      "status": "written",
+      "at": "2026-11-04T22:48:28+08:00",
+      "action": "start",
+      "narration": "隔离验证：真实敌人副本；测试玩家不是正式角色",
+      "rolls": [
+        {
+          "expr_raw": "5d8 | 验证角色 先攻",
+          "expr_resolved": "(5)d8 = 5d8",
+          "label": "验证角色 先攻",
+          "dice_count": 5,
+          "rolls": [
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "explodes": [],
+          "all_rolls": [
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "total": 10,
+          "breakdown": "2+2+2+2+2=10",
+          "crits_count": 0,
+          "fumbles_count": 0,
+          "is_crit": false,
+          "is_fumble": false,
+          "dn": null,
+          "check_result": null,
+          "pool_remaining": null,
+          "warning": null,
+          "source": "local_formula_d8",
+          "evaluated_total": 10,
+          "policy": "sum"
+        },
+        {
+          "expr_raw": "2d8 | 村民感染者F 先攻",
+          "expr_resolved": "(2)d8 = 2d8",
+          "label": "村民感染者F 先攻",
+          "dice_count": 2,
+          "rolls": [
+            2,
+            2
+          ],
+          "explodes": [],
+          "all_rolls": [
+            2,
+            2
+          ],
+          "total": 4,
+          "breakdown": "2+2=4",
+          "crits_count": 0,
+          "fumbles_count": 0,
+          "is_crit": false,
+          "is_fumble": false,
+          "dn": null,
+          "check_result": null,
+          "pool_remaining": null,
+          "warning": null,
+          "source": "local_formula_d8",
+          "evaluated_total": 4,
+          "policy": "sum"
+        }
+      ],
+      "details": []
+    },
+    "54baa4ac-2e25-47c3-8ff6-b460c7e248c2": {
+      "id": "54baa4ac-2e25-47c3-8ff6-b460c7e248c2",
+      "signature": "a11e4fe46195f9f7d8a3f783c28ab67412d98f23e4b5700bdcab0bc636538b2d",
+      "status": "written",
+      "at": "2026-11-04T22:50:34+08:00",
+      "action": "move",
+      "narration": "验证角色 · move",
+      "rolls": [],
+      "details": [
+        {
+          "actor": "验证角色",
+          "path": [
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "cost": 1
+        }
+      ],
+      "input_signature": "9b9f43b1e082a1f70ea8287198a6883082af6f1f29cf6cf89303530d0399a65f"
+    },
+    "54dc7073-a0d3-4f91-8091-1492fc6d5980": {
+      "id": "54dc7073-a0d3-4f91-8091-1492fc6d5980",
+      "signature": "976c9bd159c0cc504a8956f0b728f50c40ce0a1ce29f30edc1042544c83ce62b",
+      "status": "written",
+      "at": "2026-11-04T22:52:38+08:00",
+      "action": "attack",
+      "narration": "验证角色 · attack",
+      "rolls": [
+        {
+          "expr_raw": "5d8 | 验证角色→村民感染者F 命中",
+          "expr_resolved": "(5)d8 = 5d8",
+          "label": "验证角色→村民感染者F 命中",
+          "dice_count": 5,
+          "rolls": [
+            1,
+            2,
+            3,
+            2,
+            2
+          ],
+          "explodes": [],
+          "all_rolls": [
+            1,
+            2,
+            3,
+            2,
+            2
+          ],
+          "total": 10,
+          "breakdown": "1+2+3+2+2=10",
+          "crits_count": 0,
+          "fumbles_count": 1,
+          "is_crit": false,
+          "is_fumble": false,
+          "dn": null,
+          "check_result": null,
+          "pool_remaining": null,
+          "warning": null,
+          "source": "local_formula_d8",
+          "evaluated_total": 10,
+          "policy": "sum"
+        },
+        {
+          "expr_raw": "2d8 | 村民感染者F evade",
+          "expr_resolved": "(2)d8 = 2d8",
+          "label": "村民感染者F evade",
+          "dice_count": 2,
+          "rolls": [
+            1,
+            3
+          ],
+          "explodes": [],
+          "all_rolls": [
+            1,
+            3
+          ],
+          "total": 4,
+          "breakdown": "1+3=4",
+          "crits_count": 0,
+          "fumbles_count": 1,
+          "is_crit": false,
+          "is_fumble": false,
+          "dn": null,
+          "check_result": null,
+          "pool_remaining": null,
+          "warning": null,
+          "source": "local_formula_d8",
+          "evaluated_total": 4,
+          "policy": "sum"
+        },
+        {
+          "expr_raw": "8d8 | 验证角色→村民感染者F 伤害",
+          "expr_resolved": "(8)d8 = 8d8",
+          "label": "验证角色→村民感染者F 伤害",
+          "dice_count": 8,
+          "rolls": [
+            6,
+            6,
+            8,
+            6,
+            1,
+            7,
+            4,
+            6
+          ],
+          "explodes": [
+            {
+              "index": 2,
+              "trigger": 8,
+              "bonus_roll": 2
+            }
+          ],
+          "all_rolls": [
+            6,
+            6,
+            8,
+            6,
+            1,
+            7,
+            4,
+            6,
+            2
+          ],
+          "total": 46,
+          "breakdown": "6+6+8+6+1+7+4+6+2(追骰)=46",
+          "crits_count": 1,
+          "fumbles_count": 1,
+          "is_crit": false,
+          "is_fumble": false,
+          "dn": null,
+          "check_result": null,
+          "pool_remaining": null,
+          "warning": null,
+          "source": "local_formula_d8",
+          "evaluated_total": 46,
+          "policy": "sum"
+        }
+      ],
+      "details": [
+        {
+          "entity": "验证角色",
+          "field": "equipment.ammo.current_mag",
+          "old": 3,
+          "new": 2,
+          "max": null
+        },
+        {
+          "entity": "村民感染者F",
+          "field": "hp",
+          "old": 13,
+          "new": -33,
+          "max": 13
+        },
+        {
+          "hit": true,
+          "damage": 46,
+          "attack": 10,
+          "defense": 4,
+          "geometry": {
+            "distance": 3,
+            "cover": 0,
+            "range_penalty": 0,
+            "high": false,
+            "rubble_dn": 0,
+            "surround_positions": 0
+          }
+        }
+      ],
+      "input_signature": "4145cb2374af34a7797637153b865a517522b8ef28ec0e942e30440d77446859"
+    },
+    "6018c103-15f0-43d0-9e5c-0a321b84d607": {
+      "id": "6018c103-15f0-43d0-9e5c-0a321b84d607",
+      "signature": "84acb5e3903995778cc2f90fee6f974d58d726037e7cce3deddaa71f93277a90",
+      "status": "written",
+      "at": "2026-11-04T22:53:45+08:00",
+      "action": "end_turn",
+      "narration": "验证角色 · end_turn",
+      "rolls": [],
+      "details": [
+        {
+          "note": "下一单位失去行动能力；等待DM advance确认，不会自动跳过"
+        }
+      ],
+      "input_signature": "9478703d22cfba64fdf3c8206e39cd2c2b089cf804c8986becb631ed195aa4bf"
+    },
+    "bbd3fd4a-56d7-4f1c-a0e2-859e6fe69c25": {
+      "id": "bbd3fd4a-56d7-4f1c-a0e2-859e6fe69c25",
+      "signature": "4c351513a419c8d36e0c42f099e8b9564ba61e30ac15ea4af34686acb0bdbff4",
+      "status": "written",
+      "paused": false
+    },
+    "npc-0670f6eeed794153979546559bc0d7a9": {
+      "id": "npc-0670f6eeed794153979546559bc0d7a9",
+      "signature": "9f4d9511231f23bda1b11fdece6187e25bf09f8489a907d2625abec9a68c748b",
+      "status": "written",
+      "at": "2026-11-04T22:54:06+08:00",
+      "action": "advance",
+      "narration": "村民感染者F 行动",
+      "rolls": [],
+      "details": []
+    },
+    "npc-2947b40e206648d1a42aa0d294f73505": {
+      "id": "npc-2947b40e206648d1a42aa0d294f73505",
+      "signature": "d2addc25520491bcc7eb03e3683a79a32da9f8940ce01642facf394c3a5ad791",
+      "status": "written",
+      "at": "2026-11-04T22:54:07+08:00",
+      "action": "move",
+      "narration": "村民感染者G 移动",
+      "rolls": [],
+      "details": [
+        {
+          "actor": "村民感染者G",
+          "path": [
+            [
+              6,
+              2
+            ],
+            [
+              5,
+              3
+            ],
+            [
+              4,
+              3
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          "cost": 3
+        }
+      ]
+    },
+    "npc-45ca0f67c76f459f874bb6470f562b1b": {
+      "id": "npc-45ca0f67c76f459f874bb6470f562b1b",
+      "signature": "e34bc885330f57dd25ca3d00d36cf6a908639f45d8fa2d04afb6d191055a9350",
+      "status": "written",
+      "at": "2026-11-04T22:54:08+08:00",
+      "action": "end_turn",
+      "narration": "村民感染者G 行动",
+      "rolls": [],
+      "details": []
+    },
+    "b6af2f99-9429-4a4c-8ab6-b31254543dba": {
+      "id": "b6af2f99-9429-4a4c-8ab6-b31254543dba",
+      "signature": "a9d974da9a238e8695edf8ebfcaada4dffaa732b66f52668b3cda5fc5c2325f7",
+      "status": "written",
+      "paused": true
+    },
+    "8acb474a-449c-4d89-8f2b-f8a81aaccc27": {
+      "id": "8acb474a-449c-4d89-8f2b-f8a81aaccc27",
+      "signature": "d3db9cceeb6017398ba4353da97417c0a0f6fa677c0ffcf81919023e89473bd5",
+      "status": "written",
+      "at": "2026-11-04T22:55:46+08:00",
+      "action": "reload",
+      "narration": "验证角色 · reload",
+      "rolls": [],
+      "details": [],
+      "input_signature": "2989cae06761e11d20564e8d3c6f547c3561df340bd061cd256c64dc44129ad6"
+    },
+    "977f751b-859e-4cbc-b797-015d5c509cf2": {
+      "id": "977f751b-859e-4cbc-b797-015d5c509cf2",
+      "signature": "e37c42cffe65e0766667b32c6f4bdf84404215c73f2200fd622db7fc133b573e",
+      "status": "written",
+      "at": "2026-11-04T22:58:10+08:00",
+      "action": "end_turn",
+      "narration": "验证角色 · 结束回合",
+      "rolls": [],
+      "details": [
+        {
+          "note": "下一单位失去行动能力；等待DM advance确认，不会自动跳过"
+        }
+      ],
+      "input_signature": "90cc25f329f93c386e4783b82392d563b39da904c2e62a6abafacf2e51d587bc"
+    },
+    "c9d55056-e5fe-40df-8198-d56b1a503440": {
+      "id": "c9d55056-e5fe-40df-8198-d56b1a503440",
+      "signature": "29996e6e1a98aaedaa7518332de0d7d4175323a9ad5c6f3d289c781b133af55d",
+      "status": "written",
+      "paused": false
+    },
+    "npc-3fe2e98c09a74fbbafa110d3b68de64d": {
+      "id": "npc-3fe2e98c09a74fbbafa110d3b68de64d",
+      "signature": "265e69872d69677631983f13681c938844f67c4e4c95092180ef26b321180ede",
+      "status": "written",
+      "at": "2026-11-04T22:58:12+08:00",
+      "action": "advance",
+      "narration": "村民感染者F 行动",
+      "rolls": [],
+      "details": []
+    },
+    "npc-100c44ab7337406982ba07fd14db5216": {
+      "id": "npc-100c44ab7337406982ba07fd14db5216",
+      "signature": "236fb489f000a485e901207540d506ac1ab1577cdf1bef7ea81028d1a8928131",
+      "status": "written",
+      "at": "2026-11-04T22:58:13+08:00",
+      "action": "move",
+      "narration": "村民感染者G 移动",
+      "rolls": [],
+      "details": [
+        {
+          "actor": "村民感染者G",
+          "path": [
+            [
+              3,
+              3
+            ],
+            [
+              2,
+              3
+            ]
+          ],
+          "cost": 1
+        }
+      ]
+    },
+    "npc-082bc89176a8461c867fba9c4440c414": {
+      "id": "npc-082bc89176a8461c867fba9c4440c414",
+      "signature": "13d8eed3cd35794ba129f5189480504464256039a7a129d79e4c88b8b4ec95cb",
+      "status": "written",
+      "at": "2026-11-04T22:58:14+08:00",
+      "action": "game_wait_defense",
+      "narration": "村民感染者G 攻击 验证角色，请选择防御",
+      "rolls": [],
+      "details": []
+    },
+    "ecbc4c86-999d-495d-9906-f11ba7387f51": {
+      "id": "ecbc4c86-999d-495d-9906-f11ba7387f51",
+      "signature": "e19dc9de2dd1a4f19ef709f7597696555cbde6218e0d98fdd43164962c5764b7",
+      "status": "written",
+      "paused": true
+    },
+    "2bbde515-36e7-46bd-a438-eef8c746de89": {
+      "id": "2bbde515-36e7-46bd-a438-eef8c746de89",
+      "signature": "ce9aa950e10ff2098b1547a8c11a224f4927bdd66629485e9df69a68d555531c",
+      "status": "written",
+      "paused": false
+    },
+    "9316f59c-9f74-4dfc-ab2f-ca8c51f7e68b": {
+      "id": "9316f59c-9f74-4dfc-ab2f-ca8c51f7e68b",
+      "signature": "086c99f9a4f753237fe4b5887ba624b905a0a93832bd4e5af661554f2a4b8e8d",
+      "status": "written",
+      "at": "2026-11-04T23:07:37+08:00",
+      "action": "attack",
+      "narration": "验证角色 · 防御",
+      "rolls": [
+        {
+          "expr_raw": "3d8 | 村民感染者G→验证角色 命中",
+          "expr_resolved": "(3)d8 = 3d8",
+          "label": "村民感染者G→验证角色 命中",
+          "dice_count": 3,
+          "rolls": [
+            5,
+            6,
+            6
+          ],
+          "explodes": [],
+          "all_rolls": [
+            5,
+            6,
+            6
+          ],
+          "total": 17,
+          "breakdown": "5+6+6=17",
+          "crits_count": 0,
+          "fumbles_count": 0,
+          "is_crit": false,
+          "is_fumble": false,
+          "dn": null,
+          "check_result": null,
+          "pool_remaining": null,
+          "warning": null,
+          "source": "local_formula_d8",
+          "evaluated_total": 17,
+          "policy": "sum"
+        },
+        {
+          "expr_raw": "5d8 | 验证角色 evade",
+          "expr_resolved": "(5)d8 = 5d8",
+          "label": "验证角色 evade",
+          "dice_count": 5,
+          "rolls": [
+            6,
+            3,
+            2,
+            1,
+            1
+          ],
+          "explodes": [],
+          "all_rolls": [
+            6,
+            3,
+            2,
+            1,
+            1
+          ],
+          "total": 13,
+          "breakdown": "6+3+2+1+1=13",
+          "crits_count": 0,
+          "fumbles_count": 2,
+          "is_crit": false,
+          "is_fumble": false,
+          "dn": null,
+          "check_result": null,
+          "pool_remaining": null,
+          "warning": null,
+          "source": "local_formula_d8",
+          "evaluated_total": 13,
+          "policy": "sum"
+        },
+        {
+          "expr_raw": "4d8 | 村民感染者G→验证角色 伤害",
+          "expr_resolved": "(4)d8 = 4d8",
+          "label": "村民感染者G→验证角色 伤害",
+          "dice_count": 4,
+          "rolls": [
+            6,
+            7,
+            3,
+            6
+          ],
+          "explodes": [],
+          "all_rolls": [
+            6,
+            7,
+            3,
+            6
+          ],
+          "total": 22,
+          "breakdown": "6+7+3+6=22",
+          "crits_count": 0,
+          "fumbles_count": 0,
+          "is_crit": false,
+          "is_fumble": false,
+          "dn": null,
+          "check_result": null,
+          "pool_remaining": null,
+          "warning": null,
+          "source": "local_formula_d8",
+          "evaluated_total": 22,
+          "policy": "sum"
+        }
+      ],
+      "details": [
+        {
+          "entity": "验证角色",
+          "field": "hp",
+          "old": 29,
+          "new": 7,
+          "max": 29
+        },
+        {
+          "hit": true,
+          "damage": 22,
+          "attack": 17,
+          "defense": 13,
+          "geometry": {
+            "distance": 1,
+            "cover": 0,
+            "range_penalty": 0,
+            "high": false,
+            "rubble_dn": 0,
+            "surround_positions": 1
+          }
+        }
+      ],
+      "input_signature": "d2c3a770954ee1bb42407214564884edad26351d8de59ba116aca51ca106f97f"
+    },
+    "npc-5a666cc1487648a69330d06f4071f8ae": {
+      "id": "npc-5a666cc1487648a69330d06f4071f8ae",
+      "signature": "ac3d74b76c01a71cbc04d208ab1c8a0e02f538f52499677fcdf9ad48dababaa2",
+      "status": "written",
+      "at": "2026-11-04T23:07:37+08:00",
+      "action": "end_turn",
+      "narration": "村民感染者G 行动",
+      "rolls": [],
+      "details": []
+    },
+    "c777003b-d1fe-4c0e-be59-6d0f3d5048d4": {
+      "id": "c777003b-d1fe-4c0e-be59-6d0f3d5048d4",
+      "signature": "8227119686f5096af71cc552d3053b660c066811ff8fbbd195081573ca68bd03",
+      "status": "written",
+      "at": "2026-11-04T23:09:20+08:00",
+      "action": "attack",
+      "narration": "验证角色 · 攻击",
+      "rolls": [
+        {
+          "expr_raw": "3d8 | 验证角色→村民感染者G 命中",
+          "expr_resolved": "(3)d8 = 3d8",
+          "label": "验证角色→村民感染者G 命中",
+          "dice_count": 3,
+          "rolls": [
+            4,
+            6,
+            1
+          ],
+          "explodes": [],
+          "all_rolls": [
+            4,
+            6,
+            1
+          ],
+          "total": 11,
+          "breakdown": "4+6+1=11",
+          "crits_count": 0,
+          "fumbles_count": 1,
+          "is_crit": false,
+          "is_fumble": false,
+          "dn": null,
+          "check_result": null,
+          "pool_remaining": null,
+          "warning": null,
+          "source": "local_formula_d8",
+          "evaluated_total": 11,
+          "policy": "sum"
+        },
+        {
+          "expr_raw": "2d8 | 村民感染者G evade",
+          "expr_resolved": "(2)d8 = 2d8",
+          "label": "村民感染者G evade",
+          "dice_count": 2,
+          "rolls": [
+            8,
+            3
+          ],
+          "explodes": [
+            {
+              "index": 0,
+              "trigger": 8,
+              "bonus_roll": 8
+            },
+            {
+              "index": 0,
+              "trigger": 8,
+              "bonus_roll": 8
+            },
+            {
+              "index": 0,
+              "trigger": 8,
+              "bonus_roll": 7
+            }
+          ],
+          "all_rolls": [
+            8,
+            3,
+            8,
+            8,
+            7
+          ],
+          "total": 34,
+          "breakdown": "8+3+8(追骰)+8(追骰)+7(追骰)=34",
+          "crits_count": 3,
+          "fumbles_count": 0,
+          "is_crit": false,
+          "is_fumble": false,
+          "dn": null,
+          "check_result": null,
+          "pool_remaining": null,
+          "warning": null,
+          "source": "local_formula_d8",
+          "evaluated_total": 34,
+          "policy": "sum"
+        }
+      ],
+      "details": [
+        {
+          "entity": "验证角色",
+          "field": "equipment.ammo.current_mag",
+          "old": 8,
+          "new": 7,
+          "max": null
+        },
+        {
+          "hit": false,
+          "damage": 0,
+          "attack": 11,
+          "defense": 34,
+          "geometry": {
+            "distance": 1,
+            "cover": 0,
+            "range_penalty": 0,
+            "high": false,
+            "rubble_dn": 0,
+            "surround_positions": 1
+          }
+        }
+      ],
+      "input_signature": "87080b000062adb4f1a087d88377a5201ba6462bc591291c68126519a11e39a6"
+    },
+    "qa-special-resolution-001": {
+      "id": "qa-special-resolution-001",
+      "signature": "84a728815b1a17a36c85cf6a5f92e51cff920c2c129f74ea676a119f913651d6",
+      "status": "written",
+      "at": "2026-11-04T23:10:57+08:00",
+      "action": "patch",
+      "narration": "隔离验收：特殊效果由测试 DM 回传确认，继续原游标。",
+      "rolls": [],
+      "details": []
+    },
+    "41bf93f1-ccc6-4e73-9f18-faf691608bc2": {
+      "id": "41bf93f1-ccc6-4e73-9f18-faf691608bc2",
+      "signature": "7da212d628bea5dae5e4c0c0abb1d1b3242b589f1302305e84145878d00aca76",
+      "status": "written",
+      "at": "2026-11-04T23:11:11+08:00",
+      "action": "end_turn",
+      "narration": "验证角色 · 结束回合",
+      "rolls": [],
+      "details": [
+        {
+          "note": "下一单位失去行动能力；等待DM advance确认，不会自动跳过"
+        }
+      ],
+      "input_signature": "68bb81814c8c88f8da3a8c9d8696d886f28ab50816f4a58a244651f2f3a3c232"
+    },
+    "def90d67-ccfb-40ac-a831-86c7fb752cf7": {
+      "id": "def90d67-ccfb-40ac-a831-86c7fb752cf7",
+      "signature": "f9dc632c5894a96196293f83b1a9ffb951d1a3a9588dd2ad924de5d5177ec9da",
+      "status": "written",
+      "paused": false
+    },
+    "npc-603092b5610e473792e7744eaf6935f3": {
+      "id": "npc-603092b5610e473792e7744eaf6935f3",
+      "signature": "2684be23cecc7d68d6bc3c0e5b9e4f4463aadb42abca9fd16ce9a0ac3d662dd5",
+      "status": "written",
+      "at": "2026-11-04T23:11:11+08:00",
+      "action": "advance",
+      "narration": "村民感染者F 行动",
+      "rolls": [],
+      "details": []
+    },
+    "npc-a7e986698c864464afcb18840eed828c": {
+      "id": "npc-a7e986698c864464afcb18840eed828c",
+      "signature": "aab1dab9928796a37b1de3b95f056d899930c0b1ab45a1f212b245922ffb1cd0",
+      "status": "written",
+      "at": "2026-11-04T23:11:13+08:00",
+      "action": "game_wait_defense",
+      "narration": "村民感染者G 攻击 验证角色，请选择防御",
+      "rolls": [],
+      "details": []
+    },
+    "440132bf-cd34-4140-9e4a-dcbe603fdf01": {
+      "id": "440132bf-cd34-4140-9e4a-dcbe603fdf01",
+      "signature": "3e20813d0e70a362b7ad79352ea658c434b9f71c010eb4c78db286faea4687cd",
+      "status": "written",
+      "at": "2026-11-04T23:12:27+08:00",
+      "action": "attack",
+      "narration": "队伍已失去行动能力。结果已保存，交回当前剧情。",
+      "rolls": [
+        {
+          "expr_raw": "3d8 | 村民感染者G→验证角色 命中",
+          "expr_resolved": "(3)d8 = 3d8",
+          "label": "村民感染者G→验证角色 命中",
+          "dice_count": 3,
+          "rolls": [
+            3,
+            2,
+            2
+          ],
+          "explodes": [],
+          "all_rolls": [
+            3,
+            2,
+            2
+          ],
+          "total": 7,
+          "breakdown": "3+2+2=7",
+          "crits_count": 0,
+          "fumbles_count": 0,
+          "is_crit": false,
+          "is_fumble": false,
+          "dn": null,
+          "check_result": null,
+          "pool_remaining": null,
+          "warning": null,
+          "source": "local_formula_d8",
+          "evaluated_total": 7,
+          "policy": "sum"
+        },
+        {
+          "expr_raw": "4d8 | 村民感染者G→验证角色 伤害",
+          "expr_resolved": "(4)d8 = 4d8",
+          "label": "村民感染者G→验证角色 伤害",
+          "dice_count": 4,
+          "rolls": [
+            4,
+            7,
+            3,
+            3
+          ],
+          "explodes": [],
+          "all_rolls": [
+            4,
+            7,
+            3,
+            3
+          ],
+          "total": 17,
+          "breakdown": "4+7+3+3=17",
+          "crits_count": 0,
+          "fumbles_count": 0,
+          "is_crit": false,
+          "is_fumble": false,
+          "dn": null,
+          "check_result": null,
+          "pool_remaining": null,
+          "warning": null,
+          "source": "local_formula_d8",
+          "evaluated_total": 17,
+          "policy": "sum"
+        }
+      ],
+      "details": [
+        {
+          "entity": "验证角色",
+          "field": "hp",
+          "old": 7,
+          "new": -10,
+          "max": 29
+        },
+        {
+          "hit": true,
+          "damage": 17,
+          "attack": 7,
+          "defense": 4.0,
+          "geometry": {
+            "distance": 1,
+            "cover": 0,
+            "range_penalty": 0,
+            "high": false,
+            "rubble_dn": 0,
+            "surround_positions": 1
+          }
+        },
+        {
+          "outcome": "defeat"
+        }
+      ],
+      "input_signature": "c329666add83a7cc3616cecd7772144d58b0ada1e642ab2297b74f102296f9f7"
+    },
+    "qa-story-received-001": {
+      "id": "qa-story-received-001",
+      "signature": "2df4bb22075c2ab55c7e1b203ed6c04d4f0beb0eb9abe18c7a9869e2866dfac7",
+      "status": "written",
+      "at": "2026-11-04T23:15:43+08:00",
+      "action": "story",
+      "narration": "隔离验收完成：战斗结果已接回叙事，角色与弹药继续使用已保存状态。",
+      "rolls": [],
+      "details": []
+    }
+  },
+  "handoff": {
+    "event": "440132bf-cd34-4140-9e4a-dcbe603fdf01",
+    "battle": "dynamic-browser-start",
+    "outcome": "defeat",
+    "text": "队伍已失去行动能力。结果已保存，交回当前剧情。",
+    "status": "acknowledged"
+  },
+  "rules": {
+    "untrained": "sum"
+  },
+  "updated_at": "2026-11-04T23:15:43+08:00"
+}

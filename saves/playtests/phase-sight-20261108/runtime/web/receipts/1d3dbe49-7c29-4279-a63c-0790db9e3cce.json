@@ -1,0 +1,182 @@
+{
+  "event": {
+    "id": "1d3dbe49-7c29-4279-a63c-0790db9e3cce",
+    "expected_revision": 54,
+    "action": "attack",
+    "actor": "三军",
+    "_input_signature": "2724f1c4fc391cb2e3e026999260cfe6e21de3ad9576dc64ce74f5a0d92ea664",
+    "reason": "网页玩家操作；按已实现规则执行",
+    "narration": "三军 · 快速连射 → 感染者04；消耗 3 发，检定 41 / 防御 13，命中，伤害 22",
+    "target": "感染者04",
+    "fire_mode": "rapid",
+    "kind": "rifle",
+    "defense": "evade"
+  },
+  "receipt": {
+    "id": "1d3dbe49-7c29-4279-a63c-0790db9e3cce",
+    "signature": "fcaab3dc5cdc9820b8d1146a7aa3ff12fd07e592846669a7e1e6e081639ae0cc",
+    "status": "written",
+    "at": "2026-11-08T00:19:06+08:00",
+    "action": "attack",
+    "narration": "三军 · 快速连射 → 感染者04；消耗 3 发，检定 41 / 防御 13，命中，伤害 22",
+    "rolls": [
+      {
+        "expr_raw": "6d8 | 三军→感染者04 命中",
+        "expr_resolved": "(6)d8 = 6d8",
+        "label": "三军→感染者04 命中",
+        "dice_count": 6,
+        "rolls": [
+          4,
+          3,
+          7,
+          8,
+          1,
+          8
+        ],
+        "explodes": [
+          {
+            "index": 3,
+            "trigger": 8,
+            "bonus_roll": 7
+          },
+          {
+            "index": 5,
+            "trigger": 8,
+            "bonus_roll": 3
+          }
+        ],
+        "all_rolls": [
+          4,
+          3,
+          7,
+          8,
+          1,
+          8,
+          7,
+          3
+        ],
+        "total": 41,
+        "breakdown": "4+3+7+8+1+8+7(追骰)+3(追骰)=41",
+        "crits_count": 2,
+        "fumbles_count": 1,
+        "is_crit": false,
+        "is_fumble": false,
+        "dn": null,
+        "check_result": null,
+        "pool_remaining": null,
+        "warning": null,
+        "source": "local_formula_d8",
+        "evaluated_total": 41,
+        "policy": "sum"
+      },
+      {
+        "expr_raw": "3d8 | 感染者04 evade",
+        "expr_resolved": "(3)d8 = 3d8",
+        "label": "感染者04 evade",
+        "dice_count": 3,
+        "rolls": [
+          3,
+          1,
+          8
+        ],
+        "explodes": [
+          {
+            "index": 2,
+            "trigger": 8,
+            "bonus_roll": 1
+          }
+        ],
+        "all_rolls": [
+          3,
+          1,
+          8,
+          1
+        ],
+        "total": 13,
+        "breakdown": "3+1+8+1(追骰)=13",
+        "crits_count": 1,
+        "fumbles_count": 1,
+        "is_crit": false,
+        "is_fumble": false,
+        "dn": null,
+        "check_result": null,
+        "pool_remaining": null,
+        "warning": null,
+        "source": "local_formula_d8",
+        "evaluated_total": 13,
+        "policy": "sum"
+      },
+      {
+        "expr_raw": "4d8 | 三军→感染者04 伤害",
+        "expr_resolved": "(4)d8 = 4d8",
+        "label": "三军→感染者04 伤害",
+        "dice_count": 4,
+        "rolls": [
+          6,
+          4,
+          7,
+          5
+        ],
+        "explodes": [],
+        "all_rolls": [
+          6,
+          4,
+          7,
+          5
+        ],
+        "total": 22,
+        "breakdown": "6+4+7+5=22",
+        "crits_count": 0,
+        "fumbles_count": 0,
+        "is_crit": false,
+        "is_fumble": false,
+        "dn": null,
+        "check_result": null,
+        "pool_remaining": null,
+        "warning": null,
+        "source": "local_formula_d8",
+        "evaluated_total": 22,
+        "policy": "sum"
+      }
+    ],
+    "details": [
+      {
+        "entity": "三军",
+        "field": "equipment.ammo.current_mag",
+        "old": 59,
+        "new": 56,
+        "max": null
+      },
+      {
+        "fire_mode": "rapid",
+        "rounds": 3,
+        "costs": [
+          "main"
+        ],
+        "damage_policy": "firearms-v1"
+      },
+      {
+        "entity": "感染者04",
+        "field": "hp",
+        "old": 7,
+        "new": -15,
+        "max": 17
+      },
+      {
+        "hit": true,
+        "damage": 22,
+        "attack": 41,
+        "defense": 13,
+        "geometry": {
+          "distance": 2,
+          "cover": 0,
+          "range_penalty": 0,
+          "high": false,
+          "rubble_dn": 0,
+          "surround_positions": 0
+        }
+      }
+    ],
+    "input_signature": "2724f1c4fc391cb2e3e026999260cfe6e21de3ad9576dc64ce74f5a0d92ea664"
+  }
+}

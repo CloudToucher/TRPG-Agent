@@ -1,0 +1,82 @@
+{
+  "event": {
+    "id": "dynamic-browser-start",
+    "expected_revision": 1,
+    "action": "start",
+    "reason": "isolated browser check",
+    "narration": "隔离验证：真实敌人副本；测试玩家不是正式角色"
+  },
+  "receipt": {
+    "id": "dynamic-browser-start",
+    "signature": "12dde058b12778da296595539110c6ceec96e2421d2c86e5d8f47b3e1c44813f",
+    "status": "written",
+    "at": "2026-11-04T22:48:28+08:00",
+    "action": "start",
+    "narration": "隔离验证：真实敌人副本；测试玩家不是正式角色",
+    "rolls": [
+      {
+        "expr_raw": "5d8 | 验证角色 先攻",
+        "expr_resolved": "(5)d8 = 5d8",
+        "label": "验证角色 先攻",
+        "dice_count": 5,
+        "rolls": [
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "explodes": [],
+        "all_rolls": [
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "total": 10,
+        "breakdown": "2+2+2+2+2=10",
+        "crits_count": 0,
+        "fumbles_count": 0,
+        "is_crit": false,
+        "is_fumble": false,
+        "dn": null,
+        "check_result": null,
+        "pool_remaining": null,
+        "warning": null,
+        "source": "local_formula_d8",
+        "evaluated_total": 10,
+        "policy": "sum"
+      },
+      {
+        "expr_raw": "2d8 | 村民感染者F 先攻",
+        "expr_resolved": "(2)d8 = 2d8",
+        "label": "村民感染者F 先攻",
+        "dice_count": 2,
+        "rolls": [
+          2,
+          2
+        ],
+        "explodes": [],
+        "all_rolls": [
+          2,
+          2
+        ],
+        "total": 4,
+        "breakdown": "2+2=4",
+        "crits_count": 0,
+        "fumbles_count": 0,
+        "is_crit": false,
+        "is_fumble": false,
+        "dn": null,
+        "check_result": null,
+        "pool_remaining": null,
+        "warning": null,
+        "source": "local_formula_d8",
+        "evaluated_total": 4,
+        "policy": "sum"
+      }
+    ],
+    "details": []
+  }
+}

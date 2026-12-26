@@ -1,0 +1,82 @@
+{
+  "event": {
+    "id": "browser-scene-0001",
+    "expected_revision": 0,
+    "action": "scene",
+    "reason": "隔离浏览器验证；不改变正式剧情",
+    "narration": "【隔离验证】模板角色与真实敌人卡副本。此场景仅测试网页操作。",
+    "scene": "隔离验证 · 街道战术桌",
+    "viewer": "验证角色",
+    "rules": {
+      "untrained": "sum"
+    },
+    "board": {
+      "cols": 17,
+      "rows": 13,
+      "terrain": {
+        "5,3": {
+          "type": "cover"
+        },
+        "5,4": {
+          "type": "wall"
+        },
+        "6,4": {
+          "type": "rubble"
+        },
+        "3,2": {
+          "type": "high"
+        },
+        "4,5": {
+          "type": "difficult"
+        },
+        "9,3": {
+          "type": "fire"
+        }
+      }
+    },
+    "units": [
+      {
+        "path": "characters/active/验证角色.md",
+        "type": "player",
+        "side": "party",
+        "position": [
+          3,
+          4
+        ]
+      },
+      {
+        "path": "assets/active_enemies/村民感染者F.md",
+        "type": "enemy",
+        "side": "enemy",
+        "position": [
+          6,
+          3
+        ],
+        "disclose": [
+          "hp"
+        ],
+        "group": "村民感染者"
+      },
+      {
+        "path": "assets/active_enemies/村民感染者G.md",
+        "type": "enemy",
+        "side": "enemy",
+        "position": [
+          8,
+          4
+        ],
+        "group": "村民感染者"
+      }
+    ]
+  },
+  "receipt": {
+    "id": "browser-scene-0001",
+    "signature": "aa2cf207c6bb0d99bf63eb619501b61e55ea90e10931d1cd7785b29bdb1f6fdd",
+    "status": "written",
+    "at": "2026-11-04T22:08:36+08:00",
+    "action": "scene",
+    "narration": "【隔离验证】模板角色与真实敌人卡副本。此场景仅测试网页操作。",
+    "rolls": [],
+    "details": []
+  }
+}

@@ -1,0 +1,3023 @@
+{
+  "schema": 1,
+  "revision": 15,
+  "viewer": "凛",
+  "scene": "湮灭大厅 · 三方混战",
+  "narration": "NPC 已暂停：该单位的策略尚需 Claude Code 指定或实现。可回 Claude Code 对话。",
+  "mode": "combat",
+  "units": {
+    "凛": {
+      "id": "凛",
+      "name": "凛",
+      "controller": "玩家",
+      "appearance": "",
+      "stats": {
+        "str": 3,
+        "agi": 4,
+        "con": 3,
+        "per": 4,
+        "int": 4,
+        "wil": 5,
+        "hp": 26,
+        "hp_max": 26,
+        "sp": 34,
+        "sp_max": 34,
+        "ep": 20,
+        "ep_max": 20,
+        "pp": 0
+      },
+      "skills": {
+        "melee": 1,
+        "shoot": 3,
+        "evade": 2,
+        "block": 0,
+        "first_aid": 1,
+        "search": 1,
+        "stealth": 1,
+        "survive": 1,
+        "mechanic": 0,
+        "electronic": 1,
+        "knowledge": 2,
+        "persuade": 1,
+        "intimidate": 0,
+        "insight": 1,
+        "construct": 3
+      },
+      "equipment": {
+        "weapon": "M4A1 卡宾枪",
+        "kind": "rifle",
+        "base_dmg": 4,
+        "armor": 1,
+        "firearm": {
+          "action": "auto",
+          "needs_cycle": false,
+          "jammed": false
+        },
+        "ammo": {
+          "current_mag": 30,
+          "mag_capacity": 30,
+          "magazines": [
+            30,
+            30,
+            30
+          ],
+          "spare_mags": 3
+        },
+        "sidearm": {
+          "weapon": "Glock 19",
+          "kind": "pistol",
+          "base_dmg": 3,
+          "armor": 0,
+          "firearm": {
+            "action": "semi",
+            "needs_cycle": false,
+            "jammed": false
+          },
+          "ammo": {
+            "current_mag": 15,
+            "mag_capacity": 15,
+            "magazines": [
+              15
+            ],
+            "spare_mags": 1
+          }
+        }
+      },
+      "tier": 3,
+      "inventory": [
+        {
+          "name": "手雷",
+          "quantity": 2,
+          "weight": "0.4kg",
+          "note": "破片手雷",
+          "row": 1471,
+          "item_id": "38ce07b3f9d20f54"
+        },
+        {
+          "name": "燃烧瓶",
+          "quantity": 1,
+          "weight": "0.8kg",
+          "note": "自制燃烧瓶",
+          "row": 1498,
+          "item_id": "54cae1e5574535d0"
+        },
+        {
+          "name": "急救针",
+          "quantity": 2,
+          "weight": "0.1kg",
+          "note": "战地止痛兴奋剂",
+          "row": 1527,
+          "item_id": "3395b47e018932d6"
+        },
+        {
+          "name": "源能安瓿",
+          "quantity": 2,
+          "weight": "0.1kg",
+          "note": "回复源能",
+          "row": 1558,
+          "item_id": "d7008469da5fcf90"
+        }
+      ],
+      "load_limit": 15,
+      "equipment_rows": [],
+      "status_rows": [],
+      "status": [],
+      "item_rules": {
+        "急救针": {
+          "actions": {
+            "注射": {
+              "cost": "sub",
+              "consume": 1,
+              "numbers": {
+                "hp": 6
+              },
+              "remove_status": []
+            }
+          }
+        },
+        "源能安瓿": {
+          "actions": {
+            "吸收": {
+              "cost": "free",
+              "consume": 1,
+              "numbers": {
+                "sp": 8
+              }
+            }
+          }
+        }
+      },
+      "abilities": [
+        "thunder_chain",
+        "flame_lance",
+        "void_pull",
+        "blink_step",
+        "time_ripple",
+        "meteor_call"
+      ],
+      "visual": {
+        "model": "rin"
+      },
+      "monster_rank": "",
+      "behavior": "manual",
+      "combat_rules": {},
+      "revision": "874a236ff090fe3ec0ced1bb1f17e573f60e09c4a30ffd7f546b705570aabd1c",
+      "path": "characters/active/凛.md",
+      "type": "player",
+      "side": "party",
+      "position": [
+        5,
+        6
+      ],
+      "disclose": [],
+      "known_info": "",
+      "group": null,
+      "speed": 3,
+      "removed": false,
+      "initiative": 501,
+      "actions": {
+        "main": 0,
+        "sub": 0,
+        "reaction": 1,
+        "movement": 0,
+        "move_started": true
+      },
+      "guarding": true
+    },
+    "铁岸": {
+      "id": "铁岸",
+      "name": "铁岸",
+      "controller": "友军 NPC",
+      "appearance": "",
+      "stats": {
+        "str": 5,
+        "agi": 2,
+        "con": 5,
+        "per": 2,
+        "int": 2,
+        "wil": 3,
+        "hp": 34,
+        "hp_max": 34,
+        "sp": 16,
+        "sp_max": 16,
+        "ep": 10,
+        "ep_max": 10,
+        "pp": 0
+      },
+      "skills": {
+        "melee": 3,
+        "evade": 1,
+        "block": 2,
+        "construct": 1
+      },
+      "equipment": {
+        "weapon": "破城重锤",
+        "kind": "melee",
+        "base_dmg": 3,
+        "armor": 2,
+        "shield": "塔盾"
+      },
+      "tier": 3,
+      "inventory": [],
+      "load_limit": 25,
+      "equipment_rows": [],
+      "status_rows": [],
+      "status": [],
+      "item_rules": {},
+      "abilities": [
+        "aegis_shield",
+        "blade_storm",
+        "frost_nova"
+      ],
+      "visual": {
+        "model": "bulwark"
+      },
+      "monster_rank": "",
+      "behavior": "skill_pattern",
+      "combat_rules": {
+        "pattern": [
+          "aegis_shield",
+          "blade_storm",
+          "frost_nova"
+        ]
+      },
+      "revision": "b98dc5dd622aadf841e506970c020d2c38015b503361a95408f8d9d0a6fb120f",
+      "path": "characters/active/铁岸.md",
+      "type": "npc",
+      "side": "party",
+      "position": [
+        3,
+        5
+      ],
+      "disclose": [
+        "hp"
+      ],
+      "known_info": "肩背厚重、整块塔盾压在身前的壮汉，步伐沉稳。",
+      "group": null,
+      "speed": 3,
+      "removed": false,
+      "initiative": 4,
+      "actions": {
+        "main": 1,
+        "sub": 1,
+        "reaction": 1,
+        "movement": 3,
+        "move_started": false
+      }
+    },
+    "薇尔": {
+      "id": "薇尔",
+      "name": "薇尔",
+      "controller": "友军 NPC",
+      "appearance": "",
+      "stats": {
+        "str": 2,
+        "agi": 3,
+        "con": 3,
+        "per": 4,
+        "int": 4,
+        "wil": 4,
+        "hp": 22,
+        "hp_max": 22,
+        "sp": 24,
+        "sp_max": 24,
+        "ep": 14,
+        "ep_max": 14,
+        "pp": 0
+      },
+      "skills": {
+        "shoot": 2,
+        "evade": 2,
+        "first_aid": 3,
+        "construct": 2
+      },
+      "equipment": {
+        "weapon": "MP5 冲锋枪",
+        "kind": "pistol",
+        "base_dmg": 3,
+        "armor": 0,
+        "firearm": {
+          "action": "auto",
+          "needs_cycle": false,
+          "jammed": false
+        },
+        "ammo": {
+          "current_mag": 30,
+          "mag_capacity": 30,
+          "magazines": [
+            30,
+            30
+          ],
+          "spare_mags": 2
+        }
+      },
+      "tier": 3,
+      "inventory": [],
+      "load_limit": 10,
+      "equipment_rows": [],
+      "status_rows": [],
+      "status": [],
+      "item_rules": {},
+      "abilities": [
+        "heal_rain",
+        "aegis_shield"
+      ],
+      "visual": {
+        "model": "healer"
+      },
+      "monster_rank": "",
+      "behavior": "skill_pattern",
+      "combat_rules": {
+        "pattern": [
+          "heal_rain",
+          "aegis_shield"
+        ]
+      },
+      "revision": "5b4da20a91ca3c02f5dc31d177ab825aafe681441fc88d47d41455193a2dd778",
+      "path": "characters/active/薇尔.md",
+      "type": "npc",
+      "side": "party",
+      "position": [
+        2,
+        8
+      ],
+      "disclose": [
+        "hp"
+      ],
+      "known_info": "披着长斗篷的纤细身影，腰间挂着药囊，手里是一把短冲锋枪。",
+      "group": null,
+      "speed": 3,
+      "removed": false,
+      "initiative": 23,
+      "actions": {
+        "main": 1,
+        "sub": 1,
+        "reaction": 1,
+        "movement": 3,
+        "move_started": false
+      }
+    },
+    "黑棘·克罗": {
+      "id": "黑棘·克罗",
+      "name": "黑棘·克罗",
+      "controller": "未标注",
+      "appearance": "",
+      "stats": {
+        "str": 5,
+        "agi": 4,
+        "con": 4,
+        "per": 3,
+        "int": 2,
+        "wil": 3,
+        "hp": 32,
+        "hp_max": 32,
+        "sp": 18,
+        "sp_max": 18,
+        "ep": 10,
+        "ep_max": 10,
+        "pp": 0
+      },
+      "skills": {
+        "melee": 3,
+        "evade": 2,
+        "construct": 1
+      },
+      "equipment": {
+        "weapon": "双手重剑",
+        "kind": "melee",
+        "base_dmg": 3,
+        "armor": 2
+      },
+      "tier": 3,
+      "inventory": [],
+      "load_limit": 25,
+      "equipment_rows": [],
+      "status_rows": [],
+      "status": [],
+      "item_rules": {},
+      "abilities": [
+        "blade_storm",
+        "time_ripple"
+      ],
+      "visual": {
+        "model": "mercenary"
+      },
+      "monster_rank": "elite",
+      "behavior": "boss_pattern",
+      "combat_rules": {
+        "pattern": [
+          "time_ripple",
+          "blade_storm"
+        ]
+      },
+      "revision": "19b7226e176e195355058346581a0895d51e98bf2ebe4d220943fce0a578ffff",
+      "path": "assets/active_enemies/黑棘·克罗.md",
+      "type": "enemy",
+      "side": "enemy",
+      "position": [
+        19,
+        -2
+      ],
+      "disclose": [
+        "hp"
+      ],
+      "known_info": "黑棘佣兵队长。黑色护甲上钉着倒刺，重剑横在肩上。",
+      "group": null,
+      "speed": 3,
+      "removed": false,
+      "initiative": 29,
+      "actions": {
+        "main": 1,
+        "sub": 1,
+        "reaction": 1,
+        "movement": 3,
+        "move_started": false
+      }
+    },
+    "黑棘·术士": {
+      "id": "黑棘·术士",
+      "name": "黑棘·术士",
+      "controller": "未标注",
+      "appearance": "",
+      "stats": {
+        "str": 2,
+        "agi": 3,
+        "con": 3,
+        "per": 4,
+        "int": 5,
+        "wil": 5,
+        "hp": 22,
+        "hp_max": 22,
+        "sp": 30,
+        "sp_max": 30,
+        "ep": 10,
+        "ep_max": 10,
+        "pp": 0
+      },
+      "skills": {
+        "evade": 2,
+        "construct": 3
+      },
+      "equipment": {
+        "weapon": "符文短杖",
+        "kind": "melee",
+        "base_dmg": 1,
+        "armor": 0
+      },
+      "tier": 3,
+      "inventory": [],
+      "load_limit": 10,
+      "equipment_rows": [],
+      "status_rows": [],
+      "status": [],
+      "item_rules": {},
+      "abilities": [
+        "meteor_call",
+        "flame_lance",
+        "void_pull"
+      ],
+      "visual": {
+        "model": "warlock"
+      },
+      "monster_rank": "",
+      "behavior": "boss_pattern",
+      "combat_rules": {
+        "pattern": [
+          "flame_lance",
+          "void_pull",
+          "meteor_call"
+        ]
+      },
+      "revision": "45d93b12f8f4dd60a95cbefa880742bbc66eb0507cd5fc941bccd01374c56347",
+      "path": "assets/active_enemies/黑棘·术士.md",
+      "type": "enemy",
+      "side": "enemy",
+      "position": [
+        20,
+        -5
+      ],
+      "disclose": [
+        "hp"
+      ],
+      "known_info": "兜帽下只看得到下颌，长袍袖口缠着发亮的符线。",
+      "group": null,
+      "speed": 3,
+      "removed": false,
+      "initiative": 13,
+      "actions": {
+        "main": 1,
+        "sub": 1,
+        "reaction": 1,
+        "movement": 3,
+        "move_started": false
+      }
+    },
+    "黑棘·狙手": {
+      "id": "黑棘·狙手",
+      "name": "黑棘·狙手",
+      "controller": "未标注",
+      "appearance": "",
+      "stats": {
+        "str": 3,
+        "agi": 4,
+        "con": 3,
+        "per": 5,
+        "int": 3,
+        "wil": 3,
+        "hp": 20,
+        "hp_max": 20,
+        "sp": 0,
+        "sp_max": 0,
+        "ep": 10,
+        "ep_max": 10,
+        "pp": 0
+      },
+      "skills": {
+        "shoot": 3,
+        "evade": 2
+      },
+      "equipment": {
+        "ammo": {
+          "current_mag": 4,
+          "mag_capacity": 5,
+          "magazines": [
+            5,
+            5,
+            5
+          ],
+          "spare_mags": 3
+        },
+        "armor": 0,
+        "base_dmg": 5,
+        "firearm": {
+          "action": "bolt",
+          "jammed": false,
+          "needs_cycle": true
+        },
+        "kind": "rifle",
+        "weapon": "M24 狙击步枪"
+      },
+      "tier": 3,
+      "inventory": [],
+      "load_limit": 15,
+      "equipment_rows": [],
+      "status_rows": [],
+      "status": [],
+      "item_rules": {},
+      "abilities": [],
+      "visual": {
+        "model": "sniper"
+      },
+      "monster_rank": "",
+      "behavior": "aggressive_nearest",
+      "combat_rules": {
+        "fire_mode": "aim"
+      },
+      "revision": "3cf752b2568f7efe2179bb6df04b381f8ab37cfc25210901b222497c22740885",
+      "path": "assets/active_enemies/黑棘·狙手.md",
+      "type": "enemy",
+      "side": "enemy",
+      "position": [
+        20,
+        0
+      ],
+      "disclose": [
+        "hp"
+      ],
+      "known_info": "趴伏姿态的瘦长身影，步枪比人还长，枪口挂着消音器。",
+      "group": null,
+      "speed": 3,
+      "removed": false,
+      "initiative": 32,
+      "actions": {
+        "main": 0,
+        "sub": 1,
+        "reaction": 1,
+        "movement": 3,
+        "move_started": false
+      }
+    },
+    "黑棘·医官": {
+      "id": "黑棘·医官",
+      "name": "黑棘·医官",
+      "controller": "未标注",
+      "appearance": "",
+      "stats": {
+        "str": 2,
+        "agi": 3,
+        "con": 3,
+        "per": 4,
+        "int": 4,
+        "wil": 4,
+        "hp": 20,
+        "hp_max": 20,
+        "sp": 22,
+        "sp_max": 22,
+        "ep": 10,
+        "ep_max": 10,
+        "pp": 0
+      },
+      "skills": {
+        "shoot": 2,
+        "evade": 2,
+        "first_aid": 3,
+        "construct": 2
+      },
+      "equipment": {
+        "weapon": "USP 手枪",
+        "kind": "pistol",
+        "base_dmg": 3,
+        "armor": 0,
+        "firearm": {
+          "action": "semi",
+          "needs_cycle": false,
+          "jammed": false
+        },
+        "ammo": {
+          "current_mag": 12,
+          "mag_capacity": 12,
+          "magazines": [
+            12,
+            12
+          ],
+          "spare_mags": 2
+        }
+      },
+      "tier": 3,
+      "inventory": [],
+      "load_limit": 10,
+      "equipment_rows": [],
+      "status_rows": [],
+      "status": [],
+      "item_rules": {},
+      "abilities": [
+        "heal_rain",
+        "aegis_shield"
+      ],
+      "visual": {
+        "model": "healer"
+      },
+      "monster_rank": "",
+      "behavior": "boss_pattern",
+      "combat_rules": {
+        "pattern": [
+          "heal_rain",
+          "aegis_shield"
+        ]
+      },
+      "revision": "9160959c7d3c2724bd9f12644039dccbe72028ef7231c215161e2a06571d064e",
+      "path": "assets/active_enemies/黑棘·医官.md",
+      "type": "enemy",
+      "side": "enemy",
+      "position": [
+        19,
+        0
+      ],
+      "disclose": [
+        "hp"
+      ],
+      "known_info": "背着红十字药箱的佣兵，手枪压得很低。",
+      "group": null,
+      "speed": 3,
+      "removed": false,
+      "initiative": 16,
+      "actions": {
+        "main": 1,
+        "sub": 1,
+        "reaction": 1,
+        "movement": 3,
+        "move_started": false
+      }
+    },
+    "泯灭者": {
+      "id": "泯灭者",
+      "name": "泯灭者",
+      "controller": "未标注",
+      "appearance": "",
+      "stats": {
+        "str": 7,
+        "agi": 3,
+        "con": 7,
+        "per": 4,
+        "int": 3,
+        "wil": 6,
+        "hp": 120,
+        "hp_max": 120,
+        "sp": 99,
+        "sp_max": 99,
+        "ep": 0,
+        "ep_max": 0,
+        "pp": 0
+      },
+      "skills": {
+        "melee": 3,
+        "evade": 1,
+        "construct": 3
+      },
+      "equipment": {
+        "weapon": "撕裂巨臂",
+        "kind": "melee",
+        "base_dmg": 4,
+        "armor": 3
+      },
+      "tier": 3,
+      "inventory": [],
+      "load_limit": 35,
+      "equipment_rows": [],
+      "status_rows": [],
+      "status": [],
+      "item_rules": {},
+      "abilities": [
+        "boss_quake",
+        "boss_breath",
+        "boss_roar",
+        "boss_drain",
+        "boss_phase",
+        "boss_summon"
+      ],
+      "visual": {
+        "model": "annihilator"
+      },
+      "monster_rank": "boss",
+      "behavior": "boss_pattern",
+      "combat_rules": {
+        "spawns": [
+          "裂隙爪牙1",
+          "裂隙爪牙2"
+        ],
+        "melee_damage_dice": 5,
+        "pattern": [
+          "boss_breath",
+          "boss_quake",
+          "boss_summon",
+          "boss_drain",
+          "boss_roar",
+          "boss_phase"
+        ]
+      },
+      "revision": "9ddcc289575385660b655b6f11834ebbde3a04030a8ed54434870679ea7dc5bd",
+      "path": "assets/active_enemies/泯灭者.md",
+      "type": "enemy",
+      "side": "neutral",
+      "position": [
+        10,
+        3
+      ],
+      "disclose": [
+        "hp"
+      ],
+      "known_info": "高过两人的灰白巨躯，胸口裂开一道竖向深腔，三片骨板从背后张开；每一步都让地面开裂。",
+      "group": null,
+      "speed": 2,
+      "removed": false,
+      "initiative": 15,
+      "actions": {
+        "main": 1,
+        "sub": 1,
+        "reaction": 1,
+        "movement": 2,
+        "move_started": false
+      }
+    },
+    "裂隙爪牙1": {
+      "id": "裂隙爪牙1",
+      "name": "裂隙爪牙1",
+      "controller": "未标注",
+      "appearance": "",
+      "stats": {
+        "str": 4,
+        "agi": 3,
+        "con": 3,
+        "per": 2,
+        "int": 0,
+        "wil": 1,
+        "hp": 16,
+        "hp_max": 16,
+        "sp": 0,
+        "sp_max": 0,
+        "ep": 0,
+        "ep_max": 0,
+        "pp": 0
+      },
+      "skills": {
+        "melee": 2,
+        "evade": 1
+      },
+      "equipment": {
+        "weapon": "爪击",
+        "kind": "melee",
+        "base_dmg": 2,
+        "armor": 1
+      },
+      "tier": 3,
+      "inventory": [],
+      "load_limit": 20,
+      "equipment_rows": [],
+      "status_rows": [],
+      "status": [],
+      "item_rules": {},
+      "abilities": [],
+      "visual": {
+        "model": "rift-spawn"
+      },
+      "monster_rank": "",
+      "behavior": "aggressive_nearest",
+      "combat_rules": {
+        "melee_damage_dice": 3
+      },
+      "revision": "c984fcdabfa41cfb6d0855624709f253226850137159e5b9b1f113a029098d94",
+      "path": "assets/active_enemies/裂隙爪牙1.md",
+      "type": "enemy",
+      "side": "neutral",
+      "position": [
+        10,
+        1
+      ],
+      "disclose": [
+        "hp"
+      ],
+      "known_info": "从裂隙里爬出的扭曲四足体，空心胸腔里亮着一点冷光。",
+      "group": null,
+      "speed": 3,
+      "removed": true
+    },
+    "裂隙爪牙2": {
+      "id": "裂隙爪牙2",
+      "name": "裂隙爪牙2",
+      "controller": "未标注",
+      "appearance": "",
+      "stats": {
+        "str": 4,
+        "agi": 3,
+        "con": 3,
+        "per": 2,
+        "int": 0,
+        "wil": 1,
+        "hp": 16,
+        "hp_max": 16,
+        "sp": 0,
+        "sp_max": 0,
+        "ep": 0,
+        "ep_max": 0,
+        "pp": 0
+      },
+      "skills": {
+        "melee": 2,
+        "evade": 1
+      },
+      "equipment": {
+        "weapon": "爪击",
+        "kind": "melee",
+        "base_dmg": 2,
+        "armor": 1
+      },
+      "tier": 3,
+      "inventory": [],
+      "load_limit": 20,
+      "equipment_rows": [],
+      "status_rows": [],
+      "status": [],
+      "item_rules": {},
+      "abilities": [],
+      "visual": {
+        "model": "rift-spawn"
+      },
+      "monster_rank": "",
+      "behavior": "aggressive_nearest",
+      "combat_rules": {
+        "melee_damage_dice": 3
+      },
+      "revision": "14d5e0b6fc6a33c2eedde3c2d2428186a5ce722bc812e1ff7308c36adba05c10",
+      "path": "assets/active_enemies/裂隙爪牙2.md",
+      "type": "enemy",
+      "side": "neutral",
+      "position": [
+        11,
+        5
+      ],
+      "disclose": [
+        "hp"
+      ],
+      "known_info": "从裂隙里爬出的扭曲四足体，空心胸腔里亮着一点冷光。",
+      "group": null,
+      "speed": 3,
+      "removed": true
+    }
+  },
+  "board": {
+    "cols": 22,
+    "rows": 17,
+    "terrain": {
+      "0,0": {
+        "type": "wall"
+      },
+      "0,16": {
+        "type": "wall"
+      },
+      "1,0": {
+        "type": "wall"
+      },
+      "1,16": {
+        "type": "wall"
+      },
+      "3,-1": {
+        "type": "wall"
+      },
+      "3,15": {
+        "type": "wall"
+      },
+      "4,-2": {
+        "type": "wall"
+      },
+      "4,14": {
+        "type": "wall"
+      },
+      "5,-2": {
+        "type": "wall"
+      },
+      "5,14": {
+        "type": "wall"
+      },
+      "6,-3": {
+        "type": "wall"
+      },
+      "6,13": {
+        "type": "wall"
+      },
+      "8,-4": {
+        "type": "wall"
+      },
+      "8,12": {
+        "type": "wall"
+      },
+      "9,-4": {
+        "type": "wall"
+      },
+      "9,12": {
+        "type": "wall"
+      },
+      "10,-5": {
+        "type": "wall"
+      },
+      "10,11": {
+        "type": "wall"
+      },
+      "11,-5": {
+        "type": "wall"
+      },
+      "11,11": {
+        "type": "wall"
+      },
+      "13,-6": {
+        "type": "wall"
+      },
+      "13,10": {
+        "type": "wall"
+      },
+      "14,-7": {
+        "type": "wall"
+      },
+      "14,9": {
+        "type": "wall"
+      },
+      "15,-7": {
+        "type": "wall"
+      },
+      "15,9": {
+        "type": "wall"
+      },
+      "16,-8": {
+        "type": "wall"
+      },
+      "16,8": {
+        "type": "wall"
+      },
+      "18,-9": {
+        "type": "wall"
+      },
+      "18,7": {
+        "type": "wall"
+      },
+      "19,-9": {
+        "type": "wall"
+      },
+      "19,7": {
+        "type": "wall"
+      },
+      "20,-10": {
+        "type": "wall"
+      },
+      "20,6": {
+        "type": "wall"
+      },
+      "21,-10": {
+        "type": "wall"
+      },
+      "21,6": {
+        "type": "wall"
+      },
+      "21,-8": {
+        "type": "wall"
+      },
+      "21,-7": {
+        "type": "wall"
+      },
+      "21,-6": {
+        "type": "wall"
+      },
+      "21,-4": {
+        "type": "wall"
+      },
+      "21,-3": {
+        "type": "wall"
+      },
+      "21,-2": {
+        "type": "wall"
+      },
+      "21,0": {
+        "type": "wall"
+      },
+      "21,1": {
+        "type": "wall"
+      },
+      "21,2": {
+        "type": "wall"
+      },
+      "21,4": {
+        "type": "wall"
+      },
+      "21,5": {
+        "type": "wall"
+      },
+      "10,2": {
+        "type": "high"
+      },
+      "10,4": {
+        "type": "high"
+      },
+      "9,4": {
+        "type": "high"
+      },
+      "11,3": {
+        "type": "high"
+      },
+      "9,3": {
+        "type": "high"
+      },
+      "11,2": {
+        "type": "high"
+      },
+      "10,3": {
+        "type": "high"
+      },
+      "7,2": {
+        "type": "wall"
+      },
+      "7,8": {
+        "type": "wall"
+      },
+      "13,-1": {
+        "type": "wall"
+      },
+      "13,5": {
+        "type": "wall"
+      },
+      "6,5": {
+        "type": "cover"
+      },
+      "14,1": {
+        "type": "cover"
+      },
+      "10,-1": {
+        "type": "cover"
+      },
+      "10,7": {
+        "type": "cover"
+      },
+      "5,3": {
+        "type": "cover"
+      },
+      "15,4": {
+        "type": "cover"
+      },
+      "8,-1": {
+        "type": "cover"
+      },
+      "12,7": {
+        "type": "cover"
+      },
+      "4,1": {
+        "type": "rubble"
+      },
+      "5,1": {
+        "type": "rubble"
+      },
+      "16,-5": {
+        "type": "rubble"
+      },
+      "17,-5": {
+        "type": "rubble"
+      },
+      "8,10": {
+        "type": "rubble"
+      },
+      "9,10": {
+        "type": "rubble"
+      },
+      "3,11": {
+        "type": "water"
+      },
+      "4,10": {
+        "type": "water"
+      },
+      "3,12": {
+        "type": "water"
+      },
+      "4,11": {
+        "type": "water"
+      },
+      "17,5": {
+        "type": "water"
+      },
+      "18,4": {
+        "type": "water"
+      },
+      "18,-7": {
+        "type": "darkness"
+      },
+      "19,-7": {
+        "type": "darkness"
+      },
+      "18,5": {
+        "type": "darkness"
+      },
+      "19,5": {
+        "type": "darkness"
+      }
+    }
+  },
+  "combat": {
+    "id": "boss-arena-start-20261109",
+    "order": [
+      "凛",
+      "黑棘·狙手",
+      "黑棘·克罗",
+      "薇尔",
+      "黑棘·医官",
+      "泯灭者",
+      "黑棘·术士",
+      "铁岸"
+    ],
+    "cursor": 2,
+    "round": 1,
+    "turn": 3,
+    "paused": true,
+    "pending_effects": [],
+    "attackers": {},
+    "zones": [],
+    "npc_error": "NPC 已暂停：该单位的策略尚需 Claude Code 指定或实现。可回 Claude Code 对话。"
+  },
+  "requests": {},
+  "events": [
+    {
+      "id": "boss-arena-scene-20261109",
+      "at": "2026-11-10T00:28:20+08:00",
+      "action": "scene",
+      "narration": "废弃大厅的穹顶漏下灰光。中央高台上，那东西缓缓转过身；东侧阴影里，黑棘佣兵已经举起了武器。",
+      "rolls": [],
+      "round": null,
+      "turn": null
+    },
+    {
+      "id": "boss-arena-start-20261109",
+      "at": "2026-11-10T00:28:20+08:00",
+      "action": "start",
+      "narration": "凛先动。高台上的巨躯发出低沉的共鸣。",
+      "rolls": [
+        {
+          "expr_raw": "105d8 | 凛 先攻",
+          "expr_resolved": "(105)d8 = 105d8",
+          "label": "凛 先攻",
+          "dice_count": 105,
+          "rolls": [
+            3,
+            2,
+            1,
+            7,
+            7,
+            2,
+            5,
+            8,
+            4,
+            5,
+            2,
+            1,
+            2,
+            2,
+            7,
+            6,
+            1,
+            3,
+            4,
+            5,
+            5,
+            6,
+            8,
+            4,
+            2,
+            8,
+            2,
+            3,
+            6,
+            2,
+            3,
+            6,
+            2,
+            2,
+            2,
+            2,
+            3,
+            5,
+            4,
+            2,
+            1,
+            1,
+            4,
+            7,
+            6,
+            8,
+            2,
+            8,
+            1,
+            2,
+            7,
+            4,
+            1,
+            2,
+            2,
+            2,
+            6,
+            2,
+            3,
+            6,
+            8,
+            2,
+            4,
+            4,
+            8,
+            8,
+            1,
+            4,
+            2,
+            5,
+            6,
+            8,
+            8,
+            1,
+            2,
+            8,
+            4,
+            7,
+            7,
+            7,
+            4,
+            1,
+            8,
+            3,
+            3,
+            4,
+            6,
+            3,
+            1,
+            5,
+            2,
+            5,
+            8,
+            3,
+            4,
+            3,
+            3,
+            3,
+            4,
+            6,
+            8,
+            7,
+            6,
+            7,
+            4
+          ],
+          "explodes": [
+            {
+              "index": 7,
+              "trigger": 8,
+              "bonus_roll": 1
+            },
+            {
+              "index": 22,
+              "trigger": 8,
+              "bonus_roll": 7
+            },
+            {
+              "index": 25,
+              "trigger": 8,
+              "bonus_roll": 7
+            },
+            {
+              "index": 45,
+              "trigger": 8,
+              "bonus_roll": 1
+            },
+            {
+              "index": 47,
+              "trigger": 8,
+              "bonus_roll": 6
+            },
+            {
+              "index": 60,
+              "trigger": 8,
+              "bonus_roll": 1
+            },
+            {
+              "index": 64,
+              "trigger": 8,
+              "bonus_roll": 2
+            },
+            {
+              "index": 65,
+              "trigger": 8,
+              "bonus_roll": 5
+            },
+            {
+              "index": 71,
+              "trigger": 8,
+              "bonus_roll": 5
+            },
+            {
+              "index": 72,
+              "trigger": 8,
+              "bonus_roll": 5
+            },
+            {
+              "index": 75,
+              "trigger": 8,
+              "bonus_roll": 4
+            },
+            {
+              "index": 82,
+              "trigger": 8,
+              "bonus_roll": 1
+            },
+            {
+              "index": 92,
+              "trigger": 8,
+              "bonus_roll": 5
+            },
+            {
+              "index": 100,
+              "trigger": 8,
+              "bonus_roll": 7
+            }
+          ],
+          "all_rolls": [
+            3,
+            2,
+            1,
+            7,
+            7,
+            2,
+            5,
+            8,
+            4,
+            5,
+            2,
+            1,
+            2,
+            2,
+            7,
+            6,
+            1,
+            3,
+            4,
+            5,
+            5,
+            6,
+            8,
+            4,
+            2,
+            8,
+            2,
+            3,
+            6,
+            2,
+            3,
+            6,
+            2,
+            2,
+            2,
+            2,
+            3,
+            5,
+            4,
+            2,
+            1,
+            1,
+            4,
+            7,
+            6,
+            8,
+            2,
+            8,
+            1,
+            2,
+            7,
+            4,
+            1,
+            2,
+            2,
+            2,
+            6,
+            2,
+            3,
+            6,
+            8,
+            2,
+            4,
+            4,
+            8,
+            8,
+            1,
+            4,
+            2,
+            5,
+            6,
+            8,
+            8,
+            1,
+            2,
+            8,
+            4,
+            7,
+            7,
+            7,
+            4,
+            1,
+            8,
+            3,
+            3,
+            4,
+            6,
+            3,
+            1,
+            5,
+            2,
+            5,
+            8,
+            3,
+            4,
+            3,
+            3,
+            3,
+            4,
+            6,
+            8,
+            7,
+            6,
+            7,
+            4,
+            1,
+            7,
+            7,
+            1,
+            6,
+            1,
+            2,
+            5,
+            5,
+            5,
+            4,
+            1,
+            5,
+            7
+          ],
+          "total": 501,
+          "breakdown": "3+2+1+7+7+2+5+8+4+5+2+1+2+2+7+6+1+3+4+5+5+6+8+4+2+8+2+3+6+2+3+6+2+2+2+2+3+5+4+2+1+1+4+7+6+8+2+8+1+2+7+4+1+2+2+2+6+2+3+6+8+2+4+4+8+8+1+4+2+5+6+8+8+1+2+8+4+7+7+7+4+1+8+3+3+4+6+3+1+5+2+5+8+3+4+3+3+3+4+6+8+7+6+7+4+1(追骰)+7(追骰)+7(追骰)+1(追骰)+6(追骰)+1(追骰)+2(追骰)+5(追骰)+5(追骰)+5(追骰)+4(追骰)+1(追骰)+5(追骰)+7(追骰)=501",
+          "crits_count": 14,
+          "fumbles_count": 11,
+          "is_crit": false,
+          "is_fumble": false,
+          "dn": null,
+          "check_result": null,
+          "pool_remaining": null,
+          "warning": null,
+          "source": "local_formula_d8",
+          "evaluated_total": 501,
+          "policy": "sum"
+        },
+        {
+          "expr_raw": "2d8 | 铁岸 先攻",
+          "expr_resolved": "(2)d8 = 2d8",
+          "label": "铁岸 先攻",
+          "dice_count": 2,
+          "rolls": [
+            1,
+            3
+          ],
+          "explodes": [],
+          "all_rolls": [
+            1,
+            3
+          ],
+          "total": 4,
+          "breakdown": "1+3=4",
+          "crits_count": 0,
+          "fumbles_count": 1,
+          "is_crit": false,
+          "is_fumble": false,
+          "dn": null,
+          "check_result": null,
+          "pool_remaining": null,
+          "warning": null,
+          "source": "local_formula_d8",
+          "evaluated_total": 4,
+          "policy": "sum"
+        },
+        {
+          "expr_raw": "4d8 | 薇尔 先攻",
+          "expr_resolved": "(4)d8 = 4d8",
+          "label": "薇尔 先攻",
+          "dice_count": 4,
+          "rolls": [
+            6,
+            6,
+            4,
+            7
+          ],
+          "explodes": [],
+          "all_rolls": [
+            6,
+            6,
+            4,
+            7
+          ],
+          "total": 23,
+          "breakdown": "6+6+4+7=23",
+          "crits_count": 0,
+          "fumbles_count": 0,
+          "is_crit": false,
+          "is_fumble": false,
+          "dn": null,
+          "check_result": null,
+          "pool_remaining": null,
+          "warning": null,
+          "source": "local_formula_d8",
+          "evaluated_total": 23,
+          "policy": "sum"
+        },
+        {
+          "expr_raw": "5d8 | 黑棘·克罗 先攻",
+          "expr_resolved": "(5)d8 = 5d8",
+          "label": "黑棘·克罗 先攻",
+          "dice_count": 5,
+          "rolls": [
+            3,
+            4,
+            8,
+            5,
+            3
+          ],
+          "explodes": [
+            {
+              "index": 2,
+              "trigger": 8,
+              "bonus_roll": 6
+            }
+          ],
+          "all_rolls": [
+            3,
+            4,
+            8,
+            5,
+            3,
+            6
+          ],
+          "total": 29,
+          "breakdown": "3+4+8+5+3+6(追骰)=29",
+          "crits_count": 1,
+          "fumbles_count": 0,
+          "is_crit": false,
+          "is_fumble": false,
+          "dn": null,
+          "check_result": null,
+          "pool_remaining": null,
+          "warning": null,
+          "source": "local_formula_d8",
+          "evaluated_total": 29,
+          "policy": "sum"
+        },
+        {
+          "expr_raw": "4d8 | 黑棘·术士 先攻",
+          "expr_resolved": "(4)d8 = 4d8",
+          "label": "黑棘·术士 先攻",
+          "dice_count": 4,
+          "rolls": [
+            4,
+            4,
+            2,
+            3
+          ],
+          "explodes": [],
+          "all_rolls": [
+            4,
+            4,
+            2,
+            3
+          ],
+          "total": 13,
+          "breakdown": "4+4+2+3=13",
+          "crits_count": 0,
+          "fumbles_count": 0,
+          "is_crit": false,
+          "is_fumble": false,
+          "dn": null,
+          "check_result": null,
+          "pool_remaining": null,
+          "warning": null,
+          "source": "local_formula_d8",
+          "evaluated_total": 13,
+          "policy": "sum"
+        },
+        {
+          "expr_raw": "5d8 | 黑棘·狙手 先攻",
+          "expr_resolved": "(5)d8 = 5d8",
+          "label": "黑棘·狙手 先攻",
+          "dice_count": 5,
+          "rolls": [
+            3,
+            8,
+            3,
+            7,
+            4
+          ],
+          "explodes": [
+            {
+              "index": 1,
+              "trigger": 8,
+              "bonus_roll": 7
+            }
+          ],
+          "all_rolls": [
+            3,
+            8,
+            3,
+            7,
+            4,
+            7
+          ],
+          "total": 32,
+          "breakdown": "3+8+3+7+4+7(追骰)=32",
+          "crits_count": 1,
+          "fumbles_count": 0,
+          "is_crit": false,
+          "is_fumble": false,
+          "dn": null,
+          "check_result": null,
+          "pool_remaining": null,
+          "warning": null,
+          "source": "local_formula_d8",
+          "evaluated_total": 32,
+          "policy": "sum"
+        },
+        {
+          "expr_raw": "4d8 | 黑棘·医官 先攻",
+          "expr_resolved": "(4)d8 = 4d8",
+          "label": "黑棘·医官 先攻",
+          "dice_count": 4,
+          "rolls": [
+            3,
+            1,
+            7,
+            5
+          ],
+          "explodes": [],
+          "all_rolls": [
+            3,
+            1,
+            7,
+            5
+          ],
+          "total": 16,
+          "breakdown": "3+1+7+5=16",
+          "crits_count": 0,
+          "fumbles_count": 1,
+          "is_crit": false,
+          "is_fumble": false,
+          "dn": null,
+          "check_result": null,
+          "pool_remaining": null,
+          "warning": null,
+          "source": "local_formula_d8",
+          "evaluated_total": 16,
+          "policy": "sum"
+        },
+        {
+          "expr_raw": "3d8 | 泯灭者 先攻",
+          "expr_resolved": "(3)d8 = 3d8",
+          "label": "泯灭者 先攻",
+          "dice_count": 3,
+          "rolls": [
+            5,
+            7,
+            3
+          ],
+          "explodes": [],
+          "all_rolls": [
+            5,
+            7,
+            3
+          ],
+          "total": 15,
+          "breakdown": "5+7+3=15",
+          "crits_count": 0,
+          "fumbles_count": 0,
+          "is_crit": false,
+          "is_fumble": false,
+          "dn": null,
+          "check_result": null,
+          "pool_remaining": null,
+          "warning": null,
+          "source": "local_formula_d8",
+          "evaluated_total": 15,
+          "policy": "sum"
+        }
+      ],
+      "round": null,
+      "turn": null
+    },
+    {
+      "id": "d0c1571a-29cc-4447-ba9f-913918709a0f",
+      "at": "2026-11-10T20:05:22+08:00",
+      "action": "move",
+      "narration": "凛 · 尝试移动，实际前进 3 格",
+      "rolls": [],
+      "round": 1,
+      "turn": 1,
+      "costs": [
+        "sub"
+      ],
+      "intended_destination": [
+        5,
+        6
+      ],
+      "intended_path": [
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "expected_cost": 3,
+      "stopped": "",
+      "cost": 3,
+      "actor": "凛",
+      "path": [
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "visibility": {
+        "凛": [
+          "凛",
+          "泯灭者",
+          "薇尔",
+          "裂隙爪牙1",
+          "裂隙爪牙2",
+          "铁岸",
+          "黑棘·克罗",
+          "黑棘·医官",
+          "黑棘·狙手"
+        ]
+      }
+    },
+    {
+      "id": "020f5604-fc11-45a4-a948-4c16ad3b0d74",
+      "at": "2026-11-10T20:05:38+08:00",
+      "action": "game_guard",
+      "narration": "凛 · 防御姿态；到下回合开始前闪避 +2d8",
+      "rolls": [],
+      "round": 1,
+      "turn": 1,
+      "actor": "凛",
+      "visibility": {
+        "凛": [
+          "凛",
+          "泯灭者",
+          "薇尔",
+          "裂隙爪牙1",
+          "裂隙爪牙2",
+          "铁岸",
+          "黑棘·克罗",
+          "黑棘·医官",
+          "黑棘·术士",
+          "黑棘·狙手"
+        ]
+      }
+    },
+    {
+      "id": "8996f801-e72b-43c9-93b1-0c049eb711ce",
+      "at": "2026-11-10T20:05:44+08:00",
+      "action": "end_turn",
+      "narration": "凛 · 结束回合",
+      "rolls": [],
+      "round": 1,
+      "turn": 1,
+      "actor": "凛",
+      "visibility": {
+        "凛": [
+          "凛",
+          "泯灭者",
+          "薇尔",
+          "裂隙爪牙1",
+          "裂隙爪牙2",
+          "铁岸",
+          "黑棘·克罗",
+          "黑棘·医官",
+          "黑棘·术士",
+          "黑棘·狙手"
+        ]
+      }
+    },
+    {
+      "id": "0c4c0d18-29cc-4716-8494-d37c7bf041b1",
+      "at": "2026-11-10T20:05:47+08:00",
+      "action": "pause",
+      "narration": "NPC 将从已保存的位置继续行动。",
+      "rolls": []
+    },
+    {
+      "id": "npc-9e1c997d84234e009813d8dc31fb09c7",
+      "at": "2026-11-10T20:05:47+08:00",
+      "action": "attack",
+      "narration": "黑棘·狙手 · 精准射击 → 凛；消耗 1 发，检定 31 / 防御 31，未命中",
+      "rolls": [
+        {
+          "expr_raw": "6d8 | 黑棘·狙手→凛 命中",
+          "expr_resolved": "(6)d8 = 6d8",
+          "label": "黑棘·狙手→凛 命中",
+          "dice_count": 6,
+          "rolls": [
+            6,
+            5,
+            8,
+            1,
+            3,
+            5
+          ],
+          "explodes": [
+            {
+              "index": 2,
+              "trigger": 8,
+              "bonus_roll": 3
+            }
+          ],
+          "all_rolls": [
+            6,
+            5,
+            8,
+            1,
+            3,
+            5,
+            3
+          ],
+          "total": 31,
+          "breakdown": "6+5+8+1+3+5+3(追骰)=31",
+          "crits_count": 1,
+          "fumbles_count": 1,
+          "is_crit": false,
+          "is_fumble": false,
+          "dn": null,
+          "check_result": null,
+          "pool_remaining": null,
+          "warning": null,
+          "source": "local_formula_d8",
+          "evaluated_total": 31,
+          "policy": "sum"
+        },
+        {
+          "expr_raw": "7d8 | 凛 evade",
+          "expr_resolved": "(7)d8 = 7d8",
+          "label": "凛 evade",
+          "dice_count": 7,
+          "rolls": [
+            2,
+            3,
+            2,
+            8,
+            4,
+            5,
+            4
+          ],
+          "explodes": [
+            {
+              "index": 3,
+              "trigger": 8,
+              "bonus_roll": 3
+            }
+          ],
+          "all_rolls": [
+            2,
+            3,
+            2,
+            8,
+            4,
+            5,
+            4,
+            3
+          ],
+          "total": 31,
+          "breakdown": "2+3+2+8+4+5+4+3(追骰)=31",
+          "crits_count": 1,
+          "fumbles_count": 0,
+          "is_crit": false,
+          "is_fumble": false,
+          "dn": null,
+          "check_result": null,
+          "pool_remaining": null,
+          "warning": null,
+          "source": "local_formula_d8",
+          "evaluated_total": 31,
+          "policy": "sum"
+        }
+      ],
+      "round": 1,
+      "turn": 2,
+      "costs": [
+        "main"
+      ],
+      "damage": 0,
+      "hit": false,
+      "defense": "evade",
+      "actor": "黑棘·狙手",
+      "target": "凛",
+      "kind": "rifle",
+      "fire_mode": "aim",
+      "visibility": {
+        "凛": [
+          "凛",
+          "泯灭者",
+          "薇尔",
+          "裂隙爪牙1",
+          "裂隙爪牙2",
+          "铁岸",
+          "黑棘·克罗",
+          "黑棘·医官",
+          "黑棘·术士",
+          "黑棘·狙手"
+        ]
+      }
+    },
+    {
+      "id": "npc-fdfcc2775b8c42a1b18e7b70ce2a8c91",
+      "at": "2026-11-10T20:05:48+08:00",
+      "action": "end_turn",
+      "narration": "黑棘·狙手 结束回合",
+      "rolls": [],
+      "round": 1,
+      "turn": 2,
+      "actor": "黑棘·狙手",
+      "visibility": {
+        "凛": [
+          "凛",
+          "泯灭者",
+          "薇尔",
+          "裂隙爪牙1",
+          "裂隙爪牙2",
+          "铁岸",
+          "黑棘·克罗",
+          "黑棘·医官",
+          "黑棘·术士",
+          "黑棘·狙手"
+        ]
+      }
+    },
+    {
+      "id": "hold-93a24d7db8f04071b59b4f790b98cea4",
+      "at": "2026-11-10T20:05:50+08:00",
+      "action": "game_pause",
+      "narration": "NPC 已暂停：该单位的策略尚需 Claude Code 指定或实现。可回 Claude Code 对话。",
+      "rolls": [],
+      "round": 1,
+      "turn": 3,
+      "visibility": {
+        "凛": [
+          "凛",
+          "泯灭者",
+          "薇尔",
+          "裂隙爪牙1",
+          "裂隙爪牙2",
+          "铁岸",
+          "黑棘·克罗",
+          "黑棘·医官",
+          "黑棘·术士",
+          "黑棘·狙手"
+        ]
+      }
+    },
+    {
+      "id": "492a57d2-70f1-467a-a5e8-cc33035c1b7a",
+      "at": "2026-11-10T20:05:58+08:00",
+      "action": "pause",
+      "narration": "NPC 将从已保存的位置继续行动。",
+      "rolls": []
+    },
+    {
+      "id": "hold-ff611256356b488e9f07709241a0e0de",
+      "at": "2026-11-10T20:05:59+08:00",
+      "action": "game_pause",
+      "narration": "NPC 已暂停：该单位的策略尚需 Claude Code 指定或实现。可回 Claude Code 对话。",
+      "rolls": [],
+      "round": 1,
+      "turn": 3,
+      "visibility": {
+        "凛": [
+          "凛",
+          "泯灭者",
+          "薇尔",
+          "裂隙爪牙1",
+          "裂隙爪牙2",
+          "铁岸",
+          "黑棘·克罗",
+          "黑棘·医官",
+          "黑棘·术士",
+          "黑棘·狙手"
+        ]
+      }
+    },
+    {
+      "id": "d183fa60-5f42-4780-845c-8b29416b390b",
+      "at": "2026-11-10T20:06:01+08:00",
+      "action": "pause",
+      "narration": "NPC 将从已保存的位置继续行动。",
+      "rolls": []
+    },
+    {
+      "id": "hold-1af4fb5ee3424e3297d27a773fd5011d",
+      "at": "2026-11-10T20:06:03+08:00",
+      "action": "game_pause",
+      "narration": "NPC 已暂停：该单位的策略尚需 Claude Code 指定或实现。可回 Claude Code 对话。",
+      "rolls": [],
+      "round": 1,
+      "turn": 3,
+      "visibility": {
+        "凛": [
+          "凛",
+          "泯灭者",
+          "薇尔",
+          "裂隙爪牙1",
+          "裂隙爪牙2",
+          "铁岸",
+          "黑棘·克罗",
+          "黑棘·医官",
+          "黑棘·术士",
+          "黑棘·狙手"
+        ]
+      }
+    },
+    {
+      "id": "e2795fb6-c8d5-40c4-9a64-568538001e2c",
+      "at": "2026-11-10T20:06:19+08:00",
+      "action": "pause",
+      "narration": "NPC 将从已保存的位置继续行动。",
+      "rolls": []
+    },
+    {
+      "id": "hold-31257b3a1c794e66a1ba500ff01454ea",
+      "at": "2026-11-10T20:06:20+08:00",
+      "action": "game_pause",
+      "narration": "NPC 已暂停：该单位的策略尚需 Claude Code 指定或实现。可回 Claude Code 对话。",
+      "rolls": [],
+      "round": 1,
+      "turn": 3,
+      "visibility": {
+        "凛": [
+          "凛",
+          "泯灭者",
+          "薇尔",
+          "裂隙爪牙1",
+          "裂隙爪牙2",
+          "铁岸",
+          "黑棘·克罗",
+          "黑棘·医官",
+          "黑棘·术士",
+          "黑棘·狙手"
+        ]
+      }
+    }
+  ],
+  "receipts": {
+    "boss-arena-scene-20261109": {
+      "id": "boss-arena-scene-20261109",
+      "signature": "2d608814d9d845c7c9562df30a2169c9c3f90d5cb0693b8c5ae9e9b5a652bfce",
+      "status": "written",
+      "at": "2026-11-10T00:28:20+08:00",
+      "action": "scene",
+      "narration": "废弃大厅的穹顶漏下灰光。中央高台上，那东西缓缓转过身；东侧阴影里，黑棘佣兵已经举起了武器。",
+      "rolls": [],
+      "details": []
+    },
+    "boss-arena-start-20261109": {
+      "id": "boss-arena-start-20261109",
+      "signature": "27d29336957ab57f383800a459a26c8c3a80b16ce4407723da7b1ab5e62ed265",
+      "status": "written",
+      "at": "2026-11-10T00:28:20+08:00",
+      "action": "start",
+      "narration": "凛先动。高台上的巨躯发出低沉的共鸣。",
+      "rolls": [
+        {
+          "expr_raw": "105d8 | 凛 先攻",
+          "expr_resolved": "(105)d8 = 105d8",
+          "label": "凛 先攻",
+          "dice_count": 105,
+          "rolls": [
+            3,
+            2,
+            1,
+            7,
+            7,
+            2,
+            5,
+            8,
+            4,
+            5,
+            2,
+            1,
+            2,
+            2,
+            7,
+            6,
+            1,
+            3,
+            4,
+            5,
+            5,
+            6,
+            8,
+            4,
+            2,
+            8,
+            2,
+            3,
+            6,
+            2,
+            3,
+            6,
+            2,
+            2,
+            2,
+            2,
+            3,
+            5,
+            4,
+            2,
+            1,
+            1,
+            4,
+            7,
+            6,
+            8,
+            2,
+            8,
+            1,
+            2,
+            7,
+            4,
+            1,
+            2,
+            2,
+            2,
+            6,
+            2,
+            3,
+            6,
+            8,
+            2,
+            4,
+            4,
+            8,
+            8,
+            1,
+            4,
+            2,
+            5,
+            6,
+            8,
+            8,
+            1,
+            2,
+            8,
+            4,
+            7,
+            7,
+            7,
+            4,
+            1,
+            8,
+            3,
+            3,
+            4,
+            6,
+            3,
+            1,
+            5,
+            2,
+            5,
+            8,
+            3,
+            4,
+            3,
+            3,
+            3,
+            4,
+            6,
+            8,
+            7,
+            6,
+            7,
+            4
+          ],
+          "explodes": [
+            {
+              "index": 7,
+              "trigger": 8,
+              "bonus_roll": 1
+            },
+            {
+              "index": 22,
+              "trigger": 8,
+              "bonus_roll": 7
+            },
+            {
+              "index": 25,
+              "trigger": 8,
+              "bonus_roll": 7
+            },
+            {
+              "index": 45,
+              "trigger": 8,
+              "bonus_roll": 1
+            },
+            {
+              "index": 47,
+              "trigger": 8,
+              "bonus_roll": 6
+            },
+            {
+              "index": 60,
+              "trigger": 8,
+              "bonus_roll": 1
+            },
+            {
+              "index": 64,
+              "trigger": 8,
+              "bonus_roll": 2
+            },
+            {
+              "index": 65,
+              "trigger": 8,
+              "bonus_roll": 5
+            },
+            {
+              "index": 71,
+              "trigger": 8,
+              "bonus_roll": 5
+            },
+            {
+              "index": 72,
+              "trigger": 8,
+              "bonus_roll": 5
+            },
+            {
+              "index": 75,
+              "trigger": 8,
+              "bonus_roll": 4
+            },
+            {
+              "index": 82,
+              "trigger": 8,
+              "bonus_roll": 1
+            },
+            {
+              "index": 92,
+              "trigger": 8,
+              "bonus_roll": 5
+            },
+            {
+              "index": 100,
+              "trigger": 8,
+              "bonus_roll": 7
+            }
+          ],
+          "all_rolls": [
+            3,
+            2,
+            1,
+            7,
+            7,
+            2,
+            5,
+            8,
+            4,
+            5,
+            2,
+            1,
+            2,
+            2,
+            7,
+            6,
+            1,
+            3,
+            4,
+            5,
+            5,
+            6,
+            8,
+            4,
+            2,
+            8,
+            2,
+            3,
+            6,
+            2,
+            3,
+            6,
+            2,
+            2,
+            2,
+            2,
+            3,
+            5,
+            4,
+            2,
+            1,
+            1,
+            4,
+            7,
+            6,
+            8,
+            2,
+            8,
+            1,
+            2,
+            7,
+            4,
+            1,
+            2,
+            2,
+            2,
+            6,
+            2,
+            3,
+            6,
+            8,
+            2,
+            4,
+            4,
+            8,
+            8,
+            1,
+            4,
+            2,
+            5,
+            6,
+            8,
+            8,
+            1,
+            2,
+            8,
+            4,
+            7,
+            7,
+            7,
+            4,
+            1,
+            8,
+            3,
+            3,
+            4,
+            6,
+            3,
+            1,
+            5,
+            2,
+            5,
+            8,
+            3,
+            4,
+            3,
+            3,
+            3,
+            4,
+            6,
+            8,
+            7,
+            6,
+            7,
+            4,
+            1,
+            7,
+            7,
+            1,
+            6,
+            1,
+            2,
+            5,
+            5,
+            5,
+            4,
+            1,
+            5,
+            7
+          ],
+          "total": 501,
+          "breakdown": "3+2+1+7+7+2+5+8+4+5+2+1+2+2+7+6+1+3+4+5+5+6+8+4+2+8+2+3+6+2+3+6+2+2+2+2+3+5+4+2+1+1+4+7+6+8+2+8+1+2+7+4+1+2+2+2+6+2+3+6+8+2+4+4+8+8+1+4+2+5+6+8+8+1+2+8+4+7+7+7+4+1+8+3+3+4+6+3+1+5+2+5+8+3+4+3+3+3+4+6+8+7+6+7+4+1(追骰)+7(追骰)+7(追骰)+1(追骰)+6(追骰)+1(追骰)+2(追骰)+5(追骰)+5(追骰)+5(追骰)+4(追骰)+1(追骰)+5(追骰)+7(追骰)=501",
+          "crits_count": 14,
+          "fumbles_count": 11,
+          "is_crit": false,
+          "is_fumble": false,
+          "dn": null,
+          "check_result": null,
+          "pool_remaining": null,
+          "warning": null,
+          "source": "local_formula_d8",
+          "evaluated_total": 501,
+          "policy": "sum"
+        },
+        {
+          "expr_raw": "2d8 | 铁岸 先攻",
+          "expr_resolved": "(2)d8 = 2d8",
+          "label": "铁岸 先攻",
+          "dice_count": 2,
+          "rolls": [
+            1,
+            3
+          ],
+          "explodes": [],
+          "all_rolls": [
+            1,
+            3
+          ],
+          "total": 4,
+          "breakdown": "1+3=4",
+          "crits_count": 0,
+          "fumbles_count": 1,
+          "is_crit": false,
+          "is_fumble": false,
+          "dn": null,
+          "check_result": null,
+          "pool_remaining": null,
+          "warning": null,
+          "source": "local_formula_d8",
+          "evaluated_total": 4,
+          "policy": "sum"
+        },
+        {
+          "expr_raw": "4d8 | 薇尔 先攻",
+          "expr_resolved": "(4)d8 = 4d8",
+          "label": "薇尔 先攻",
+          "dice_count": 4,
+          "rolls": [
+            6,
+            6,
+            4,
+            7
+          ],
+          "explodes": [],
+          "all_rolls": [
+            6,
+            6,
+            4,
+            7
+          ],
+          "total": 23,
+          "breakdown": "6+6+4+7=23",
+          "crits_count": 0,
+          "fumbles_count": 0,
+          "is_crit": false,
+          "is_fumble": false,
+          "dn": null,
+          "check_result": null,
+          "pool_remaining": null,
+          "warning": null,
+          "source": "local_formula_d8",
+          "evaluated_total": 23,
+          "policy": "sum"
+        },
+        {
+          "expr_raw": "5d8 | 黑棘·克罗 先攻",
+          "expr_resolved": "(5)d8 = 5d8",
+          "label": "黑棘·克罗 先攻",
+          "dice_count": 5,
+          "rolls": [
+            3,
+            4,
+            8,
+            5,
+            3
+          ],
+          "explodes": [
+            {
+              "index": 2,
+              "trigger": 8,
+              "bonus_roll": 6
+            }
+          ],
+          "all_rolls": [
+            3,
+            4,
+            8,
+            5,
+            3,
+            6
+          ],
+          "total": 29,
+          "breakdown": "3+4+8+5+3+6(追骰)=29",
+          "crits_count": 1,
+          "fumbles_count": 0,
+          "is_crit": false,
+          "is_fumble": false,
+          "dn": null,
+          "check_result": null,
+          "pool_remaining": null,
+          "warning": null,
+          "source": "local_formula_d8",
+          "evaluated_total": 29,
+          "policy": "sum"
+        },
+        {
+          "expr_raw": "4d8 | 黑棘·术士 先攻",
+          "expr_resolved": "(4)d8 = 4d8",
+          "label": "黑棘·术士 先攻",
+          "dice_count": 4,
+          "rolls": [
+            4,
+            4,
+            2,
+            3
+          ],
+          "explodes": [],
+          "all_rolls": [
+            4,
+            4,
+            2,
+            3
+          ],
+          "total": 13,
+          "breakdown": "4+4+2+3=13",
+          "crits_count": 0,
+          "fumbles_count": 0,
+          "is_crit": false,
+          "is_fumble": false,
+          "dn": null,
+          "check_result": null,
+          "pool_remaining": null,
+          "warning": null,
+          "source": "local_formula_d8",
+          "evaluated_total": 13,
+          "policy": "sum"
+        },
+        {
+          "expr_raw": "5d8 | 黑棘·狙手 先攻",
+          "expr_resolved": "(5)d8 = 5d8",
+          "label": "黑棘·狙手 先攻",
+          "dice_count": 5,
+          "rolls": [
+            3,
+            8,
+            3,
+            7,
+            4
+          ],
+          "explodes": [
+            {
+              "index": 1,
+              "trigger": 8,
+              "bonus_roll": 7
+            }
+          ],
+          "all_rolls": [
+            3,
+            8,
+            3,
+            7,
+            4,
+            7
+          ],
+          "total": 32,
+          "breakdown": "3+8+3+7+4+7(追骰)=32",
+          "crits_count": 1,
+          "fumbles_count": 0,
+          "is_crit": false,
+          "is_fumble": false,
+          "dn": null,
+          "check_result": null,
+          "pool_remaining": null,
+          "warning": null,
+          "source": "local_formula_d8",
+          "evaluated_total": 32,
+          "policy": "sum"
+        },
+        {
+          "expr_raw": "4d8 | 黑棘·医官 先攻",
+          "expr_resolved": "(4)d8 = 4d8",
+          "label": "黑棘·医官 先攻",
+          "dice_count": 4,
+          "rolls": [
+            3,
+            1,
+            7,
+            5
+          ],
+          "explodes": [],
+          "all_rolls": [
+            3,
+            1,
+            7,
+            5
+          ],
+          "total": 16,
+          "breakdown": "3+1+7+5=16",
+          "crits_count": 0,
+          "fumbles_count": 1,
+          "is_crit": false,
+          "is_fumble": false,
+          "dn": null,
+          "check_result": null,
+          "pool_remaining": null,
+          "warning": null,
+          "source": "local_formula_d8",
+          "evaluated_total": 16,
+          "policy": "sum"
+        },
+        {
+          "expr_raw": "3d8 | 泯灭者 先攻",
+          "expr_resolved": "(3)d8 = 3d8",
+          "label": "泯灭者 先攻",
+          "dice_count": 3,
+          "rolls": [
+            5,
+            7,
+            3
+          ],
+          "explodes": [],
+          "all_rolls": [
+            5,
+            7,
+            3
+          ],
+          "total": 15,
+          "breakdown": "5+7+3=15",
+          "crits_count": 0,
+          "fumbles_count": 0,
+          "is_crit": false,
+          "is_fumble": false,
+          "dn": null,
+          "check_result": null,
+          "pool_remaining": null,
+          "warning": null,
+          "source": "local_formula_d8",
+          "evaluated_total": 15,
+          "policy": "sum"
+        }
+      ],
+      "details": []
+    },
+    "d0c1571a-29cc-4447-ba9f-913918709a0f": {
+      "id": "d0c1571a-29cc-4447-ba9f-913918709a0f",
+      "signature": "8ae03c6bd1841f13dd026f2d194a5759ba9f220303335eacbf6703e7c95240be",
+      "status": "written",
+      "at": "2026-11-10T20:05:22+08:00",
+      "action": "move",
+      "narration": "凛 · 尝试移动，实际前进 3 格",
+      "rolls": [],
+      "details": [
+        {
+          "actor": "凛",
+          "path": [
+            [
+              2,
+              6
+            ],
+            [
+              3,
+              6
+            ],
+            [
+              4,
+              6
+            ],
+            [
+              5,
+              6
+            ]
+          ],
+          "cost": 3,
+          "costs": [
+            "sub"
+          ],
+          "intended_destination": [
+            5,
+            6
+          ],
+          "stopped": "",
+          "intended_path": [
+            [
+              2,
+              6
+            ],
+            [
+              3,
+              6
+            ],
+            [
+              4,
+              6
+            ],
+            [
+              5,
+              6
+            ]
+          ],
+          "expected_cost": 3
+        }
+      ],
+      "input_signature": "970ade8c68ce718975128829278eb95e35546eb9997fdc635442de5f28fbc8d9"
+    },
+    "020f5604-fc11-45a4-a948-4c16ad3b0d74": {
+      "id": "020f5604-fc11-45a4-a948-4c16ad3b0d74",
+      "signature": "c5bd3a7c04974e201b96beb48f194d86ce3986a1a6ef7accc5d92ea78cb82090",
+      "status": "written",
+      "at": "2026-11-10T20:05:38+08:00",
+      "action": "game_guard",
+      "narration": "凛 · 防御姿态；到下回合开始前闪避 +2d8",
+      "rolls": [],
+      "details": [],
+      "input_signature": "b7604436f02393e65469a61f557bca26b64a74667c30ce5a5f71107f5e7b8b25"
+    },
+    "8996f801-e72b-43c9-93b1-0c049eb711ce": {
+      "id": "8996f801-e72b-43c9-93b1-0c049eb711ce",
+      "signature": "95ef190efdbbed23e9e721a25c3575b7183ae31cc3ce3e6039a993abf29b4a75",
+      "status": "written",
+      "at": "2026-11-10T20:05:44+08:00",
+      "action": "end_turn",
+      "narration": "凛 · 结束回合",
+      "rolls": [],
+      "details": [],
+      "input_signature": "cae02cf37e4f6b68ad8b5790199fb8484ee3657d79ceb02c87863e3eb5ca6ce2"
+    },
+    "0c4c0d18-29cc-4716-8494-d37c7bf041b1": {
+      "id": "0c4c0d18-29cc-4716-8494-d37c7bf041b1",
+      "signature": "d885be174415d093541c1f779a9bfc4f38dc9909dcd34197ad4ac4ba46d19c3d",
+      "status": "written",
+      "paused": false
+    },
+    "npc-9e1c997d84234e009813d8dc31fb09c7": {
+      "id": "npc-9e1c997d84234e009813d8dc31fb09c7",
+      "signature": "d84b72de38e58adf18d812aea8b75c5f03154a087a6020eff6ee4e7fe481c63c",
+      "status": "written",
+      "at": "2026-11-10T20:05:47+08:00",
+      "action": "attack",
+      "narration": "黑棘·狙手 · 精准射击 → 凛；消耗 1 发，检定 31 / 防御 31，未命中",
+      "rolls": [
+        {
+          "expr_raw": "6d8 | 黑棘·狙手→凛 命中",
+          "expr_resolved": "(6)d8 = 6d8",
+          "label": "黑棘·狙手→凛 命中",
+          "dice_count": 6,
+          "rolls": [
+            6,
+            5,
+            8,
+            1,
+            3,
+            5
+          ],
+          "explodes": [
+            {
+              "index": 2,
+              "trigger": 8,
+              "bonus_roll": 3
+            }
+          ],
+          "all_rolls": [
+            6,
+            5,
+            8,
+            1,
+            3,
+            5,
+            3
+          ],
+          "total": 31,
+          "breakdown": "6+5+8+1+3+5+3(追骰)=31",
+          "crits_count": 1,
+          "fumbles_count": 1,
+          "is_crit": false,
+          "is_fumble": false,
+          "dn": null,
+          "check_result": null,
+          "pool_remaining": null,
+          "warning": null,
+          "source": "local_formula_d8",
+          "evaluated_total": 31,
+          "policy": "sum"
+        },
+        {
+          "expr_raw": "7d8 | 凛 evade",
+          "expr_resolved": "(7)d8 = 7d8",
+          "label": "凛 evade",
+          "dice_count": 7,
+          "rolls": [
+            2,
+            3,
+            2,
+            8,
+            4,
+            5,
+            4
+          ],
+          "explodes": [
+            {
+              "index": 3,
+              "trigger": 8,
+              "bonus_roll": 3
+            }
+          ],
+          "all_rolls": [
+            2,
+            3,
+            2,
+            8,
+            4,
+            5,
+            4,
+            3
+          ],
+          "total": 31,
+          "breakdown": "2+3+2+8+4+5+4+3(追骰)=31",
+          "crits_count": 1,
+          "fumbles_count": 0,
+          "is_crit": false,
+          "is_fumble": false,
+          "dn": null,
+          "check_result": null,
+          "pool_remaining": null,
+          "warning": null,
+          "source": "local_formula_d8",
+          "evaluated_total": 31,
+          "policy": "sum"
+        }
+      ],
+      "details": [
+        {
+          "entity": "黑棘·狙手",
+          "field": "equipment.ammo.current_mag",
+          "old": 5,
+          "new": 4,
+          "max": null
+        },
+        {
+          "fire_mode": "aim",
+          "rounds": 1,
+          "costs": [
+            "main"
+          ],
+          "damage_policy": "firearms-v1"
+        },
+        {
+          "hit": false,
+          "damage": 0,
+          "attack": 31,
+          "defense": 31,
+          "geometry": {
+            "distance": 15,
+            "cover": 0,
+            "range_penalty": 0,
+            "high": false,
+            "rubble_dn": 0,
+            "surround_positions": 0
+          }
+        }
+      ]
+    },
+    "npc-fdfcc2775b8c42a1b18e7b70ce2a8c91": {
+      "id": "npc-fdfcc2775b8c42a1b18e7b70ce2a8c91",
+      "signature": "cd8b743daf1f298b5277def4688fbff05dcd1e5a82f29ce9864b9b90445e0922",
+      "status": "written",
+      "at": "2026-11-10T20:05:48+08:00",
+      "action": "end_turn",
+      "narration": "黑棘·狙手 结束回合",
+      "rolls": [],
+      "details": []
+    },
+    "hold-93a24d7db8f04071b59b4f790b98cea4": {
+      "id": "hold-93a24d7db8f04071b59b4f790b98cea4",
+      "signature": "2f69fc954de1df13684cbeeaee2c438901a47da087e2b472f3a4a4a70df73351",
+      "status": "written",
+      "at": "2026-11-10T20:05:50+08:00",
+      "action": "game_pause",
+      "narration": "NPC 已暂停：该单位的策略尚需 Claude Code 指定或实现。可回 Claude Code 对话。",
+      "rolls": [],
+      "details": []
+    },
+    "492a57d2-70f1-467a-a5e8-cc33035c1b7a": {
+      "id": "492a57d2-70f1-467a-a5e8-cc33035c1b7a",
+      "signature": "3b4cab93aae56a284fe8c6c283876bdeef8765af496b3be1b117cea6a281c6b9",
+      "status": "written",
+      "paused": false
+    },
+    "hold-ff611256356b488e9f07709241a0e0de": {
+      "id": "hold-ff611256356b488e9f07709241a0e0de",
+      "signature": "5b2cd146016dff0f2bfb3278b43fc0aba36447668be32604abfd797d288c9e68",
+      "status": "written",
+      "at": "2026-11-10T20:05:59+08:00",
+      "action": "game_pause",
+      "narration": "NPC 已暂停：该单位的策略尚需 Claude Code 指定或实现。可回 Claude Code 对话。",
+      "rolls": [],
+      "details": []
+    },
+    "d183fa60-5f42-4780-845c-8b29416b390b": {
+      "id": "d183fa60-5f42-4780-845c-8b29416b390b",
+      "signature": "4e4cc9670a18752bbf1e32b83301ea552323deae8f64e1e3a855b4626b806167",
+      "status": "written",
+      "paused": false
+    },
+    "hold-1af4fb5ee3424e3297d27a773fd5011d": {
+      "id": "hold-1af4fb5ee3424e3297d27a773fd5011d",
+      "signature": "7b56786d1a986100c20380e0b75faa8a75f15caa8ebf4b56231023e15b165f30",
+      "status": "written",
+      "at": "2026-11-10T20:06:03+08:00",
+      "action": "game_pause",
+      "narration": "NPC 已暂停：该单位的策略尚需 Claude Code 指定或实现。可回 Claude Code 对话。",
+      "rolls": [],
+      "details": []
+    },
+    "e2795fb6-c8d5-40c4-9a64-568538001e2c": {
+      "id": "e2795fb6-c8d5-40c4-9a64-568538001e2c",
+      "signature": "17a9b8afa18b66991c6065726391c5c5e1f543609efb759378e18f0ec12b4e5a",
+      "status": "written",
+      "paused": false
+    },
+    "hold-31257b3a1c794e66a1ba500ff01454ea": {
+      "id": "hold-31257b3a1c794e66a1ba500ff01454ea",
+      "signature": "fd31a06b2922154688ae982ece970d35b597034736cfdd3590e8a12607d19a3c",
+      "status": "written",
+      "at": "2026-11-10T20:06:20+08:00",
+      "action": "game_pause",
+      "narration": "NPC 已暂停：该单位的策略尚需 Claude Code 指定或实现。可回 Claude Code 对话。",
+      "rolls": [],
+      "details": []
+    }
+  },
+  "handoff": null,
+  "rules": {
+    "untrained": "lowest",
+    "firearms": "firearms-v1",
+    "remove_incapacitated_enemies": true,
+    "factions": "free_for_all",
+    "exits": [
+      "0,7",
+      "0,9"
+    ]
+  },
+  "updated_at": "2026-11-10T20:06:20+08:00",
+  "tactical_undo": {
+    "黑棘·狙手": {
+      "steps": [],
+      "fingerprint": "6573a090600fcf385f5cc8980753c8f469c4dc8435cd5c8cf60a51bb26ee0538",
+      "code": "a4dec050cbb3d790c3adb0579c5dde9a54557e63379c8930c2e76052cbe81eba"
+    }
+  }
+}

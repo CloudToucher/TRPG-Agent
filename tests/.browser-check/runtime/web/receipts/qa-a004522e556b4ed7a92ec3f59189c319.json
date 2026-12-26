@@ -1,0 +1,20 @@
+{
+  "event": {
+    "id": "qa-a004522e556b4ed7a92ec3f59189c319",
+    "expected_revision": 16,
+    "action": "end_turn",
+    "reason": "隔离浏览器验收；不影响正式剧情",
+    "narration": "【隔离验证】end_turn 已由本地 DM 裁决。",
+    "actor": "村民感染者G"
+  },
+  "receipt": {
+    "id": "qa-a004522e556b4ed7a92ec3f59189c319",
+    "signature": "b2d73d3fc71f91e276973e6ac9702586eb3246512166071d23fc0488c87b4060",
+    "status": "written",
+    "at": "2026-11-04T22:21:36+08:00",
+    "action": "end_turn",
+    "narration": "【隔离验证】end_turn 已由本地 DM 裁决。",
+    "rolls": [],
+    "details": []
+  }
+}

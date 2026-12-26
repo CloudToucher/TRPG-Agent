@@ -1,0 +1,421 @@
+{
+  "event": {
+    "id": "boss-arena-scene-20261109",
+    "expected_revision": 0,
+    "action": "scene",
+    "reason": "隔离实战：三方混战 Boss 竞技场，不写入战役",
+    "narration": "废弃大厅的穹顶漏下灰光。中央高台上，那东西缓缓转过身；东侧阴影里，黑棘佣兵已经举起了武器。",
+    "scene": "湮灭大厅 · 三方混战",
+    "viewer": "凛",
+    "rules": {
+      "untrained": "lowest",
+      "firearms": "firearms-v1",
+      "remove_incapacitated_enemies": true,
+      "factions": "free_for_all",
+      "exits": [
+        "0,7",
+        "0,9"
+      ]
+    },
+    "board": {
+      "cols": 22,
+      "rows": 17,
+      "terrain": {
+        "0,0": {
+          "type": "wall"
+        },
+        "0,16": {
+          "type": "wall"
+        },
+        "1,0": {
+          "type": "wall"
+        },
+        "1,16": {
+          "type": "wall"
+        },
+        "3,-1": {
+          "type": "wall"
+        },
+        "3,15": {
+          "type": "wall"
+        },
+        "4,-2": {
+          "type": "wall"
+        },
+        "4,14": {
+          "type": "wall"
+        },
+        "5,-2": {
+          "type": "wall"
+        },
+        "5,14": {
+          "type": "wall"
+        },
+        "6,-3": {
+          "type": "wall"
+        },
+        "6,13": {
+          "type": "wall"
+        },
+        "8,-4": {
+          "type": "wall"
+        },
+        "8,12": {
+          "type": "wall"
+        },
+        "9,-4": {
+          "type": "wall"
+        },
+        "9,12": {
+          "type": "wall"
+        },
+        "10,-5": {
+          "type": "wall"
+        },
+        "10,11": {
+          "type": "wall"
+        },
+        "11,-5": {
+          "type": "wall"
+        },
+        "11,11": {
+          "type": "wall"
+        },
+        "13,-6": {
+          "type": "wall"
+        },
+        "13,10": {
+          "type": "wall"
+        },
+        "14,-7": {
+          "type": "wall"
+        },
+        "14,9": {
+          "type": "wall"
+        },
+        "15,-7": {
+          "type": "wall"
+        },
+        "15,9": {
+          "type": "wall"
+        },
+        "16,-8": {
+          "type": "wall"
+        },
+        "16,8": {
+          "type": "wall"
+        },
+        "18,-9": {
+          "type": "wall"
+        },
+        "18,7": {
+          "type": "wall"
+        },
+        "19,-9": {
+          "type": "wall"
+        },
+        "19,7": {
+          "type": "wall"
+        },
+        "20,-10": {
+          "type": "wall"
+        },
+        "20,6": {
+          "type": "wall"
+        },
+        "21,-10": {
+          "type": "wall"
+        },
+        "21,6": {
+          "type": "wall"
+        },
+        "21,-8": {
+          "type": "wall"
+        },
+        "21,-7": {
+          "type": "wall"
+        },
+        "21,-6": {
+          "type": "wall"
+        },
+        "21,-4": {
+          "type": "wall"
+        },
+        "21,-3": {
+          "type": "wall"
+        },
+        "21,-2": {
+          "type": "wall"
+        },
+        "21,0": {
+          "type": "wall"
+        },
+        "21,1": {
+          "type": "wall"
+        },
+        "21,2": {
+          "type": "wall"
+        },
+        "21,4": {
+          "type": "wall"
+        },
+        "21,5": {
+          "type": "wall"
+        },
+        "10,2": {
+          "type": "high"
+        },
+        "10,4": {
+          "type": "high"
+        },
+        "9,4": {
+          "type": "high"
+        },
+        "11,3": {
+          "type": "high"
+        },
+        "9,3": {
+          "type": "high"
+        },
+        "11,2": {
+          "type": "high"
+        },
+        "10,3": {
+          "type": "high"
+        },
+        "7,2": {
+          "type": "wall"
+        },
+        "7,8": {
+          "type": "wall"
+        },
+        "13,-1": {
+          "type": "wall"
+        },
+        "13,5": {
+          "type": "wall"
+        },
+        "6,5": {
+          "type": "cover"
+        },
+        "14,1": {
+          "type": "cover"
+        },
+        "10,-1": {
+          "type": "cover"
+        },
+        "10,7": {
+          "type": "cover"
+        },
+        "5,3": {
+          "type": "cover"
+        },
+        "15,4": {
+          "type": "cover"
+        },
+        "8,-1": {
+          "type": "cover"
+        },
+        "12,7": {
+          "type": "cover"
+        },
+        "4,1": {
+          "type": "rubble"
+        },
+        "5,1": {
+          "type": "rubble"
+        },
+        "16,-5": {
+          "type": "rubble"
+        },
+        "17,-5": {
+          "type": "rubble"
+        },
+        "8,10": {
+          "type": "rubble"
+        },
+        "9,10": {
+          "type": "rubble"
+        },
+        "3,11": {
+          "type": "water"
+        },
+        "4,10": {
+          "type": "water"
+        },
+        "3,12": {
+          "type": "water"
+        },
+        "4,11": {
+          "type": "water"
+        },
+        "17,5": {
+          "type": "water"
+        },
+        "18,4": {
+          "type": "water"
+        },
+        "18,-7": {
+          "type": "darkness"
+        },
+        "19,-7": {
+          "type": "darkness"
+        },
+        "18,5": {
+          "type": "darkness"
+        },
+        "19,5": {
+          "type": "darkness"
+        }
+      }
+    },
+    "units": [
+      {
+        "path": "characters/active/凛.md",
+        "type": "player",
+        "side": "party",
+        "position": [
+          2,
+          6
+        ]
+      },
+      {
+        "path": "characters/active/铁岸.md",
+        "type": "npc",
+        "side": "party",
+        "position": [
+          3,
+          5
+        ],
+        "speed": 3,
+        "disclose": [
+          "hp"
+        ],
+        "known_info": "肩背厚重、整块塔盾压在身前的壮汉，步伐沉稳。"
+      },
+      {
+        "path": "characters/active/薇尔.md",
+        "type": "npc",
+        "side": "party",
+        "position": [
+          2,
+          8
+        ],
+        "speed": 3,
+        "disclose": [
+          "hp"
+        ],
+        "known_info": "披着长斗篷的纤细身影，腰间挂着药囊，手里是一把短冲锋枪。"
+      },
+      {
+        "path": "assets/active_enemies/黑棘·克罗.md",
+        "type": "enemy",
+        "side": "enemy",
+        "position": [
+          19,
+          -2
+        ],
+        "disclose": [
+          "hp"
+        ],
+        "known_info": "黑棘佣兵队长。黑色护甲上钉着倒刺，重剑横在肩上。",
+        "removed": false
+      },
+      {
+        "path": "assets/active_enemies/黑棘·术士.md",
+        "type": "enemy",
+        "side": "enemy",
+        "position": [
+          20,
+          -5
+        ],
+        "disclose": [
+          "hp"
+        ],
+        "known_info": "兜帽下只看得到下颌，长袍袖口缠着发亮的符线。",
+        "removed": false
+      },
+      {
+        "path": "assets/active_enemies/黑棘·狙手.md",
+        "type": "enemy",
+        "side": "enemy",
+        "position": [
+          20,
+          0
+        ],
+        "disclose": [
+          "hp"
+        ],
+        "known_info": "趴伏姿态的瘦长身影，步枪比人还长，枪口挂着消音器。",
+        "removed": false
+      },
+      {
+        "path": "assets/active_enemies/黑棘·医官.md",
+        "type": "enemy",
+        "side": "enemy",
+        "position": [
+          19,
+          0
+        ],
+        "disclose": [
+          "hp"
+        ],
+        "known_info": "背着红十字药箱的佣兵，手枪压得很低。",
+        "removed": false
+      },
+      {
+        "path": "assets/active_enemies/泯灭者.md",
+        "type": "enemy",
+        "side": "neutral",
+        "position": [
+          10,
+          3
+        ],
+        "disclose": [
+          "hp"
+        ],
+        "known_info": "高过两人的灰白巨躯，胸口裂开一道竖向深腔，三片骨板从背后张开；每一步都让地面开裂。",
+        "removed": false,
+        "speed": 2
+      },
+      {
+        "path": "assets/active_enemies/裂隙爪牙1.md",
+        "type": "enemy",
+        "side": "neutral",
+        "position": [
+          10,
+          1
+        ],
+        "disclose": [
+          "hp"
+        ],
+        "known_info": "从裂隙里爬出的扭曲四足体，空心胸腔里亮着一点冷光。",
+        "removed": true
+      },
+      {
+        "path": "assets/active_enemies/裂隙爪牙2.md",
+        "type": "enemy",
+        "side": "neutral",
+        "position": [
+          11,
+          5
+        ],
+        "disclose": [
+          "hp"
+        ],
+        "known_info": "从裂隙里爬出的扭曲四足体，空心胸腔里亮着一点冷光。",
+        "removed": true
+      }
+    ]
+  },
+  "receipt": {
+    "id": "boss-arena-scene-20261109",
+    "signature": "2d608814d9d845c7c9562df30a2169c9c3f90d5cb0693b8c5ae9e9b5a652bfce",
+    "status": "written",
+    "at": "2026-11-10T00:28:20+08:00",
+    "action": "scene",
+    "narration": "废弃大厅的穹顶漏下灰光。中央高台上，那东西缓缓转过身；东侧阴影里，黑棘佣兵已经举起了武器。",
+    "rolls": [],
+    "details": []
+  }
+}

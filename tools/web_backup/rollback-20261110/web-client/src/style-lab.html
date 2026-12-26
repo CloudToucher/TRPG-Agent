@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#fbfbf9" />
+    <title>破碎向量 · 画面语言打样 v3</title>
+    <link rel="icon" type="image/svg+xml" href="/public/favicon.svg" />
+    <link rel="stylesheet" href="/src/tactics.css">
+    <link rel="stylesheet" href="/src/polish.css">
+    <style>
+      /* Style lab: many live three.js views on one page, one shared renderer behind the cards. */
+      html,body{height:auto;overflow:auto}
+      body{background:var(--paper);color:var(--ink)}
+      #gl{position:fixed;inset:0;width:100vw;height:100vh;z-index:0;pointer-events:none;display:block}
+      .lab{position:relative;z-index:1;min-height:100dvh}
+      .lab .topbar{position:sticky;top:0;z-index:20}
+      .lab-intro{padding:26px 34px 6px;display:flex;align-items:flex-end;justify-content:space-between;gap:20px;flex-wrap:wrap}
+      .lab-intro h1{font-family:var(--serif);font-weight:600;font-size:24px;letter-spacing:3px;margin-top:6px}
+      .lab-intro p{font-size:12px;color:var(--muted);line-height:1.7;max-width:760px;margin-top:6px}
+      .lab-intro .legend{display:flex;gap:14px;font-size:11px;color:var(--muted);align-items:center;flex-wrap:wrap}
+      .lab-intro .legend i{display:inline-block;width:12px;height:12px;border:1px solid #0003;vertical-align:-2px;margin-right:5px}
+      .lab-nav{position:sticky;top:62px;z-index:19;display:flex;gap:8px;padding:10px 34px;background:var(--glass-strong);border-bottom:1px solid var(--line-soft);backdrop-filter:blur(8px)}
+      .lab-nav a{font-size:12px;padding:6px 12px;border:1px solid var(--line);border-radius:999px;color:var(--ink);text-decoration:none;background:#fff}
+      .lab-nav a:hover{border-color:var(--orange)}
+      section.part{padding:22px 34px 10px}
+      section.part>h2{display:flex;align-items:baseline;gap:12px;font-family:var(--serif);font-weight:600;font-size:18px;letter-spacing:3px}
+      section.part>h2 small{font-family:'Segoe UI','Microsoft YaHei',sans-serif;font-size:12px;letter-spacing:0;color:var(--muted);font-weight:400}
+      section.part>h2:after{content:'';flex:1;height:1px;background:linear-gradient(90deg,var(--line),transparent)}
+      .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(440px,1fr));gap:18px;margin-top:16px}
+      .cards.wide{grid-template-columns:repeat(auto-fill,minmax(640px,1fr))}
+      .cards.single{grid-template-columns:1fr}
+      .card{background:transparent;border:1px solid var(--line);box-shadow:0 1px 2px #1d262a0d,0 10px 30px #1d262a0a;display:flex;flex-direction:column;overflow:hidden}
+      .card header{display:flex;align-items:center;gap:10px;padding:10px 14px;border-bottom:1px solid var(--line-soft);background:#fff}
+      .card header code{font:600 11px/1 ui-monospace,Consolas,monospace;color:#fff;background:var(--ink);padding:5px 8px;letter-spacing:1px}
+      .card header b{font-family:var(--serif);font-size:15px;letter-spacing:1px}
+      .card header .tools{margin-left:auto;display:flex;gap:4px}
+      .card header .tools button{width:26px;height:26px;padding:0;font-size:12px;border-radius:3px}
+      .card .view{position:relative;height:360px;cursor:grab;touch-action:none;background:transparent}
+      .card .view:active{cursor:grabbing}
+      .cards.wide .view{height:420px}
+      .cards.single .view{height:min(78vh,820px)}
+      .card .view .labels{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+      .card footer{padding:9px 14px 11px;font-size:11.5px;color:var(--muted);line-height:1.6;border-top:1px solid var(--line-soft);display:flex;gap:10px;align-items:flex-start;background:#fff}
+      .card footer p{flex:1;margin:0}
+      .card footer .fxbar{display:flex;gap:5px;flex-wrap:wrap;justify-content:flex-end;max-width:52%}
+      .card footer .fxbar button{font-size:11px;padding:5px 9px;border-radius:3px}
+      .card footer .fxbar button.on{border-color:var(--orange);color:var(--orange-ink);background:var(--orange-soft)}
+      .mini-label{position:absolute;transform:translate(-50%,-100%);font-size:10.5px;padding:2px 7px;background:#ffffffee;border:1px solid var(--line);white-space:nowrap;pointer-events:none}
+      .mini-label.enemy{border-left:3px solid #a33a25}.mini-label.party{border-left:3px solid #2ab0c3}.mini-label.neutral{border-left:3px solid #6c7175}
+      .view .float-number{position:absolute;transform:translate(-50%,-50%)}
+      .view .fx-flash{position:absolute}
+      body.only .lab-intro,body.only .lab-nav,body.only section.part>h2,body.only .card:not(.only){display:none}
+      body.only section.part{padding:12px}
+      body.only .cards{grid-template-columns:1fr}
+      body.only .card.only .view{height:calc(100vh - 62px - 24px - 44px - 54px)}
+      body.only .topbar{position:static}
+    </style>
+  </head>
+  <body>
+    <canvas id="gl"></canvas>
+    <main class="lab">
+      <header class="topbar"><div class="brand"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 2 7 7 3-7 2-2 8-3-8-7-2 7-3z"/></svg><div><div class="brand-name">破碎向量</div><div class="brand-en">FRACTURED VECTOR / STYLE LAB v3</div></div></div><span class="scene-title">画面语言打样 · 白石雕塑 / 弱化纸模感 · 本页只做展示，不读取存档</span><nav class="toolbar"><a class="inline-button text-tool" href="/src/fx-lab.html" style="text-decoration:none">特效实验室</a><a class="inline-button text-tool" href="/" style="text-decoration:none">返回战场</a></nav></header>
+      <div class="lab-intro">
+        <div><span class="eyebrow">STYLE CANDIDATES</span><h1>一次打多种样，挑完再铺开</h1><p>每张卡片都是实时渲染：左键拖动旋转、滚轮缩放、⌂ 复位。材质统一为白 / 灰 / 黑三阶哑光石材（flatShading，无金属、无 clearcoat），几何零曲面，光照是一盏强主光 + 低环境光 + 冷轮廓光，PCF 阴影，没有 bloom。卡片键名就是候选编号，挑的时候直接报键名即可，例如「A3 + B1 + C2」。</p></div>
+        <div class="legend"><span><i style="background:#f4f3ee"></i>白</span><span><i style="background:#aab0b1"></i>灰</span><span><i style="background:#17191b"></i>黑</span><span><i style="background:#f0662a"></i>橙（主行动 / 强调）</span><span><i style="background:#2ab0c3"></i>青（己方 / 可移动）</span><span><i style="background:#a33a25"></i>赭红（敌方 / 目标）</span></div>
+      </div>
+      <nav class="lab-nav"><a href="#partA">A · 地块语言</a><a href="#partT">A · 主题变体</a><a href="#partB">B · 棋子语言</a><a href="#partC">C · 战术状态</a><a href="#partD">D · 整体合成</a></nav>
+      <section class="part" id="partA"><h2>A · 地块语言<small>同一块 5×5 示例地形：普通地面 / 墙 / 掩体 / 高台 / 碎石 / 水面 / 黑暗区</small></h2><div class="cards" data-part="A"></div></section>
+      <section class="part" id="partT"><h2>A · 主题变体<small>如何在地图上呈现特色——地图之外的构筑与地块本身的纹样</small></h2><div class="cards" data-part="T"></div></section>
+      <section class="part" id="partB"><h2>B · 棋子语言<small>同一组六枚：持枪者 / 重盾者 / 医者 / 术士 / 四足怪 / Boss 巨躯；底座统一，阵营仅靠底座色带</small></h2><div class="cards wide" data-part="B"></div></section>
+      <section class="part" id="partC"><h2>C · 战术状态<small>同一块地上的七种状态：可移动 / 主行动 / 射程 / 遮挡 / 目标 / 技能范围 / 悬停</small></h2><div class="cards" data-part="C"></div></section>
+      <section class="part" id="partD"><h2>D · 整体合成<small>13×11 战场 + 8 枚棋子 + 一次技能释放；URL 参数 ?A=…&amp;B=…&amp;C=… 可任意组合</small></h2><div class="cards single" data-part="D"></div></section>
+      <div style="height:60px"></div>
+    </main>
+    <div id="loading" class="loading"><h2>破碎向量</h2><p>载入画面打样…</p></div>
+    <script type="importmap">{"imports":{"three":"/vendor/three.module.js","three/addons/":"/vendor/"}}</script>
+    <script type="module" src="/src/style-lab.js"></script>
+  </body>
+</html>

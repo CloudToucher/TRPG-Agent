@@ -1,0 +1,21 @@
+{
+  "event": {
+    "id": "npc-45ca0f67c76f459f874bb6470f562b1b",
+    "expected_revision": 9,
+    "actor": "村民感染者G",
+    "reason": "已声明 NPC 行为规则自动执行一个动作",
+    "narration": "村民感染者G 行动",
+    "action": "end_turn",
+    "durations_resolved": true
+  },
+  "receipt": {
+    "id": "npc-45ca0f67c76f459f874bb6470f562b1b",
+    "signature": "e34bc885330f57dd25ca3d00d36cf6a908639f45d8fa2d04afb6d191055a9350",
+    "status": "written",
+    "at": "2026-11-04T22:54:08+08:00",
+    "action": "end_turn",
+    "narration": "村民感染者G 行动",
+    "rolls": [],
+    "details": []
+  }
+}

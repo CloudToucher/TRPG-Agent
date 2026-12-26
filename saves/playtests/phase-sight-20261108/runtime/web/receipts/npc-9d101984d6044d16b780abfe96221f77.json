@@ -1,0 +1,21 @@
+{
+  "event": {
+    "id": "npc-9d101984d6044d16b780abfe96221f77",
+    "expected_revision": 137,
+    "actor": "感染者18",
+    "reason": "已声明 NPC 行为规则自动执行一个动作",
+    "narration": "感染者18 结束回合",
+    "action": "end_turn",
+    "durations_resolved": true
+  },
+  "receipt": {
+    "id": "npc-9d101984d6044d16b780abfe96221f77",
+    "signature": "f0b6b39ca1951919b40db62adc1e24236e101bc14c6b88a7d7781ec3dd00abdc",
+    "status": "written",
+    "at": "2026-11-08T01:45:31+08:00",
+    "action": "end_turn",
+    "narration": "感染者18 结束回合",
+    "rolls": [],
+    "details": []
+  }
+}

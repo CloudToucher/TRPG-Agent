@@ -1,0 +1,61 @@
+{
+  "event": {
+    "id": "npc-0f0203ac46034bb9aef8ca8c96ca6278",
+    "expected_revision": 123,
+    "actor": "感染者11",
+    "reason": "已声明 NPC 行为规则自动执行一个动作",
+    "narration": "感染者11 行动",
+    "action": "advance",
+    "durations_resolved": true
+  },
+  "receipt": {
+    "id": "npc-0f0203ac46034bb9aef8ca8c96ca6278",
+    "signature": "c78e1414685aa987448cdfab48c091c10bdf2a1d86885e9fa53f5e78ab7a972f",
+    "status": "written",
+    "at": "2026-11-08T01:45:12+08:00",
+    "action": "advance",
+    "narration": "感染者11 行动",
+    "rolls": [
+      {
+        "expr_raw": "4d8 vs DN12 | 感染者11 濒死",
+        "expr_resolved": "(4)d8 = 4d8",
+        "label": "感染者11 濒死",
+        "dice_count": 4,
+        "rolls": [
+          8,
+          6,
+          6,
+          4
+        ],
+        "explodes": [
+          {
+            "index": 0,
+            "trigger": 8,
+            "bonus_roll": 1
+          }
+        ],
+        "all_rolls": [
+          8,
+          6,
+          6,
+          4,
+          1
+        ],
+        "total": 25,
+        "breakdown": "8+6+6+4+1(追骰)=25",
+        "crits_count": 1,
+        "fumbles_count": 0,
+        "is_crit": false,
+        "is_fumble": false,
+        "dn": 12,
+        "check_result": "完美",
+        "pool_remaining": null,
+        "warning": null,
+        "source": "local_formula_d8",
+        "evaluated_total": 25,
+        "policy": "sum"
+      }
+    ],
+    "details": []
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "qa": "C:\\Users\\user\\AppData\\Local\\Temp\\trpg-phase-sight-1zt6e9kw\\play",
+  "target": "感染者07",
+  "shot": {
+    "hit": true,
+    "damage": 46,
+    "attack": 17,
+    "defense": 14,
+    "geometry": {
+      "distance": 2,
+      "cover": 0,
+      "range_penalty": 0,
+      "high": false,
+      "rubble_dn": 0,
+      "surround_positions": 0
+    }
+  },
+  "remaining_after_own_turns": [
+    2,
+    1,
+    0
+  ],
+  "source_unchanged": true,
+  "ready_revision": 143,
+  "expiry_note": "真实回合事务；验证副本的NPC明确等待，不代表完整实战平衡验证"
+}

@@ -1,0 +1,4223 @@
+{
+  "schema": 1,
+  "revision": 5,
+  "viewer": "三军",
+  "scene": "窄道 · 二十个影子",
+  "narration": "队伍已失去行动能力。结果已保存，交回当前剧情。",
+  "mode": "story",
+  "units": {
+    "三军": {
+      "id": "三军",
+      "name": "三军",
+      "controller": "三军",
+      "appearance": "",
+      "stats": {
+        "str": 3,
+        "agi": 3,
+        "con": 3,
+        "per": 3,
+        "int": 3,
+        "wil": 3,
+        "hp": -3,
+        "hp_max": 23,
+        "sp": 0,
+        "sp_max": 0,
+        "ep": 15,
+        "ep_max": 15,
+        "pp": 0
+      },
+      "skills": {
+        "melee": 0,
+        "shoot": 3,
+        "evade": 1,
+        "block": 0,
+        "first_aid": 0,
+        "search": 0,
+        "stealth": 0,
+        "survive": 1,
+        "lockpick": 0,
+        "mechanic": 0,
+        "electronic": 0,
+        "medicine": 0,
+        "knowledge": 0,
+        "persuade": 0,
+        "intimidate": 0,
+        "insight": 0,
+        "construct": 0
+      },
+      "equipment": {
+        "weapon": "AR-15",
+        "kind": "rifle",
+        "base_dmg": 4,
+        "armor": 0,
+        "firearm": {
+          "action": "semi",
+          "needs_cycle": false,
+          "jammed": false
+        },
+        "ammo": {
+          "current_mag": 60,
+          "mag_capacity": 60,
+          "magazines": [
+            60,
+            60
+          ],
+          "spare_mags": 2
+        },
+        "sidearm": {
+          "weapon": "9mm手枪",
+          "kind": "pistol",
+          "base_dmg": 3,
+          "armor": 0,
+          "firearm": {
+            "action": "semi",
+            "needs_cycle": false,
+            "jammed": false
+          },
+          "ammo": {
+            "current_mag": 15,
+            "mag_capacity": 15,
+            "magazines": [],
+            "spare_mags": 0
+          }
+        }
+      },
+      "tier": 0,
+      "inventory": [
+        {
+          "name": "手雷",
+          "quantity": 1,
+          "weight": "—",
+          "note": "破片手雷",
+          "row": 1117,
+          "item_id": "38ce07b3f9d20f54"
+        },
+        {
+          "name": "燃烧瓶",
+          "quantity": 0,
+          "weight": "—",
+          "note": "自制燃烧瓶",
+          "row": 1140,
+          "item_id": "54cae1e5574535d0"
+        }
+      ],
+      "load_limit": 15,
+      "equipment_rows": [],
+      "status_rows": [],
+      "status": [],
+      "item_rules": {},
+      "abilities": [],
+      "visual": {
+        "model": "kun"
+      },
+      "monster_rank": "",
+      "behavior": "manual",
+      "combat_rules": {},
+      "revision": "78e4051d46f4294ff9c6e7c0215685346c4bf03fd83e38a89d7c16ca9ae76fdb",
+      "path": "characters/active/三军.md",
+      "type": "player",
+      "side": "party",
+      "position": [
+        6,
+        8
+      ],
+      "disclose": [],
+      "known_info": "",
+      "group": null,
+      "speed": 3,
+      "removed": false,
+      "initiative": 505,
+      "actions": {
+        "main": 0,
+        "sub": 0,
+        "reaction": 1,
+        "movement": 2,
+        "move_started": true
+      }
+    },
+    "感染者01": {
+      "id": "感染者01",
+      "name": "感染者01",
+      "controller": "未标注",
+      "appearance": "",
+      "stats": {
+        "str": 3,
+        "agi": 3,
+        "con": 4,
+        "per": 2,
+        "int": 0,
+        "wil": 0,
+        "hp": 13,
+        "hp_max": 17,
+        "sp": 0,
+        "sp_max": 0,
+        "ep": 0,
+        "ep_max": 0,
+        "pp": 0
+      },
+      "skills": {
+        "melee": 1,
+        "evade": 1,
+        "block": 0
+      },
+      "equipment": {
+        "weapon": "爪击",
+        "kind": "melee",
+        "base_dmg": 1,
+        "armor": 1
+      },
+      "tier": 2,
+      "inventory": [],
+      "load_limit": 15,
+      "equipment_rows": [],
+      "status_rows": [],
+      "status": [],
+      "item_rules": {},
+      "abilities": [],
+      "visual": {
+        "model": "complete-infected"
+      },
+      "monster_rank": "",
+      "behavior": "aggressive_nearest",
+      "combat_rules": {
+        "melee_damage_dice": 2,
+        "fumble_status": "跌倒"
+      },
+      "revision": "62008485e641708a8f5bf94396e5a9578e2c1866185e440d6c3bf9deac33c2d6",
+      "path": "assets/active_enemies/感染者01.md",
+      "type": "enemy",
+      "side": "enemy",
+      "position": [
+        6,
+        6
+      ],
+      "disclose": [],
+      "known_info": "前倾的灰白躯干和隆起肩背，双手探出；指节泛着硬亮的灰色，黑液浸在领口。",
+      "group": "infected-horde",
+      "speed": 3,
+      "removed": false,
+      "initiative": 12,
+      "actions": {
+        "main": 1,
+        "sub": 1,
+        "reaction": 1,
+        "movement": 3,
+        "move_started": false
+      }
+    },
+    "感染者02": {
+      "id": "感染者02",
+      "name": "感染者02",
+      "controller": "未标注",
+      "appearance": "",
+      "stats": {
+        "str": 3,
+        "agi": 3,
+        "con": 4,
+        "per": 2,
+        "int": 0,
+        "wil": 0,
+        "hp": 13,
+        "hp_max": 17,
+        "sp": 0,
+        "sp_max": 0,
+        "ep": 0,
+        "ep_max": 0,
+        "pp": 0
+      },
+      "skills": {
+        "melee": 1,
+        "evade": 1,
+        "block": 0
+      },
+      "equipment": {
+        "weapon": "爪击",
+        "kind": "melee",
+        "base_dmg": 1,
+        "armor": 1
+      },
+      "tier": 2,
+      "inventory": [],
+      "load_limit": 15,
+      "equipment_rows": [],
+      "status_rows": [],
+      "status": [],
+      "item_rules": {},
+      "abilities": [],
+      "visual": {
+        "model": "complete-infected"
+      },
+      "monster_rank": "",
+      "behavior": "aggressive_nearest",
+      "combat_rules": {
+        "melee_damage_dice": 2,
+        "fumble_status": "跌倒"
+      },
+      "revision": "0d213d242a21cd72bbb8f73af1987b14bb1a8f92790a503627bfa46ea533a3fd",
+      "path": "assets/active_enemies/感染者02.md",
+      "type": "enemy",
+      "side": "enemy",
+      "position": [
+        7,
+        6
+      ],
+      "disclose": [],
+      "known_info": "前倾的灰白躯干和隆起肩背，双手探出；指节泛着硬亮的灰色，黑液浸在领口。",
+      "group": "infected-horde",
+      "speed": 3,
+      "removed": false,
+      "initiative": 12,
+      "actions": {
+        "main": 1,
+        "sub": 1,
+        "reaction": 1,
+        "movement": 3,
+        "move_started": false
+      }
+    },
+    "感染者03": {
+      "id": "感染者03",
+      "name": "感染者03",
+      "controller": "未标注",
+      "appearance": "",
+      "stats": {
+        "str": 3,
+        "agi": 3,
+        "con": 4,
+        "per": 2,
+        "int": 0,
+        "wil": 0,
+        "hp": 13,
+        "hp_max": 17,
+        "sp": 0,
+        "sp_max": 0,
+        "ep": 0,
+        "ep_max": 0,
+        "pp": 0
+      },
+      "skills": {
+        "melee": 1,
+        "evade": 1,
+        "block": 0
+      },
+      "equipment": {
+        "weapon": "爪击",
+        "kind": "melee",
+        "base_dmg": 1,
+        "armor": 1
+      },
+      "tier": 2,
+      "inventory": [],
+      "load_limit": 15,
+      "equipment_rows": [],
+      "status_rows": [],
+      "status": [],
+      "item_rules": {},
+      "abilities": [],
+      "visual": {
+        "model": "complete-infected"
+      },
+      "monster_rank": "",
+      "behavior": "aggressive_nearest",
+      "combat_rules": {
+        "melee_damage_dice": 2,
+        "fumble_status": "跌倒"
+      },
+      "revision": "ef28e6c37ea86558003c38ae3c8505969ce4418fb6a40352dcd23b0a7e6f0c18",
+      "path": "assets/active_enemies/感染者03.md",
+      "type": "enemy",
+      "side": "enemy",
+      "position": [
+        6,
+        5
+      ],
+      "disclose": [],
+      "known_info": "前倾的灰白躯干和隆起肩背，双手探出；指节泛着硬亮的灰色，黑液浸在领口。",
+      "group": "infected-horde",
+      "speed": 3,
+      "removed": false,
+      "initiative": 12,
+      "actions": {
+        "main": 1,
+        "sub": 1,
+        "reaction": 1,
+        "movement": 3,
+        "move_started": false
+      }
+    },
+    "感染者04": {
+      "id": "感染者04",
+      "name": "感染者04",
+      "controller": "未标注",
+      "appearance": "",
+      "stats": {
+        "str": 3,
+        "agi": 3,
+        "con": 4,
+        "per": 2,
+        "int": 0,
+        "wil": 0,
+        "hp": 13,
+        "hp_max": 17,
+        "sp": 0,
+        "sp_max": 0,
+        "ep": 0,
+        "ep_max": 0,
+        "pp": 0
+      },
+      "skills": {
+        "melee": 1,
+        "evade": 1,
+        "block": 0
+      },
+      "equipment": {
+        "weapon": "爪击",
+        "kind": "melee",
+        "base_dmg": 1,
+        "armor": 1
+      },
+      "tier": 2,
+      "inventory": [],
+      "load_limit": 15,
+      "equipment_rows": [],
+      "status_rows": [],
+      "status": [],
+      "item_rules": {},
+      "abilities": [],
+      "visual": {
+        "model": "complete-infected"
+      },
+      "monster_rank": "",
+      "behavior": "aggressive_nearest",
+      "combat_rules": {
+        "melee_damage_dice": 2,
+        "fumble_status": "跌倒"
+      },
+      "revision": "e67c9d9363f1b98f179128d517119945893f3d8345eece836ea72f5f2d16a9d3",
+      "path": "assets/active_enemies/感染者04.md",
+      "type": "enemy",
+      "side": "enemy",
+      "position": [
+        7,
+        5
+      ],
+      "disclose": [],
+      "known_info": "前倾的灰白躯干和隆起肩背，双手探出；指节泛着硬亮的灰色，黑液浸在领口。",
+      "group": "infected-horde",
+      "speed": 3,
+      "removed": false,
+      "initiative": 12,
+      "actions": {
+        "main": 1,
+        "sub": 1,
+        "reaction": 1,
+        "movement": 3,
+        "move_started": false
+      }
+    },
+    "感染者05": {
+      "id": "感染者05",
+      "name": "感染者05",
+      "controller": "未标注",
+      "appearance": "",
+      "stats": {
+        "str": 3,
+        "agi": 3,
+        "con": 4,
+        "per": 2,
+        "int": 0,
+        "wil": 0,
+        "hp": 13,
+        "hp_max": 17,
+        "sp": 0,
+        "sp_max": 0,
+        "ep": 0,
+        "ep_max": 0,
+        "pp": 0
+      },
+      "skills": {
+        "melee": 1,
+        "evade": 1,
+        "block": 0
+      },
+      "equipment": {
+        "weapon": "爪击",
+        "kind": "melee",
+        "base_dmg": 1,
+        "armor": 1
+      },
+      "tier": 2,
+      "inventory": [],
+      "load_limit": 15,
+      "equipment_rows": [],
+      "status_rows": [],
+      "status": [],
+      "item_rules": {},
+      "abilities": [],
+      "visual": {
+        "model": "complete-infected"
+      },
+      "monster_rank": "",
+      "behavior": "aggressive_nearest",
+      "combat_rules": {
+        "melee_damage_dice": 2,
+        "fumble_status": "跌倒"
+      },
+      "revision": "3d6123d67916a3ad0f1c7c34c9676b8dcf90cb9a589d7f73cf115af1f027d779",
+      "path": "assets/active_enemies/感染者05.md",
+      "type": "enemy",
+      "side": "enemy",
+      "position": [
+        6,
+        4
+      ],
+      "disclose": [],
+      "known_info": "前倾的灰白躯干和隆起肩背，双手探出；指节泛着硬亮的灰色，黑液浸在领口。",
+      "group": "infected-horde",
+      "speed": 3,
+      "removed": false,
+      "initiative": 12,
+      "actions": {
+        "main": 1,
+        "sub": 1,
+        "reaction": 1,
+        "movement": 3,
+        "move_started": false
+      }
+    },
+    "感染者06": {
+      "id": "感染者06",
+      "name": "感染者06",
+      "controller": "未标注",
+      "appearance": "",
+      "stats": {
+        "str": 3,
+        "agi": 3,
+        "con": 4,
+        "per": 2,
+        "int": 0,
+        "wil": 0,
+        "hp": 13,
+        "hp_max": 17,
+        "sp": 0,
+        "sp_max": 0,
+        "ep": 0,
+        "ep_max": 0,
+        "pp": 0
+      },
+      "skills": {
+        "melee": 1,
+        "evade": 1,
+        "block": 0
+      },
+      "equipment": {
+        "weapon": "爪击",
+        "kind": "melee",
+        "base_dmg": 1,
+        "armor": 1
+      },
+      "tier": 2,
+      "inventory": [],
+      "load_limit": 15,
+      "equipment_rows": [],
+      "status_rows": [],
+      "status": [],
+      "item_rules": {},
+      "abilities": [],
+      "visual": {
+        "model": "complete-infected"
+      },
+      "monster_rank": "",
+      "behavior": "aggressive_nearest",
+      "combat_rules": {
+        "melee_damage_dice": 2,
+        "fumble_status": "跌倒"
+      },
+      "revision": "17718cb6744705edcef8f1973bfd101d62f9c94386cb6c493475f8dd14e42bdb",
+      "path": "assets/active_enemies/感染者06.md",
+      "type": "enemy",
+      "side": "enemy",
+      "position": [
+        7,
+        4
+      ],
+      "disclose": [],
+      "known_info": "前倾的灰白躯干和隆起肩背，双手探出；指节泛着硬亮的灰色，黑液浸在领口。",
+      "group": "infected-horde",
+      "speed": 3,
+      "removed": false,
+      "initiative": 12,
+      "actions": {
+        "main": 1,
+        "sub": 1,
+        "reaction": 1,
+        "movement": 3,
+        "move_started": false
+      }
+    },
+    "感染者07": {
+      "id": "感染者07",
+      "name": "感染者07",
+      "controller": "未标注",
+      "appearance": "",
+      "stats": {
+        "str": 3,
+        "agi": 3,
+        "con": 4,
+        "per": 2,
+        "int": 0,
+        "wil": 0,
+        "hp": 17,
+        "hp_max": 17,
+        "sp": 0,
+        "sp_max": 0,
+        "ep": 0,
+        "ep_max": 0,
+        "pp": 0
+      },
+      "skills": {
+        "melee": 1,
+        "evade": 1,
+        "block": 0
+      },
+      "equipment": {
+        "weapon": "爪击",
+        "kind": "melee",
+        "base_dmg": 1,
+        "armor": 1
+      },
+      "tier": 2,
+      "inventory": [],
+      "load_limit": 15,
+      "equipment_rows": [],
+      "status_rows": [],
+      "status": [],
+      "item_rules": {},
+      "abilities": [],
+      "visual": {
+        "model": "complete-infected"
+      },
+      "monster_rank": "",
+      "behavior": "aggressive_nearest",
+      "combat_rules": {
+        "melee_damage_dice": 2,
+        "fumble_status": "跌倒"
+      },
+      "revision": "fa30563276e4162526eeb94aa8da34d359e89ceec0735b45bd62abc5fe0d69d2",
+      "path": "assets/active_enemies/感染者07.md",
+      "type": "enemy",
+      "side": "enemy",
+      "position": [
+        6,
+        3
+      ],
+      "disclose": [],
+      "known_info": "前倾的灰白躯干和隆起肩背，双手探出；指节泛着硬亮的灰色，黑液浸在领口。",
+      "group": "infected-horde",
+      "speed": 3,
+      "removed": false,
+      "initiative": 12,
+      "actions": {
+        "main": 1,
+        "sub": 1,
+        "reaction": 1,
+        "movement": 3,
+        "move_started": false
+      }
+    },
+    "感染者08": {
+      "id": "感染者08",
+      "name": "感染者08",
+      "controller": "未标注",
+      "appearance": "",
+      "stats": {
+        "str": 3,
+        "agi": 3,
+        "con": 4,
+        "per": 2,
+        "int": 0,
+        "wil": 0,
+        "hp": 17,
+        "hp_max": 17,
+        "sp": 0,
+        "sp_max": 0,
+        "ep": 0,
+        "ep_max": 0,
+        "pp": 0
+      },
+      "skills": {
+        "melee": 1,
+        "evade": 1,
+        "block": 0
+      },
+      "equipment": {
+        "weapon": "爪击",
+        "kind": "melee",
+        "base_dmg": 1,
+        "armor": 1
+      },
+      "tier": 2,
+      "inventory": [],
+      "load_limit": 15,
+      "equipment_rows": [],
+      "status_rows": [],
+      "status": [],
+      "item_rules": {},
+      "abilities": [],
+      "visual": {
+        "model": "complete-infected"
+      },
+      "monster_rank": "",
+      "behavior": "aggressive_nearest",
+      "combat_rules": {
+        "melee_damage_dice": 2,
+        "fumble_status": "跌倒"
+      },
+      "revision": "0b133429e4697ec2b0c0acd4ca071a9401480f29e618f51b829ec9ad9f1f94c5",
+      "path": "assets/active_enemies/感染者08.md",
+      "type": "enemy",
+      "side": "enemy",
+      "position": [
+        7,
+        3
+      ],
+      "disclose": [],
+      "known_info": "前倾的灰白躯干和隆起肩背，双手探出；指节泛着硬亮的灰色，黑液浸在领口。",
+      "group": "infected-horde",
+      "speed": 3,
+      "removed": false,
+      "initiative": 12,
+      "actions": {
+        "main": 1,
+        "sub": 1,
+        "reaction": 1,
+        "movement": 3,
+        "move_started": false
+      }
+    },
+    "感染者09": {
+      "id": "感染者09",
+      "name": "感染者09",
+      "controller": "未标注",
+      "appearance": "",
+      "stats": {
+        "str": 3,
+        "agi": 3,
+        "con": 4,
+        "per": 2,
+        "int": 0,
+        "wil": 0,
+        "hp": 17,
+        "hp_max": 17,
+        "sp": 0,
+        "sp_max": 0,
+        "ep": 0,
+        "ep_max": 0,
+        "pp": 0
+      },
+      "skills": {
+        "melee": 1,
+        "evade": 1,
+        "block": 0
+      },
+      "equipment": {
+        "weapon": "爪击",
+        "kind": "melee",
+        "base_dmg": 1,
+        "armor": 1
+      },
+      "tier": 2,
+      "inventory": [],
+      "load_limit": 15,
+      "equipment_rows": [],
+      "status_rows": [],
+      "status": [],
+      "item_rules": {},
+      "abilities": [],
+      "visual": {
+        "model": "complete-infected"
+      },
+      "monster_rank": "",
+      "behavior": "aggressive_nearest",
+      "combat_rules": {
+        "melee_damage_dice": 2,
+        "fumble_status": "跌倒"
+      },
+      "revision": "4a7fa8f5f40d1505257231659f5edbdf63bc4169a507fb64120f76a3b26aa750",
+      "path": "assets/active_enemies/感染者09.md",
+      "type": "enemy",
+      "side": "enemy",
+      "position": [
+        6,
+        2
+      ],
+      "disclose": [],
+      "known_info": "前倾的灰白躯干和隆起肩背，双手探出；指节泛着硬亮的灰色，黑液浸在领口。",
+      "group": "infected-horde",
+      "speed": 3,
+      "removed": false,
+      "initiative": 12,
+      "actions": {
+        "main": 1,
+        "sub": 1,
+        "reaction": 1,
+        "movement": 3,
+        "move_started": false
+      }
+    },
+    "感染者10": {
+      "id": "感染者10",
+      "name": "感染者10",
+      "controller": "未标注",
+      "appearance": "",
+      "stats": {
+        "str": 3,
+        "agi": 3,
+        "con": 4,
+        "per": 2,
+        "int": 0,
+        "wil": 0,
+        "hp": 17,
+        "hp_max": 17,
+        "sp": 0,
+        "sp_max": 0,
+        "ep": 0,
+        "ep_max": 0,
+        "pp": 0
+      },
+      "skills": {
+        "melee": 1,
+        "evade": 1,
+        "block": 0
+      },
+      "equipment": {
+        "weapon": "爪击",
+        "kind": "melee",
+        "base_dmg": 1,
+        "armor": 1
+      },
+      "tier": 2,
+      "inventory": [],
+      "load_limit": 15,
+      "equipment_rows": [],
+      "status_rows": [],
+      "status": [],
+      "item_rules": {},
+      "abilities": [],
+      "visual": {
+        "model": "complete-infected"
+      },
+      "monster_rank": "",
+      "behavior": "aggressive_nearest",
+      "combat_rules": {
+        "melee_damage_dice": 2,
+        "fumble_status": "跌倒"
+      },
+      "revision": "743ef0d2f99108eb968bb30bc49c675314c90dc9253b352da3b497816ee980e2",
+      "path": "assets/active_enemies/感染者10.md",
+      "type": "enemy",
+      "side": "enemy",
+      "position": [
+        7,
+        2
+      ],
+      "disclose": [],
+      "known_info": "前倾的灰白躯干和隆起肩背，双手探出；指节泛着硬亮的灰色，黑液浸在领口。",
+      "group": "infected-horde",
+      "speed": 3,
+      "removed": false,
+      "initiative": 12,
+      "actions": {
+        "main": 1,
+        "sub": 1,
+        "reaction": 1,
+        "movement": 3,
+        "move_started": false
+      }
+    },
+    "感染者11": {
+      "id": "感染者11",
+      "name": "感染者11",
+      "controller": "未标注",
+      "appearance": "",
+      "stats": {
+        "str": 3,
+        "agi": 3,
+        "con": 4,
+        "per": 2,
+        "int": 0,
+        "wil": 0,
+        "hp": 17,
+        "hp_max": 17,
+        "sp": 0,
+        "sp_max": 0,
+        "ep": 0,
+        "ep_max": 0,
+        "pp": 0
+      },
+      "skills": {
+        "melee": 1,
+        "evade": 1,
+        "block": 0
+      },
+      "equipment": {
+        "weapon": "爪击",
+        "kind": "melee",
+        "base_dmg": 1,
+        "armor": 1
+      },
+      "tier": 2,
+      "inventory": [],
+      "load_limit": 15,
+      "equipment_rows": [],
+      "status_rows": [],
+      "status": [],
+      "item_rules": {},
+      "abilities": [],
+      "visual": {
+        "model": "complete-infected"
+      },
+      "monster_rank": "",
+      "behavior": "aggressive_nearest",
+      "combat_rules": {
+        "melee_damage_dice": 2,
+        "fumble_status": "跌倒"
+      },
+      "revision": "4aebb44c9c5743429e636a06642296afa3f30cae29c1f6ab48a8390097e80ac6",
+      "path": "assets/active_enemies/感染者11.md",
+      "type": "enemy",
+      "side": "enemy",
+      "position": [
+        6,
+        1
+      ],
+      "disclose": [],
+      "known_info": "前倾的灰白躯干和隆起肩背，双手探出；指节泛着硬亮的灰色，黑液浸在领口。",
+      "group": "infected-horde",
+      "speed": 3,
+      "removed": false,
+      "initiative": 12,
+      "actions": {
+        "main": 1,
+        "sub": 1,
+        "reaction": 1,
+        "movement": 3,
+        "move_started": false
+      }
+    },
+    "感染者12": {
+      "id": "感染者12",
+      "name": "感染者12",
+      "controller": "未标注",
+      "appearance": "",
+      "stats": {
+        "str": 3,
+        "agi": 3,
+        "con": 4,
+        "per": 2,
+        "int": 0,
+        "wil": 0,
+        "hp": 17,
+        "hp_max": 17,
+        "sp": 0,
+        "sp_max": 0,
+        "ep": 0,
+        "ep_max": 0,
+        "pp": 0
+      },
+      "skills": {
+        "melee": 1,
+        "evade": 1,
+        "block": 0
+      },
+      "equipment": {
+        "weapon": "爪击",
+        "kind": "melee",
+        "base_dmg": 1,
+        "armor": 1
+      },
+      "tier": 2,
+      "inventory": [],
+      "load_limit": 15,
+      "equipment_rows": [],
+      "status_rows": [],
+      "status": [],
+      "item_rules": {},
+      "abilities": [],
+      "visual": {
+        "model": "complete-infected"
+      },
+      "monster_rank": "",
+      "behavior": "aggressive_nearest",
+      "combat_rules": {
+        "melee_damage_dice": 2,
+        "fumble_status": "跌倒"
+      },
+      "revision": "204ce1ae9c02068c40719ed76e015687ac1790d10a406dbf4a79a60f86176712",
+      "path": "assets/active_enemies/感染者12.md",
+      "type": "enemy",
+      "side": "enemy",
+      "position": [
+        7,
+        1
+      ],
+      "disclose": [],
+      "known_info": "前倾的灰白躯干和隆起肩背，双手探出；指节泛着硬亮的灰色，黑液浸在领口。",
+      "group": "infected-horde",
+      "speed": 3,
+      "removed": false,
+      "initiative": 12,
+      "actions": {
+        "main": 1,
+        "sub": 1,
+        "reaction": 1,
+        "movement": 3,
+        "move_started": false
+      }
+    },
+    "感染者13": {
+      "id": "感染者13",
+      "name": "感染者13",
+      "controller": "未标注",
+      "appearance": "",
+      "stats": {
+        "str": 3,
+        "agi": 3,
+        "con": 4,
+        "per": 2,
+        "int": 0,
+        "wil": 0,
+        "hp": 17,
+        "hp_max": 17,
+        "sp": 0,
+        "sp_max": 0,
+        "ep": 0,
+        "ep_max": 0,
+        "pp": 0
+      },
+      "skills": {
+        "melee": 1,
+        "evade": 1,
+        "block": 0
+      },
+      "equipment": {
+        "weapon": "爪击",
+        "kind": "melee",
+        "base_dmg": 1,
+        "armor": 1
+      },
+      "tier": 2,
+      "inventory": [],
+      "load_limit": 15,
+      "equipment_rows": [],
+      "status_rows": [],
+      "status": [],
+      "item_rules": {},
+      "abilities": [],
+      "visual": {
+        "model": "complete-infected"
+      },
+      "monster_rank": "",
+      "behavior": "aggressive_nearest",
+      "combat_rules": {
+        "melee_damage_dice": 2,
+        "fumble_status": "跌倒"
+      },
+      "revision": "dac0f6e68d88efb15088ae7a43e6dab76891ad03115c23e28907646ea6ff08b5",
+      "path": "assets/active_enemies/感染者13.md",
+      "type": "enemy",
+      "side": "enemy",
+      "position": [
+        6,
+        0
+      ],
+      "disclose": [],
+      "known_info": "前倾的灰白躯干和隆起肩背，双手探出；指节泛着硬亮的灰色，黑液浸在领口。",
+      "group": "infected-horde",
+      "speed": 3,
+      "removed": false,
+      "initiative": 12,
+      "actions": {
+        "main": 1,
+        "sub": 1,
+        "reaction": 1,
+        "movement": 3,
+        "move_started": false
+      }
+    },
+    "感染者14": {
+      "id": "感染者14",
+      "name": "感染者14",
+      "controller": "未标注",
+      "appearance": "",
+      "stats": {
+        "str": 3,
+        "agi": 3,
+        "con": 4,
+        "per": 2,
+        "int": 0,
+        "wil": 0,
+        "hp": 17,
+        "hp_max": 17,
+        "sp": 0,
+        "sp_max": 0,
+        "ep": 0,
+        "ep_max": 0,
+        "pp": 0
+      },
+      "skills": {
+        "melee": 1,
+        "evade": 1,
+        "block": 0
+      },
+      "equipment": {
+        "weapon": "爪击",
+        "kind": "melee",
+        "base_dmg": 1,
+        "armor": 1
+      },
+      "tier": 2,
+      "inventory": [],
+      "load_limit": 15,
+      "equipment_rows": [],
+      "status_rows": [],
+      "status": [],
+      "item_rules": {},
+      "abilities": [],
+      "visual": {
+        "model": "complete-infected"
+      },
+      "monster_rank": "",
+      "behavior": "aggressive_nearest",
+      "combat_rules": {
+        "melee_damage_dice": 2,
+        "fumble_status": "跌倒"
+      },
+      "revision": "2f5879702c97881771bd91ba076ef015b4c48dda05fe87db13b6c8dc7968326a",
+      "path": "assets/active_enemies/感染者14.md",
+      "type": "enemy",
+      "side": "enemy",
+      "position": [
+        7,
+        0
+      ],
+      "disclose": [],
+      "known_info": "前倾的灰白躯干和隆起肩背，双手探出；指节泛着硬亮的灰色，黑液浸在领口。",
+      "group": "infected-horde",
+      "speed": 3,
+      "removed": false,
+      "initiative": 12,
+      "actions": {
+        "main": 1,
+        "sub": 1,
+        "reaction": 1,
+        "movement": 3,
+        "move_started": false
+      }
+    },
+    "感染者15": {
+      "id": "感染者15",
+      "name": "感染者15",
+      "controller": "未标注",
+      "appearance": "",
+      "stats": {
+        "str": 3,
+        "agi": 3,
+        "con": 4,
+        "per": 2,
+        "int": 0,
+        "wil": 0,
+        "hp": 17,
+        "hp_max": 17,
+        "sp": 0,
+        "sp_max": 0,
+        "ep": 0,
+        "ep_max": 0,
+        "pp": 0
+      },
+      "skills": {
+        "melee": 1,
+        "evade": 1,
+        "block": 0
+      },
+      "equipment": {
+        "weapon": "爪击",
+        "kind": "melee",
+        "base_dmg": 1,
+        "armor": 1
+      },
+      "tier": 2,
+      "inventory": [],
+      "load_limit": 15,
+      "equipment_rows": [],
+      "status_rows": [],
+      "status": [],
+      "item_rules": {},
+      "abilities": [],
+      "visual": {
+        "model": "complete-infected"
+      },
+      "monster_rank": "",
+      "behavior": "aggressive_nearest",
+      "combat_rules": {
+        "melee_damage_dice": 2,
+        "fumble_status": "跌倒"
+      },
+      "revision": "8da9edba6f5897cad64d0e4dec16f5b12f00915e2998fbf57a9856e06753ca96",
+      "path": "assets/active_enemies/感染者15.md",
+      "type": "enemy",
+      "side": "enemy",
+      "position": [
+        6,
+        -1
+      ],
+      "disclose": [],
+      "known_info": "前倾的灰白躯干和隆起肩背，双手探出；指节泛着硬亮的灰色，黑液浸在领口。",
+      "group": "infected-horde",
+      "speed": 3,
+      "removed": false,
+      "initiative": 12,
+      "actions": {
+        "main": 1,
+        "sub": 1,
+        "reaction": 1,
+        "movement": 3,
+        "move_started": false
+      }
+    },
+    "感染者16": {
+      "id": "感染者16",
+      "name": "感染者16",
+      "controller": "未标注",
+      "appearance": "",
+      "stats": {
+        "str": 3,
+        "agi": 3,
+        "con": 4,
+        "per": 2,
+        "int": 0,
+        "wil": 0,
+        "hp": 17,
+        "hp_max": 17,
+        "sp": 0,
+        "sp_max": 0,
+        "ep": 0,
+        "ep_max": 0,
+        "pp": 0
+      },
+      "skills": {
+        "melee": 1,
+        "evade": 1,
+        "block": 0
+      },
+      "equipment": {
+        "weapon": "爪击",
+        "kind": "melee",
+        "base_dmg": 1,
+        "armor": 1
+      },
+      "tier": 2,
+      "inventory": [],
+      "load_limit": 15,
+      "equipment_rows": [],
+      "status_rows": [],
+      "status": [],
+      "item_rules": {},
+      "abilities": [],
+      "visual": {
+        "model": "complete-infected"
+      },
+      "monster_rank": "",
+      "behavior": "aggressive_nearest",
+      "combat_rules": {
+        "melee_damage_dice": 2,
+        "fumble_status": "跌倒"
+      },
+      "revision": "d873b07e4a0fa9739973e03c717fc408621ff7af18006a3697577af046f2981b",
+      "path": "assets/active_enemies/感染者16.md",
+      "type": "enemy",
+      "side": "enemy",
+      "position": [
+        7,
+        -1
+      ],
+      "disclose": [],
+      "known_info": "前倾的灰白躯干和隆起肩背，双手探出；指节泛着硬亮的灰色，黑液浸在领口。",
+      "group": "infected-horde",
+      "speed": 3,
+      "removed": false,
+      "initiative": 12,
+      "actions": {
+        "main": 1,
+        "sub": 1,
+        "reaction": 1,
+        "movement": 3,
+        "move_started": false
+      }
+    },
+    "感染者17": {
+      "id": "感染者17",
+      "name": "感染者17",
+      "controller": "未标注",
+      "appearance": "",
+      "stats": {
+        "str": 3,
+        "agi": 3,
+        "con": 4,
+        "per": 2,
+        "int": 0,
+        "wil": 0,
+        "hp": 17,
+        "hp_max": 17,
+        "sp": 0,
+        "sp_max": 0,
+        "ep": 0,
+        "ep_max": 0,
+        "pp": 0
+      },
+      "skills": {
+        "melee": 1,
+        "evade": 1,
+        "block": 0
+      },
+      "equipment": {
+        "weapon": "爪击",
+        "kind": "melee",
+        "base_dmg": 1,
+        "armor": 1
+      },
+      "tier": 2,
+      "inventory": [],
+      "load_limit": 15,
+      "equipment_rows": [],
+      "status_rows": [],
+      "status": [],
+      "item_rules": {},
+      "abilities": [],
+      "visual": {
+        "model": "complete-infected"
+      },
+      "monster_rank": "",
+      "behavior": "aggressive_nearest",
+      "combat_rules": {
+        "melee_damage_dice": 2,
+        "fumble_status": "跌倒"
+      },
+      "revision": "d9486a381f51127bfdb14a094740cf118f06ff00f588ffb94a71e324d88afea9",
+      "path": "assets/active_enemies/感染者17.md",
+      "type": "enemy",
+      "side": "enemy",
+      "position": [
+        6,
+        -2
+      ],
+      "disclose": [],
+      "known_info": "前倾的灰白躯干和隆起肩背，双手探出；指节泛着硬亮的灰色，黑液浸在领口。",
+      "group": "infected-horde",
+      "speed": 3,
+      "removed": false,
+      "initiative": 12,
+      "actions": {
+        "main": 1,
+        "sub": 1,
+        "reaction": 1,
+        "movement": 3,
+        "move_started": false
+      }
+    },
+    "感染者18": {
+      "id": "感染者18",
+      "name": "感染者18",
+      "controller": "未标注",
+      "appearance": "",
+      "stats": {
+        "str": 3,
+        "agi": 3,
+        "con": 4,
+        "per": 2,
+        "int": 0,
+        "wil": 0,
+        "hp": 17,
+        "hp_max": 17,
+        "sp": 0,
+        "sp_max": 0,
+        "ep": 0,
+        "ep_max": 0,
+        "pp": 0
+      },
+      "skills": {
+        "melee": 1,
+        "evade": 1,
+        "block": 0
+      },
+      "equipment": {
+        "weapon": "爪击",
+        "kind": "melee",
+        "base_dmg": 1,
+        "armor": 1
+      },
+      "tier": 2,
+      "inventory": [],
+      "load_limit": 15,
+      "equipment_rows": [],
+      "status_rows": [],
+      "status": [],
+      "item_rules": {},
+      "abilities": [],
+      "visual": {
+        "model": "complete-infected"
+      },
+      "monster_rank": "",
+      "behavior": "aggressive_nearest",
+      "combat_rules": {
+        "melee_damage_dice": 2,
+        "fumble_status": "跌倒"
+      },
+      "revision": "f379b93c1130056e955529480dec2f6455f8a022544aca8950828bc111096e53",
+      "path": "assets/active_enemies/感染者18.md",
+      "type": "enemy",
+      "side": "enemy",
+      "position": [
+        7,
+        -2
+      ],
+      "disclose": [],
+      "known_info": "前倾的灰白躯干和隆起肩背，双手探出；指节泛着硬亮的灰色，黑液浸在领口。",
+      "group": "infected-horde",
+      "speed": 3,
+      "removed": false,
+      "initiative": 12,
+      "actions": {
+        "main": 1,
+        "sub": 1,
+        "reaction": 1,
+        "movement": 3,
+        "move_started": false
+      }
+    },
+    "感染者19": {
+      "id": "感染者19",
+      "name": "感染者19",
+      "controller": "未标注",
+      "appearance": "",
+      "stats": {
+        "str": 3,
+        "agi": 3,
+        "con": 4,
+        "per": 2,
+        "int": 0,
+        "wil": 0,
+        "hp": 17,
+        "hp_max": 17,
+        "sp": 0,
+        "sp_max": 0,
+        "ep": 0,
+        "ep_max": 0,
+        "pp": 0
+      },
+      "skills": {
+        "melee": 1,
+        "evade": 1,
+        "block": 0
+      },
+      "equipment": {
+        "weapon": "爪击",
+        "kind": "melee",
+        "base_dmg": 1,
+        "armor": 1
+      },
+      "tier": 2,
+      "inventory": [],
+      "load_limit": 15,
+      "equipment_rows": [],
+      "status_rows": [],
+      "status": [],
+      "item_rules": {},
+      "abilities": [],
+      "visual": {
+        "model": "complete-infected"
+      },
+      "monster_rank": "",
+      "behavior": "aggressive_nearest",
+      "combat_rules": {
+        "melee_damage_dice": 2,
+        "fumble_status": "跌倒"
+      },
+      "revision": "7a0a997f3ec850de76413c36c628e81292a89721d8ebd5a3523c3f6f39c2a485",
+      "path": "assets/active_enemies/感染者19.md",
+      "type": "enemy",
+      "side": "enemy",
+      "position": [
+        6,
+        -3
+      ],
+      "disclose": [],
+      "known_info": "前倾的灰白躯干和隆起肩背，双手探出；指节泛着硬亮的灰色，黑液浸在领口。",
+      "group": "infected-horde",
+      "speed": 3,
+      "removed": false,
+      "initiative": 12,
+      "actions": {
+        "main": 1,
+        "sub": 1,
+        "reaction": 1,
+        "movement": 3,
+        "move_started": false
+      }
+    },
+    "感染者20": {
+      "id": "感染者20",
+      "name": "感染者20",
+      "controller": "未标注",
+      "appearance": "",
+      "stats": {
+        "str": 3,
+        "agi": 3,
+        "con": 4,
+        "per": 2,
+        "int": 0,
+        "wil": 0,
+        "hp": 17,
+        "hp_max": 17,
+        "sp": 0,
+        "sp_max": 0,
+        "ep": 0,
+        "ep_max": 0,
+        "pp": 0
+      },
+      "skills": {
+        "melee": 1,
+        "evade": 1,
+        "block": 0
+      },
+      "equipment": {
+        "weapon": "爪击",
+        "kind": "melee",
+        "base_dmg": 1,
+        "armor": 1
+      },
+      "tier": 2,
+      "inventory": [],
+      "load_limit": 15,
+      "equipment_rows": [],
+      "status_rows": [],
+      "status": [],
+      "item_rules": {},
+      "abilities": [],
+      "visual": {
+        "model": "complete-infected"
+      },
+      "monster_rank": "",
+      "behavior": "aggressive_nearest",
+      "combat_rules": {
+        "melee_damage_dice": 2,
+        "fumble_status": "跌倒"
+      },
+      "revision": "6a4866c0418b0a33411d87160518dc224fe3281acc2e01252b76c7f54e85b0e9",
+      "path": "assets/active_enemies/感染者20.md",
+      "type": "enemy",
+      "side": "enemy",
+      "position": [
+        7,
+        -3
+      ],
+      "disclose": [],
+      "known_info": "前倾的灰白躯干和隆起肩背，双手探出；指节泛着硬亮的灰色，黑液浸在领口。",
+      "group": "infected-horde",
+      "speed": 3,
+      "removed": false,
+      "initiative": 12,
+      "actions": {
+        "main": 1,
+        "sub": 1,
+        "reaction": 1,
+        "movement": 3,
+        "move_started": false
+      }
+    }
+  },
+  "board": {
+    "cols": 20,
+    "rows": 19,
+    "terrain": {
+      "0,0": {
+        "type": "wall"
+      },
+      "0,1": {
+        "type": "wall"
+      },
+      "0,2": {
+        "type": "wall"
+      },
+      "0,3": {
+        "type": "wall"
+      },
+      "0,4": {
+        "type": "wall"
+      },
+      "0,5": {
+        "type": "wall"
+      },
+      "0,6": {
+        "type": "wall"
+      },
+      "0,7": {
+        "type": "wall"
+      },
+      "0,8": {
+        "type": "wall"
+      },
+      "0,9": {
+        "type": "wall"
+      },
+      "0,10": {
+        "type": "wall"
+      },
+      "0,11": {
+        "type": "wall"
+      },
+      "0,12": {
+        "type": "wall"
+      },
+      "0,13": {
+        "type": "wall"
+      },
+      "0,14": {
+        "type": "wall"
+      },
+      "0,15": {
+        "type": "wall"
+      },
+      "0,16": {
+        "type": "wall"
+      },
+      "0,17": {
+        "type": "wall"
+      },
+      "0,18": {
+        "type": "wall"
+      },
+      "1,0": {
+        "type": "wall"
+      },
+      "1,1": {
+        "type": "wall"
+      },
+      "1,2": {
+        "type": "wall"
+      },
+      "1,3": {
+        "type": "wall"
+      },
+      "1,4": {
+        "type": "wall"
+      },
+      "1,5": {
+        "type": "wall"
+      },
+      "1,6": {
+        "type": "wall"
+      },
+      "1,7": {
+        "type": "wall"
+      },
+      "1,8": {
+        "type": "wall"
+      },
+      "1,9": {
+        "type": "wall"
+      },
+      "1,10": {
+        "type": "wall"
+      },
+      "1,11": {
+        "type": "wall"
+      },
+      "1,12": {
+        "type": "wall"
+      },
+      "1,13": {
+        "type": "wall"
+      },
+      "1,14": {
+        "type": "wall"
+      },
+      "1,15": {
+        "type": "wall"
+      },
+      "1,16": {
+        "type": "wall"
+      },
+      "1,17": {
+        "type": "wall"
+      },
+      "1,18": {
+        "type": "wall"
+      },
+      "2,-1": {
+        "type": "wall"
+      },
+      "2,0": {
+        "type": "wall"
+      },
+      "2,1": {
+        "type": "wall"
+      },
+      "2,2": {
+        "type": "wall"
+      },
+      "2,3": {
+        "type": "wall"
+      },
+      "2,4": {
+        "type": "wall"
+      },
+      "2,5": {
+        "type": "wall"
+      },
+      "2,6": {
+        "type": "wall"
+      },
+      "2,7": {
+        "type": "wall"
+      },
+      "2,8": {
+        "type": "wall"
+      },
+      "2,9": {
+        "type": "wall"
+      },
+      "2,10": {
+        "type": "wall"
+      },
+      "2,11": {
+        "type": "wall"
+      },
+      "2,12": {
+        "type": "wall"
+      },
+      "2,13": {
+        "type": "wall"
+      },
+      "2,14": {
+        "type": "wall"
+      },
+      "2,15": {
+        "type": "wall"
+      },
+      "2,16": {
+        "type": "wall"
+      },
+      "2,17": {
+        "type": "wall"
+      },
+      "3,-1": {
+        "type": "wall"
+      },
+      "3,0": {
+        "type": "wall"
+      },
+      "3,1": {
+        "type": "wall"
+      },
+      "3,2": {
+        "type": "wall"
+      },
+      "3,3": {
+        "type": "wall"
+      },
+      "3,4": {
+        "type": "wall"
+      },
+      "3,5": {
+        "type": "wall"
+      },
+      "3,6": {
+        "type": "wall"
+      },
+      "3,7": {
+        "type": "wall"
+      },
+      "3,8": {
+        "type": "wall"
+      },
+      "3,9": {
+        "type": "wall"
+      },
+      "3,10": {
+        "type": "wall"
+      },
+      "3,11": {
+        "type": "wall"
+      },
+      "3,12": {
+        "type": "wall"
+      },
+      "3,13": {
+        "type": "wall"
+      },
+      "3,14": {
+        "type": "wall"
+      },
+      "3,15": {
+        "type": "wall"
+      },
+      "3,16": {
+        "type": "wall"
+      },
+      "3,17": {
+        "type": "wall"
+      },
+      "4,-2": {
+        "type": "wall"
+      },
+      "4,-1": {
+        "type": "wall"
+      },
+      "4,0": {
+        "type": "wall"
+      },
+      "4,1": {
+        "type": "wall"
+      },
+      "4,2": {
+        "type": "wall"
+      },
+      "4,3": {
+        "type": "wall"
+      },
+      "4,4": {
+        "type": "wall"
+      },
+      "4,5": {
+        "type": "wall"
+      },
+      "4,6": {
+        "type": "wall"
+      },
+      "4,7": {
+        "type": "wall"
+      },
+      "4,8": {
+        "type": "wall"
+      },
+      "4,9": {
+        "type": "wall"
+      },
+      "4,15": {
+        "type": "wall"
+      },
+      "4,16": {
+        "type": "wall"
+      },
+      "5,-2": {
+        "type": "wall"
+      },
+      "5,-1": {
+        "type": "wall"
+      },
+      "5,0": {
+        "type": "wall"
+      },
+      "5,1": {
+        "type": "wall"
+      },
+      "5,2": {
+        "type": "wall"
+      },
+      "5,3": {
+        "type": "wall"
+      },
+      "5,4": {
+        "type": "wall"
+      },
+      "5,5": {
+        "type": "wall"
+      },
+      "5,6": {
+        "type": "wall"
+      },
+      "5,15": {
+        "type": "wall"
+      },
+      "5,16": {
+        "type": "wall"
+      },
+      "8,-4": {
+        "type": "wall"
+      },
+      "8,-3": {
+        "type": "wall"
+      },
+      "8,-2": {
+        "type": "wall"
+      },
+      "8,-1": {
+        "type": "wall"
+      },
+      "8,0": {
+        "type": "wall"
+      },
+      "8,1": {
+        "type": "wall"
+      },
+      "8,2": {
+        "type": "wall"
+      },
+      "8,3": {
+        "type": "wall"
+      },
+      "8,4": {
+        "type": "wall"
+      },
+      "9,-4": {
+        "type": "wall"
+      },
+      "9,-3": {
+        "type": "wall"
+      },
+      "9,-2": {
+        "type": "wall"
+      },
+      "9,-1": {
+        "type": "wall"
+      },
+      "9,0": {
+        "type": "wall"
+      },
+      "9,1": {
+        "type": "wall"
+      },
+      "9,2": {
+        "type": "wall"
+      },
+      "9,3": {
+        "type": "wall"
+      },
+      "9,4": {
+        "type": "wall"
+      },
+      "10,-5": {
+        "type": "wall"
+      },
+      "10,-4": {
+        "type": "wall"
+      },
+      "10,-3": {
+        "type": "wall"
+      },
+      "10,-2": {
+        "type": "wall"
+      },
+      "10,-1": {
+        "type": "wall"
+      },
+      "10,0": {
+        "type": "wall"
+      },
+      "10,1": {
+        "type": "wall"
+      },
+      "10,2": {
+        "type": "wall"
+      },
+      "10,3": {
+        "type": "wall"
+      },
+      "10,4": {
+        "type": "wall"
+      },
+      "11,-5": {
+        "type": "wall"
+      },
+      "11,-4": {
+        "type": "wall"
+      },
+      "11,-3": {
+        "type": "wall"
+      },
+      "11,-2": {
+        "type": "wall"
+      },
+      "11,-1": {
+        "type": "wall"
+      },
+      "11,0": {
+        "type": "wall"
+      },
+      "11,1": {
+        "type": "wall"
+      },
+      "11,2": {
+        "type": "wall"
+      },
+      "11,3": {
+        "type": "wall"
+      },
+      "11,4": {
+        "type": "wall"
+      },
+      "12,-6": {
+        "type": "wall"
+      },
+      "12,-5": {
+        "type": "wall"
+      },
+      "12,-4": {
+        "type": "wall"
+      },
+      "12,-3": {
+        "type": "wall"
+      },
+      "12,-2": {
+        "type": "wall"
+      },
+      "12,-1": {
+        "type": "wall"
+      },
+      "12,0": {
+        "type": "wall"
+      },
+      "12,1": {
+        "type": "wall"
+      },
+      "12,2": {
+        "type": "wall"
+      },
+      "12,3": {
+        "type": "wall"
+      },
+      "12,4": {
+        "type": "wall"
+      },
+      "13,-6": {
+        "type": "wall"
+      },
+      "13,-5": {
+        "type": "wall"
+      },
+      "13,-4": {
+        "type": "wall"
+      },
+      "13,-3": {
+        "type": "wall"
+      },
+      "13,-2": {
+        "type": "wall"
+      },
+      "13,-1": {
+        "type": "wall"
+      },
+      "13,0": {
+        "type": "wall"
+      },
+      "13,1": {
+        "type": "wall"
+      },
+      "13,2": {
+        "type": "wall"
+      },
+      "13,3": {
+        "type": "wall"
+      },
+      "13,4": {
+        "type": "wall"
+      },
+      "13,11": {
+        "type": "wall"
+      },
+      "13,12": {
+        "type": "wall"
+      },
+      "14,-7": {
+        "type": "wall"
+      },
+      "14,-6": {
+        "type": "wall"
+      },
+      "14,-5": {
+        "type": "wall"
+      },
+      "14,-4": {
+        "type": "wall"
+      },
+      "14,-3": {
+        "type": "wall"
+      },
+      "14,-2": {
+        "type": "wall"
+      },
+      "14,-1": {
+        "type": "wall"
+      },
+      "14,0": {
+        "type": "wall"
+      },
+      "14,1": {
+        "type": "wall"
+      },
+      "14,2": {
+        "type": "wall"
+      },
+      "14,3": {
+        "type": "wall"
+      },
+      "14,4": {
+        "type": "wall"
+      },
+      "14,11": {
+        "type": "wall"
+      },
+      "15,-7": {
+        "type": "wall"
+      },
+      "15,-6": {
+        "type": "wall"
+      },
+      "15,-5": {
+        "type": "wall"
+      },
+      "15,-4": {
+        "type": "wall"
+      },
+      "15,-3": {
+        "type": "wall"
+      },
+      "15,-2": {
+        "type": "wall"
+      },
+      "15,-1": {
+        "type": "wall"
+      },
+      "15,0": {
+        "type": "wall"
+      },
+      "15,1": {
+        "type": "wall"
+      },
+      "15,2": {
+        "type": "wall"
+      },
+      "15,3": {
+        "type": "wall"
+      },
+      "15,4": {
+        "type": "wall"
+      },
+      "15,11": {
+        "type": "wall"
+      },
+      "16,-8": {
+        "type": "wall"
+      },
+      "16,-7": {
+        "type": "wall"
+      },
+      "16,-6": {
+        "type": "wall"
+      },
+      "16,-5": {
+        "type": "wall"
+      },
+      "16,-4": {
+        "type": "wall"
+      },
+      "16,-3": {
+        "type": "wall"
+      },
+      "16,-2": {
+        "type": "wall"
+      },
+      "16,-1": {
+        "type": "wall"
+      },
+      "16,0": {
+        "type": "wall"
+      },
+      "16,1": {
+        "type": "wall"
+      },
+      "16,2": {
+        "type": "wall"
+      },
+      "16,3": {
+        "type": "wall"
+      },
+      "16,4": {
+        "type": "wall"
+      },
+      "17,-8": {
+        "type": "wall"
+      },
+      "17,-7": {
+        "type": "wall"
+      },
+      "17,-6": {
+        "type": "wall"
+      },
+      "17,-5": {
+        "type": "wall"
+      },
+      "17,-4": {
+        "type": "wall"
+      },
+      "17,-3": {
+        "type": "wall"
+      },
+      "17,-2": {
+        "type": "wall"
+      },
+      "17,-1": {
+        "type": "wall"
+      },
+      "17,0": {
+        "type": "wall"
+      },
+      "17,1": {
+        "type": "wall"
+      },
+      "17,2": {
+        "type": "wall"
+      },
+      "17,3": {
+        "type": "wall"
+      },
+      "17,4": {
+        "type": "wall"
+      },
+      "17,5": {
+        "type": "wall"
+      },
+      "17,6": {
+        "type": "wall"
+      },
+      "17,7": {
+        "type": "wall"
+      },
+      "17,8": {
+        "type": "wall"
+      },
+      "17,9": {
+        "type": "wall"
+      },
+      "17,10": {
+        "type": "wall"
+      },
+      "18,-9": {
+        "type": "wall"
+      },
+      "18,-8": {
+        "type": "wall"
+      },
+      "18,-7": {
+        "type": "wall"
+      },
+      "18,-6": {
+        "type": "wall"
+      },
+      "18,-5": {
+        "type": "wall"
+      },
+      "18,-4": {
+        "type": "wall"
+      },
+      "18,-3": {
+        "type": "wall"
+      },
+      "18,-2": {
+        "type": "wall"
+      },
+      "18,-1": {
+        "type": "wall"
+      },
+      "18,0": {
+        "type": "wall"
+      },
+      "18,1": {
+        "type": "wall"
+      },
+      "18,2": {
+        "type": "wall"
+      },
+      "18,3": {
+        "type": "wall"
+      },
+      "18,4": {
+        "type": "wall"
+      },
+      "18,5": {
+        "type": "wall"
+      },
+      "18,6": {
+        "type": "wall"
+      },
+      "18,7": {
+        "type": "wall"
+      },
+      "18,8": {
+        "type": "wall"
+      },
+      "18,9": {
+        "type": "wall"
+      },
+      "19,-9": {
+        "type": "wall"
+      },
+      "19,-8": {
+        "type": "wall"
+      },
+      "19,-7": {
+        "type": "wall"
+      },
+      "19,-6": {
+        "type": "wall"
+      },
+      "19,-5": {
+        "type": "wall"
+      },
+      "19,-4": {
+        "type": "wall"
+      },
+      "19,-3": {
+        "type": "wall"
+      },
+      "19,-2": {
+        "type": "wall"
+      },
+      "19,-1": {
+        "type": "wall"
+      },
+      "19,0": {
+        "type": "wall"
+      },
+      "19,1": {
+        "type": "wall"
+      },
+      "19,2": {
+        "type": "wall"
+      },
+      "19,3": {
+        "type": "wall"
+      },
+      "19,4": {
+        "type": "wall"
+      },
+      "19,5": {
+        "type": "wall"
+      },
+      "19,6": {
+        "type": "wall"
+      },
+      "19,7": {
+        "type": "wall"
+      },
+      "19,8": {
+        "type": "wall"
+      },
+      "19,9": {
+        "type": "wall"
+      },
+      "5,9": {
+        "type": "cover"
+      },
+      "8,8": {
+        "type": "cover"
+      },
+      "11,10": {
+        "type": "cover"
+      },
+      "14,6": {
+        "type": "cover"
+      },
+      "15,8": {
+        "type": "cover"
+      },
+      "5,13": {
+        "type": "cover"
+      }
+    }
+  },
+  "combat": {
+    "id": "sanjun-narrow-start-20261107",
+    "order": [
+      "三军",
+      "感染者01",
+      "感染者02",
+      "感染者03",
+      "感染者04",
+      "感染者05",
+      "感染者06",
+      "感染者07",
+      "感染者08",
+      "感染者09",
+      "感染者10",
+      "感染者11",
+      "感染者12",
+      "感染者13",
+      "感染者14",
+      "感染者15",
+      "感染者16",
+      "感染者17",
+      "感染者18",
+      "感染者19",
+      "感染者20"
+    ],
+    "cursor": 1,
+    "round": 1,
+    "turn": 2,
+    "paused": true,
+    "pending_effects": [],
+    "attackers": {},
+    "zones": [
+      {
+        "id": "fire:visual-fire-throw",
+        "kind": "fire",
+        "label": "燃烧区域",
+        "cells": [
+          "5,7",
+          "5,8",
+          "6,4",
+          "6,5",
+          "6,6",
+          "6,7",
+          "6,8",
+          "7,4",
+          "7,5",
+          "7,6",
+          "7,7",
+          "8,5",
+          "8,6"
+        ],
+        "center": [
+          6,
+          6
+        ],
+        "actor": "三军",
+        "expires_turn": 64
+      }
+    ],
+    "ended_at": "2026-11-07T23:34:50+08:00"
+  },
+  "requests": {},
+  "events": [
+    {
+      "id": "sanjun-narrow-scene-20261107",
+      "at": "2026-11-07T23:32:18+08:00",
+      "action": "scene",
+      "narration": "墙缝把窄道挤成两格。前方灰白的身影肩挨着肩，指节刮过墙面。",
+      "rolls": [],
+      "round": null,
+      "turn": null
+    },
+    {
+      "id": "sanjun-narrow-start-20261107",
+      "at": "2026-11-07T23:32:18+08:00",
+      "action": "start",
+      "narration": "三军先动。窄道里的东西还在往前挤。",
+      "rolls": [
+        {
+          "expr_raw": "103d8 | 三军 先攻",
+          "expr_resolved": "(103)d8 = 103d8",
+          "label": "三军 先攻",
+          "dice_count": 103,
+          "rolls": [
+            2,
+            8,
+            1,
+            8,
+            5,
+            7,
+            8,
+            6,
+            6,
+            3,
+            3,
+            8,
+            3,
+            4,
+            1,
+            6,
+            2,
+            1,
+            5,
+            1,
+            7,
+            2,
+            3,
+            5,
+            3,
+            8,
+            1,
+            2,
+            2,
+            4,
+            7,
+            5,
+            5,
+            2,
+            2,
+            4,
+            4,
+            1,
+            6,
+            6,
+            4,
+            2,
+            3,
+            5,
+            5,
+            6,
+            1,
+            8,
+            3,
+            2,
+            1,
+            3,
+            3,
+            6,
+            2,
+            1,
+            4,
+            3,
+            3,
+            7,
+            3,
+            1,
+            1,
+            1,
+            3,
+            3,
+            8,
+            8,
+            8,
+            7,
+            7,
+            7,
+            1,
+            5,
+            4,
+            4,
+            1,
+            5,
+            5,
+            6,
+            6,
+            8,
+            4,
+            1,
+            3,
+            8,
+            4,
+            6,
+            5,
+            7,
+            5,
+            6,
+            1,
+            1,
+            8,
+            5,
+            4,
+            1,
+            1,
+            2,
+            4,
+            4,
+            8
+          ],
+          "explodes": [
+            {
+              "index": 1,
+              "trigger": 8,
+              "bonus_roll": 4
+            },
+            {
+              "index": 3,
+              "trigger": 8,
+              "bonus_roll": 1
+            },
+            {
+              "index": 6,
+              "trigger": 8,
+              "bonus_roll": 2
+            },
+            {
+              "index": 11,
+              "trigger": 8,
+              "bonus_roll": 3
+            },
+            {
+              "index": 25,
+              "trigger": 8,
+              "bonus_roll": 6
+            },
+            {
+              "index": 47,
+              "trigger": 8,
+              "bonus_roll": 2
+            },
+            {
+              "index": 66,
+              "trigger": 8,
+              "bonus_roll": 8
+            },
+            {
+              "index": 66,
+              "trigger": 8,
+              "bonus_roll": 2
+            },
+            {
+              "index": 67,
+              "trigger": 8,
+              "bonus_roll": 3
+            },
+            {
+              "index": 68,
+              "trigger": 8,
+              "bonus_roll": 8
+            },
+            {
+              "index": 68,
+              "trigger": 8,
+              "bonus_roll": 8
+            },
+            {
+              "index": 68,
+              "trigger": 8,
+              "bonus_roll": 1
+            },
+            {
+              "index": 81,
+              "trigger": 8,
+              "bonus_roll": 8
+            },
+            {
+              "index": 81,
+              "trigger": 8,
+              "bonus_roll": 6
+            },
+            {
+              "index": 85,
+              "trigger": 8,
+              "bonus_roll": 3
+            },
+            {
+              "index": 94,
+              "trigger": 8,
+              "bonus_roll": 6
+            },
+            {
+              "index": 102,
+              "trigger": 8,
+              "bonus_roll": 5
+            }
+          ],
+          "all_rolls": [
+            2,
+            8,
+            1,
+            8,
+            5,
+            7,
+            8,
+            6,
+            6,
+            3,
+            3,
+            8,
+            3,
+            4,
+            1,
+            6,
+            2,
+            1,
+            5,
+            1,
+            7,
+            2,
+            3,
+            5,
+            3,
+            8,
+            1,
+            2,
+            2,
+            4,
+            7,
+            5,
+            5,
+            2,
+            2,
+            4,
+            4,
+            1,
+            6,
+            6,
+            4,
+            2,
+            3,
+            5,
+            5,
+            6,
+            1,
+            8,
+            3,
+            2,
+            1,
+            3,
+            3,
+            6,
+            2,
+            1,
+            4,
+            3,
+            3,
+            7,
+            3,
+            1,
+            1,
+            1,
+            3,
+            3,
+            8,
+            8,
+            8,
+            7,
+            7,
+            7,
+            1,
+            5,
+            4,
+            4,
+            1,
+            5,
+            5,
+            6,
+            6,
+            8,
+            4,
+            1,
+            3,
+            8,
+            4,
+            6,
+            5,
+            7,
+            5,
+            6,
+            1,
+            1,
+            8,
+            5,
+            4,
+            1,
+            1,
+            2,
+            4,
+            4,
+            8,
+            4,
+            1,
+            2,
+            3,
+            6,
+            2,
+            8,
+            2,
+            3,
+            8,
+            8,
+            1,
+            8,
+            6,
+            3,
+            6,
+            5
+          ],
+          "total": 505,
+          "breakdown": "2+8+1+8+5+7+8+6+6+3+3+8+3+4+1+6+2+1+5+1+7+2+3+5+3+8+1+2+2+4+7+5+5+2+2+4+4+1+6+6+4+2+3+5+5+6+1+8+3+2+1+3+3+6+2+1+4+3+3+7+3+1+1+1+3+3+8+8+8+7+7+7+1+5+4+4+1+5+5+6+6+8+4+1+3+8+4+6+5+7+5+6+1+1+8+5+4+1+1+2+4+4+8+4(追骰)+1(追骰)+2(追骰)+3(追骰)+6(追骰)+2(追骰)+8(追骰)+2(追骰)+3(追骰)+8(追骰)+8(追骰)+1(追骰)+8(追骰)+6(追骰)+3(追骰)+6(追骰)+5(追骰)=505",
+          "crits_count": 17,
+          "fumbles_count": 19,
+          "is_crit": false,
+          "is_fumble": false,
+          "dn": null,
+          "check_result": null,
+          "pool_remaining": null,
+          "warning": null,
+          "source": "local_formula_d8",
+          "evaluated_total": 505,
+          "policy": "sum"
+        },
+        {
+          "expr_raw": "3d8 | 感染者01 先攻",
+          "expr_resolved": "(3)d8 = 3d8",
+          "label": "感染者01 先攻",
+          "dice_count": 3,
+          "rolls": [
+            6,
+            1,
+            5
+          ],
+          "explodes": [],
+          "all_rolls": [
+            6,
+            1,
+            5
+          ],
+          "total": 12,
+          "breakdown": "6+1+5=12",
+          "crits_count": 0,
+          "fumbles_count": 1,
+          "is_crit": false,
+          "is_fumble": false,
+          "dn": null,
+          "check_result": null,
+          "pool_remaining": null,
+          "warning": null,
+          "source": "local_formula_d8",
+          "evaluated_total": 12,
+          "policy": "sum"
+        }
+      ],
+      "round": null,
+      "turn": null
+    },
+    {
+      "id": "visual-fire-throw",
+      "at": "2026-11-07T23:33:15+08:00",
+      "action": "game_throw",
+      "narration": "三军 · 燃烧瓶碎裂，火焰铺开；6 个目标受初始灼伤",
+      "rolls": [
+        {
+          "expr_raw": "3d8 vs DN12 | 三军 投掷 燃烧瓶",
+          "expr_resolved": "(3)d8 = 3d8",
+          "label": "三军 投掷 燃烧瓶",
+          "dice_count": 3,
+          "rolls": [
+            4,
+            4,
+            4
+          ],
+          "explodes": [],
+          "all_rolls": [
+            4,
+            4,
+            4
+          ],
+          "total": 12,
+          "breakdown": "4+4+4=12",
+          "crits_count": 0,
+          "fumbles_count": 0,
+          "is_crit": false,
+          "is_fumble": false,
+          "dn": 12,
+          "check_result": "擦过",
+          "pool_remaining": null,
+          "warning": null,
+          "source": "local_formula_d8",
+          "evaluated_total": 12,
+          "policy": "sum"
+        },
+        {
+          "expr_raw": "1d8 | 三军 → 感染者01 爆炸伤害",
+          "expr_resolved": "(1)d8 = 1d8",
+          "label": "三军 → 感染者01 爆炸伤害",
+          "dice_count": 1,
+          "rolls": [
+            4
+          ],
+          "explodes": [],
+          "all_rolls": [
+            4
+          ],
+          "total": 4,
+          "breakdown": "4=4",
+          "crits_count": 0,
+          "fumbles_count": 0,
+          "is_crit": false,
+          "is_fumble": false,
+          "dn": null,
+          "check_result": null,
+          "pool_remaining": null,
+          "warning": null,
+          "source": "local_formula_d8",
+          "evaluated_total": 4,
+          "policy": "sum"
+        },
+        {
+          "expr_raw": "1d8 | 三军 → 感染者02 爆炸伤害",
+          "expr_resolved": "(1)d8 = 1d8",
+          "label": "三军 → 感染者02 爆炸伤害",
+          "dice_count": 1,
+          "rolls": [
+            4
+          ],
+          "explodes": [],
+          "all_rolls": [
+            4
+          ],
+          "total": 4,
+          "breakdown": "4=4",
+          "crits_count": 0,
+          "fumbles_count": 0,
+          "is_crit": false,
+          "is_fumble": false,
+          "dn": null,
+          "check_result": null,
+          "pool_remaining": null,
+          "warning": null,
+          "source": "local_formula_d8",
+          "evaluated_total": 4,
+          "policy": "sum"
+        },
+        {
+          "expr_raw": "1d8 | 三军 → 感染者03 爆炸伤害",
+          "expr_resolved": "(1)d8 = 1d8",
+          "label": "三军 → 感染者03 爆炸伤害",
+          "dice_count": 1,
+          "rolls": [
+            4
+          ],
+          "explodes": [],
+          "all_rolls": [
+            4
+          ],
+          "total": 4,
+          "breakdown": "4=4",
+          "crits_count": 0,
+          "fumbles_count": 0,
+          "is_crit": false,
+          "is_fumble": false,
+          "dn": null,
+          "check_result": null,
+          "pool_remaining": null,
+          "warning": null,
+          "source": "local_formula_d8",
+          "evaluated_total": 4,
+          "policy": "sum"
+        },
+        {
+          "expr_raw": "1d8 | 三军 → 感染者04 爆炸伤害",
+          "expr_resolved": "(1)d8 = 1d8",
+          "label": "三军 → 感染者04 爆炸伤害",
+          "dice_count": 1,
+          "rolls": [
+            4
+          ],
+          "explodes": [],
+          "all_rolls": [
+            4
+          ],
+          "total": 4,
+          "breakdown": "4=4",
+          "crits_count": 0,
+          "fumbles_count": 0,
+          "is_crit": false,
+          "is_fumble": false,
+          "dn": null,
+          "check_result": null,
+          "pool_remaining": null,
+          "warning": null,
+          "source": "local_formula_d8",
+          "evaluated_total": 4,
+          "policy": "sum"
+        },
+        {
+          "expr_raw": "1d8 | 三军 → 感染者05 爆炸伤害",
+          "expr_resolved": "(1)d8 = 1d8",
+          "label": "三军 → 感染者05 爆炸伤害",
+          "dice_count": 1,
+          "rolls": [
+            4
+          ],
+          "explodes": [],
+          "all_rolls": [
+            4
+          ],
+          "total": 4,
+          "breakdown": "4=4",
+          "crits_count": 0,
+          "fumbles_count": 0,
+          "is_crit": false,
+          "is_fumble": false,
+          "dn": null,
+          "check_result": null,
+          "pool_remaining": null,
+          "warning": null,
+          "source": "local_formula_d8",
+          "evaluated_total": 4,
+          "policy": "sum"
+        },
+        {
+          "expr_raw": "1d8 | 三军 → 感染者06 爆炸伤害",
+          "expr_resolved": "(1)d8 = 1d8",
+          "label": "三军 → 感染者06 爆炸伤害",
+          "dice_count": 1,
+          "rolls": [
+            4
+          ],
+          "explodes": [],
+          "all_rolls": [
+            4
+          ],
+          "total": 4,
+          "breakdown": "4=4",
+          "crits_count": 0,
+          "fumbles_count": 0,
+          "is_crit": false,
+          "is_fumble": false,
+          "dn": null,
+          "check_result": null,
+          "pool_remaining": null,
+          "warning": null,
+          "source": "local_formula_d8",
+          "evaluated_total": 4,
+          "policy": "sum"
+        }
+      ],
+      "round": 1,
+      "turn": 1,
+      "throwable": "燃烧瓶",
+      "animation": "molotov-impact",
+      "hits": [
+        {
+          "target": "感染者01",
+          "target_name": "感染者01",
+          "hit": true,
+          "damage": 4,
+          "damage_dice": 1
+        },
+        {
+          "target": "感染者02",
+          "target_name": "感染者02",
+          "hit": true,
+          "damage": 4,
+          "damage_dice": 1
+        },
+        {
+          "target": "感染者03",
+          "target_name": "感染者03",
+          "hit": true,
+          "damage": 4,
+          "damage_dice": 1
+        },
+        {
+          "target": "感染者04",
+          "target_name": "感染者04",
+          "hit": true,
+          "damage": 4,
+          "damage_dice": 1
+        },
+        {
+          "target": "感染者05",
+          "target_name": "感染者05",
+          "hit": true,
+          "damage": 4,
+          "damage_dice": 1
+        },
+        {
+          "target": "感染者06",
+          "target_name": "感染者06",
+          "hit": true,
+          "damage": 4,
+          "damage_dice": 1
+        }
+      ],
+      "cells": [
+        "5,7",
+        "5,8",
+        "6,4",
+        "6,5",
+        "6,6",
+        "6,7",
+        "6,8",
+        "7,4",
+        "7,5",
+        "7,6",
+        "7,7",
+        "8,5",
+        "8,6"
+      ],
+      "center": [
+        6,
+        6
+      ],
+      "duration_rounds": 3,
+      "zone_id": "fire:visual-fire-throw",
+      "distance": 3,
+      "scatter": null,
+      "actor": "三军",
+      "visibility": {
+        "三军": [
+          "三军",
+          "感染者01",
+          "感染者02",
+          "感染者03",
+          "感染者04",
+          "感染者05",
+          "感染者06",
+          "感染者07",
+          "感染者08",
+          "感染者09",
+          "感染者10",
+          "感染者11",
+          "感染者12",
+          "感染者13",
+          "感染者14",
+          "感染者15",
+          "感染者16",
+          "感染者17",
+          "感染者18",
+          "感染者19",
+          "感染者20"
+        ]
+      }
+    },
+    {
+      "id": "visual-fire-enter",
+      "at": "2026-11-07T23:34:43+08:00",
+      "action": "move",
+      "narration": "三军 · 尝试移动，实际前进 1 格",
+      "rolls": [
+        {
+          "expr_raw": "2d8 | 三军 进入火区灼伤",
+          "expr_resolved": "(2)d8 = 2d8",
+          "label": "三军 进入火区灼伤",
+          "dice_count": 2,
+          "rolls": [
+            4,
+            4
+          ],
+          "explodes": [],
+          "all_rolls": [
+            4,
+            4
+          ],
+          "total": 8,
+          "breakdown": "4+4=8",
+          "crits_count": 0,
+          "fumbles_count": 0,
+          "is_crit": false,
+          "is_fumble": false,
+          "dn": null,
+          "check_result": null,
+          "pool_remaining": null,
+          "warning": null,
+          "source": "local_formula_d8",
+          "evaluated_total": 8,
+          "policy": "sum"
+        }
+      ],
+      "round": 1,
+      "turn": 1,
+      "environment_hits": [
+        {
+          "target": "三军",
+          "target_name": "三军",
+          "damage": 8,
+          "effect": "fire",
+          "phase": "enter",
+          "position": [
+            6,
+            8
+          ]
+        }
+      ],
+      "costs": [
+        "main"
+      ],
+      "intended_destination": [
+        6,
+        8
+      ],
+      "intended_path": [
+        [
+          6,
+          9
+        ],
+        [
+          6,
+          8
+        ]
+      ],
+      "expected_cost": 1,
+      "stopped": "",
+      "cost": 1,
+      "actor": "三军",
+      "path": [
+        [
+          6,
+          9
+        ],
+        [
+          6,
+          8
+        ]
+      ],
+      "visibility": {
+        "三军": [
+          "三军",
+          "感染者01",
+          "感染者02",
+          "感染者03",
+          "感染者04",
+          "感染者05",
+          "感染者06",
+          "感染者07",
+          "感染者08",
+          "感染者09",
+          "感染者10",
+          "感染者11",
+          "感染者12",
+          "感染者13",
+          "感染者14",
+          "感染者15",
+          "感染者16",
+          "感染者17",
+          "感染者18",
+          "感染者19",
+          "感染者20"
+        ]
+      }
+    },
+    {
+      "id": "7c806962-52f7-480c-b407-3a9ecff53858",
+      "at": "2026-11-07T23:34:50+08:00",
+      "action": "end_turn",
+      "narration": "队伍已失去行动能力。结果已保存，交回当前剧情。",
+      "rolls": [
+        {
+          "expr_raw": "1d8 | 三军 火区回合末灼伤",
+          "expr_resolved": "(1)d8 = 1d8",
+          "label": "三军 火区回合末灼伤",
+          "dice_count": 1,
+          "rolls": [
+            8
+          ],
+          "explodes": [
+            {
+              "index": 0,
+              "trigger": 8,
+              "bonus_roll": 8
+            },
+            {
+              "index": 0,
+              "trigger": 8,
+              "bonus_roll": 2
+            }
+          ],
+          "all_rolls": [
+            8,
+            8,
+            2
+          ],
+          "total": 18,
+          "breakdown": "8+8(追骰)+2(追骰)=18",
+          "crits_count": 2,
+          "fumbles_count": 0,
+          "is_crit": false,
+          "is_fumble": false,
+          "dn": null,
+          "check_result": null,
+          "pool_remaining": null,
+          "warning": null,
+          "source": "local_formula_d8",
+          "evaluated_total": 18,
+          "policy": "sum"
+        },
+        {
+          "expr_raw": "3d8 vs DN12 | 三军 濒死",
+          "expr_resolved": "(3)d8 = 3d8",
+          "label": "三军 濒死",
+          "dice_count": 3,
+          "rolls": [
+            5,
+            7,
+            1
+          ],
+          "explodes": [],
+          "all_rolls": [
+            5,
+            7,
+            1
+          ],
+          "total": 13,
+          "breakdown": "5+7+1=13",
+          "crits_count": 0,
+          "fumbles_count": 1,
+          "is_crit": false,
+          "is_fumble": false,
+          "dn": 12,
+          "check_result": "稳妥",
+          "pool_remaining": null,
+          "warning": null,
+          "source": "local_formula_d8",
+          "evaluated_total": 13,
+          "policy": "sum"
+        }
+      ],
+      "round": 1,
+      "turn": 1,
+      "environment_hits": [
+        {
+          "target": "三军",
+          "target_name": "三军",
+          "damage": 18,
+          "effect": "fire",
+          "phase": "end_turn",
+          "position": [
+            6,
+            8
+          ]
+        }
+      ],
+      "actor": "三军",
+      "visibility": {
+        "三军": [
+          "三军",
+          "感染者01",
+          "感染者02",
+          "感染者03",
+          "感染者04",
+          "感染者05",
+          "感染者06",
+          "感染者07",
+          "感染者08",
+          "感染者09",
+          "感染者10",
+          "感染者11",
+          "感染者12",
+          "感染者13",
+          "感染者14",
+          "感染者15",
+          "感染者16",
+          "感染者17",
+          "感染者18",
+          "感染者19",
+          "感染者20"
+        ]
+      }
+    }
+  ],
+  "receipts": {
+    "sanjun-narrow-scene-20261107": {
+      "id": "sanjun-narrow-scene-20261107",
+      "signature": "6e4b38ba281b5c742e15c6cf916e25d76ff78cb3916f0217b15e4081e0e4c817",
+      "status": "written",
+      "at": "2026-11-07T23:32:18+08:00",
+      "action": "scene",
+      "narration": "墙缝把窄道挤成两格。前方灰白的身影肩挨着肩，指节刮过墙面。",
+      "rolls": [],
+      "details": []
+    },
+    "sanjun-narrow-start-20261107": {
+      "id": "sanjun-narrow-start-20261107",
+      "signature": "0b591f4214fa983a5b1659f8cfaa62edbaf33d1516919cbc183672182ac62397",
+      "status": "written",
+      "at": "2026-11-07T23:32:18+08:00",
+      "action": "start",
+      "narration": "三军先动。窄道里的东西还在往前挤。",
+      "rolls": [
+        {
+          "expr_raw": "103d8 | 三军 先攻",
+          "expr_resolved": "(103)d8 = 103d8",
+          "label": "三军 先攻",
+          "dice_count": 103,
+          "rolls": [
+            2,
+            8,
+            1,
+            8,
+            5,
+            7,
+            8,
+            6,
+            6,
+            3,
+            3,
+            8,
+            3,
+            4,
+            1,
+            6,
+            2,
+            1,
+            5,
+            1,
+            7,
+            2,
+            3,
+            5,
+            3,
+            8,
+            1,
+            2,
+            2,
+            4,
+            7,
+            5,
+            5,
+            2,
+            2,
+            4,
+            4,
+            1,
+            6,
+            6,
+            4,
+            2,
+            3,
+            5,
+            5,
+            6,
+            1,
+            8,
+            3,
+            2,
+            1,
+            3,
+            3,
+            6,
+            2,
+            1,
+            4,
+            3,
+            3,
+            7,
+            3,
+            1,
+            1,
+            1,
+            3,
+            3,
+            8,
+            8,
+            8,
+            7,
+            7,
+            7,
+            1,
+            5,
+            4,
+            4,
+            1,
+            5,
+            5,
+            6,
+            6,
+            8,
+            4,
+            1,
+            3,
+            8,
+            4,
+            6,
+            5,
+            7,
+            5,
+            6,
+            1,
+            1,
+            8,
+            5,
+            4,
+            1,
+            1,
+            2,
+            4,
+            4,
+            8
+          ],
+          "explodes": [
+            {
+              "index": 1,
+              "trigger": 8,
+              "bonus_roll": 4
+            },
+            {
+              "index": 3,
+              "trigger": 8,
+              "bonus_roll": 1
+            },
+            {
+              "index": 6,
+              "trigger": 8,
+              "bonus_roll": 2
+            },
+            {
+              "index": 11,
+              "trigger": 8,
+              "bonus_roll": 3
+            },
+            {
+              "index": 25,
+              "trigger": 8,
+              "bonus_roll": 6
+            },
+            {
+              "index": 47,
+              "trigger": 8,
+              "bonus_roll": 2
+            },
+            {
+              "index": 66,
+              "trigger": 8,
+              "bonus_roll": 8
+            },
+            {
+              "index": 66,
+              "trigger": 8,
+              "bonus_roll": 2
+            },
+            {
+              "index": 67,
+              "trigger": 8,
+              "bonus_roll": 3
+            },
+            {
+              "index": 68,
+              "trigger": 8,
+              "bonus_roll": 8
+            },
+            {
+              "index": 68,
+              "trigger": 8,
+              "bonus_roll": 8
+            },
+            {
+              "index": 68,
+              "trigger": 8,
+              "bonus_roll": 1
+            },
+            {
+              "index": 81,
+              "trigger": 8,
+              "bonus_roll": 8
+            },
+            {
+              "index": 81,
+              "trigger": 8,
+              "bonus_roll": 6
+            },
+            {
+              "index": 85,
+              "trigger": 8,
+              "bonus_roll": 3
+            },
+            {
+              "index": 94,
+              "trigger": 8,
+              "bonus_roll": 6
+            },
+            {
+              "index": 102,
+              "trigger": 8,
+              "bonus_roll": 5
+            }
+          ],
+          "all_rolls": [
+            2,
+            8,
+            1,
+            8,
+            5,
+            7,
+            8,
+            6,
+            6,
+            3,
+            3,
+            8,
+            3,
+            4,
+            1,
+            6,
+            2,
+            1,
+            5,
+            1,
+            7,
+            2,
+            3,
+            5,
+            3,
+            8,
+            1,
+            2,
+            2,
+            4,
+            7,
+            5,
+            5,
+            2,
+            2,
+            4,
+            4,
+            1,
+            6,
+            6,
+            4,
+            2,
+            3,
+            5,
+            5,
+            6,
+            1,
+            8,
+            3,
+            2,
+            1,
+            3,
+            3,
+            6,
+            2,
+            1,
+            4,
+            3,
+            3,
+            7,
+            3,
+            1,
+            1,
+            1,
+            3,
+            3,
+            8,
+            8,
+            8,
+            7,
+            7,
+            7,
+            1,
+            5,
+            4,
+            4,
+            1,
+            5,
+            5,
+            6,
+            6,
+            8,
+            4,
+            1,
+            3,
+            8,
+            4,
+            6,
+            5,
+            7,
+            5,
+            6,
+            1,
+            1,
+            8,
+            5,
+            4,
+            1,
+            1,
+            2,
+            4,
+            4,
+            8,
+            4,
+            1,
+            2,
+            3,
+            6,
+            2,
+            8,
+            2,
+            3,
+            8,
+            8,
+            1,
+            8,
+            6,
+            3,
+            6,
+            5
+          ],
+          "total": 505,
+          "breakdown": "2+8+1+8+5+7+8+6+6+3+3+8+3+4+1+6+2+1+5+1+7+2+3+5+3+8+1+2+2+4+7+5+5+2+2+4+4+1+6+6+4+2+3+5+5+6+1+8+3+2+1+3+3+6+2+1+4+3+3+7+3+1+1+1+3+3+8+8+8+7+7+7+1+5+4+4+1+5+5+6+6+8+4+1+3+8+4+6+5+7+5+6+1+1+8+5+4+1+1+2+4+4+8+4(追骰)+1(追骰)+2(追骰)+3(追骰)+6(追骰)+2(追骰)+8(追骰)+2(追骰)+3(追骰)+8(追骰)+8(追骰)+1(追骰)+8(追骰)+6(追骰)+3(追骰)+6(追骰)+5(追骰)=505",
+          "crits_count": 17,
+          "fumbles_count": 19,
+          "is_crit": false,
+          "is_fumble": false,
+          "dn": null,
+          "check_result": null,
+          "pool_remaining": null,
+          "warning": null,
+          "source": "local_formula_d8",
+          "evaluated_total": 505,
+          "policy": "sum"
+        },
+        {
+          "expr_raw": "3d8 | 感染者01 先攻",
+          "expr_resolved": "(3)d8 = 3d8",
+          "label": "感染者01 先攻",
+          "dice_count": 3,
+          "rolls": [
+            6,
+            1,
+            5
+          ],
+          "explodes": [],
+          "all_rolls": [
+            6,
+            1,
+            5
+          ],
+          "total": 12,
+          "breakdown": "6+1+5=12",
+          "crits_count": 0,
+          "fumbles_count": 1,
+          "is_crit": false,
+          "is_fumble": false,
+          "dn": null,
+          "check_result": null,
+          "pool_remaining": null,
+          "warning": null,
+          "source": "local_formula_d8",
+          "evaluated_total": 12,
+          "policy": "sum"
+        }
+      ],
+      "details": []
+    },
+    "visual-fire-throw": {
+      "id": "visual-fire-throw",
+      "signature": "bf604a3eafbcba25d989bac886d0ddf9cc11fd78b1f05c7ee887ad6f525f6017",
+      "status": "written",
+      "at": "2026-11-07T23:33:15+08:00",
+      "action": "game_throw",
+      "narration": "三军 · 燃烧瓶碎裂，火焰铺开；6 个目标受初始灼伤",
+      "rolls": [
+        {
+          "expr_raw": "3d8 vs DN12 | 三军 投掷 燃烧瓶",
+          "expr_resolved": "(3)d8 = 3d8",
+          "label": "三军 投掷 燃烧瓶",
+          "dice_count": 3,
+          "rolls": [
+            4,
+            4,
+            4
+          ],
+          "explodes": [],
+          "all_rolls": [
+            4,
+            4,
+            4
+          ],
+          "total": 12,
+          "breakdown": "4+4+4=12",
+          "crits_count": 0,
+          "fumbles_count": 0,
+          "is_crit": false,
+          "is_fumble": false,
+          "dn": 12,
+          "check_result": "擦过",
+          "pool_remaining": null,
+          "warning": null,
+          "source": "local_formula_d8",
+          "evaluated_total": 12,
+          "policy": "sum"
+        },
+        {
+          "expr_raw": "1d8 | 三军 → 感染者01 爆炸伤害",
+          "expr_resolved": "(1)d8 = 1d8",
+          "label": "三军 → 感染者01 爆炸伤害",
+          "dice_count": 1,
+          "rolls": [
+            4
+          ],
+          "explodes": [],
+          "all_rolls": [
+            4
+          ],
+          "total": 4,
+          "breakdown": "4=4",
+          "crits_count": 0,
+          "fumbles_count": 0,
+          "is_crit": false,
+          "is_fumble": false,
+          "dn": null,
+          "check_result": null,
+          "pool_remaining": null,
+          "warning": null,
+          "source": "local_formula_d8",
+          "evaluated_total": 4,
+          "policy": "sum"
+        },
+        {
+          "expr_raw": "1d8 | 三军 → 感染者02 爆炸伤害",
+          "expr_resolved": "(1)d8 = 1d8",
+          "label": "三军 → 感染者02 爆炸伤害",
+          "dice_count": 1,
+          "rolls": [
+            4
+          ],
+          "explodes": [],
+          "all_rolls": [
+            4
+          ],
+          "total": 4,
+          "breakdown": "4=4",
+          "crits_count": 0,
+          "fumbles_count": 0,
+          "is_crit": false,
+          "is_fumble": false,
+          "dn": null,
+          "check_result": null,
+          "pool_remaining": null,
+          "warning": null,
+          "source": "local_formula_d8",
+          "evaluated_total": 4,
+          "policy": "sum"
+        },
+        {
+          "expr_raw": "1d8 | 三军 → 感染者03 爆炸伤害",
+          "expr_resolved": "(1)d8 = 1d8",
+          "label": "三军 → 感染者03 爆炸伤害",
+          "dice_count": 1,
+          "rolls": [
+            4
+          ],
+          "explodes": [],
+          "all_rolls": [
+            4
+          ],
+          "total": 4,
+          "breakdown": "4=4",
+          "crits_count": 0,
+          "fumbles_count": 0,
+          "is_crit": false,
+          "is_fumble": false,
+          "dn": null,
+          "check_result": null,
+          "pool_remaining": null,
+          "warning": null,
+          "source": "local_formula_d8",
+          "evaluated_total": 4,
+          "policy": "sum"
+        },
+        {
+          "expr_raw": "1d8 | 三军 → 感染者04 爆炸伤害",
+          "expr_resolved": "(1)d8 = 1d8",
+          "label": "三军 → 感染者04 爆炸伤害",
+          "dice_count": 1,
+          "rolls": [
+            4
+          ],
+          "explodes": [],
+          "all_rolls": [
+            4
+          ],
+          "total": 4,
+          "breakdown": "4=4",
+          "crits_count": 0,
+          "fumbles_count": 0,
+          "is_crit": false,
+          "is_fumble": false,
+          "dn": null,
+          "check_result": null,
+          "pool_remaining": null,
+          "warning": null,
+          "source": "local_formula_d8",
+          "evaluated_total": 4,
+          "policy": "sum"
+        },
+        {
+          "expr_raw": "1d8 | 三军 → 感染者05 爆炸伤害",
+          "expr_resolved": "(1)d8 = 1d8",
+          "label": "三军 → 感染者05 爆炸伤害",
+          "dice_count": 1,
+          "rolls": [
+            4
+          ],
+          "explodes": [],
+          "all_rolls": [
+            4
+          ],
+          "total": 4,
+          "breakdown": "4=4",
+          "crits_count": 0,
+          "fumbles_count": 0,
+          "is_crit": false,
+          "is_fumble": false,
+          "dn": null,
+          "check_result": null,
+          "pool_remaining": null,
+          "warning": null,
+          "source": "local_formula_d8",
+          "evaluated_total": 4,
+          "policy": "sum"
+        },
+        {
+          "expr_raw": "1d8 | 三军 → 感染者06 爆炸伤害",
+          "expr_resolved": "(1)d8 = 1d8",
+          "label": "三军 → 感染者06 爆炸伤害",
+          "dice_count": 1,
+          "rolls": [
+            4
+          ],
+          "explodes": [],
+          "all_rolls": [
+            4
+          ],
+          "total": 4,
+          "breakdown": "4=4",
+          "crits_count": 0,
+          "fumbles_count": 0,
+          "is_crit": false,
+          "is_fumble": false,
+          "dn": null,
+          "check_result": null,
+          "pool_remaining": null,
+          "warning": null,
+          "source": "local_formula_d8",
+          "evaluated_total": 4,
+          "policy": "sum"
+        }
+      ],
+      "details": [
+        {
+          "entity": "感染者01",
+          "field": "hp",
+          "old": 17,
+          "new": 13,
+          "max": 17
+        },
+        {
+          "entity": "感染者02",
+          "field": "hp",
+          "old": 17,
+          "new": 13,
+          "max": 17
+        },
+        {
+          "entity": "感染者03",
+          "field": "hp",
+          "old": 17,
+          "new": 13,
+          "max": 17
+        },
+        {
+          "entity": "感染者04",
+          "field": "hp",
+          "old": 17,
+          "new": 13,
+          "max": 17
+        },
+        {
+          "entity": "感染者05",
+          "field": "hp",
+          "old": 17,
+          "new": 13,
+          "max": 17
+        },
+        {
+          "entity": "感染者06",
+          "field": "hp",
+          "old": 17,
+          "new": 13,
+          "max": 17
+        },
+        {
+          "throwable": "燃烧瓶",
+          "animation": "molotov-impact",
+          "center": [
+            6,
+            6
+          ],
+          "cells": [
+            "5,7",
+            "5,8",
+            "6,4",
+            "6,5",
+            "6,6",
+            "6,7",
+            "6,8",
+            "7,4",
+            "7,5",
+            "7,6",
+            "7,7",
+            "8,5",
+            "8,6"
+          ],
+          "hits": [
+            {
+              "target": "感染者01",
+              "target_name": "感染者01",
+              "hit": true,
+              "damage": 4,
+              "damage_dice": 1
+            },
+            {
+              "target": "感染者02",
+              "target_name": "感染者02",
+              "hit": true,
+              "damage": 4,
+              "damage_dice": 1
+            },
+            {
+              "target": "感染者03",
+              "target_name": "感染者03",
+              "hit": true,
+              "damage": 4,
+              "damage_dice": 1
+            },
+            {
+              "target": "感染者04",
+              "target_name": "感染者04",
+              "hit": true,
+              "damage": 4,
+              "damage_dice": 1
+            },
+            {
+              "target": "感染者05",
+              "target_name": "感染者05",
+              "hit": true,
+              "damage": 4,
+              "damage_dice": 1
+            },
+            {
+              "target": "感染者06",
+              "target_name": "感染者06",
+              "hit": true,
+              "damage": 4,
+              "damage_dice": 1
+            }
+          ],
+          "distance": 3,
+          "scatter": null,
+          "duration_rounds": 3,
+          "zone_id": "fire:visual-fire-throw"
+        }
+      ],
+      "input_signature": "b1dfe2691ee2a0dd346ccfe29ab745b6ef8f31e14219494e0d4f4d5f8d61b7d5"
+    },
+    "visual-fire-enter": {
+      "id": "visual-fire-enter",
+      "signature": "cc033ef8b1ea0e3b79c72d47fa13716efeb967e7020ae82b13f5269196a0cff2",
+      "status": "written",
+      "at": "2026-11-07T23:34:43+08:00",
+      "action": "move",
+      "narration": "三军 · 尝试移动，实际前进 1 格",
+      "rolls": [
+        {
+          "expr_raw": "2d8 | 三军 进入火区灼伤",
+          "expr_resolved": "(2)d8 = 2d8",
+          "label": "三军 进入火区灼伤",
+          "dice_count": 2,
+          "rolls": [
+            4,
+            4
+          ],
+          "explodes": [],
+          "all_rolls": [
+            4,
+            4
+          ],
+          "total": 8,
+          "breakdown": "4+4=8",
+          "crits_count": 0,
+          "fumbles_count": 0,
+          "is_crit": false,
+          "is_fumble": false,
+          "dn": null,
+          "check_result": null,
+          "pool_remaining": null,
+          "warning": null,
+          "source": "local_formula_d8",
+          "evaluated_total": 8,
+          "policy": "sum"
+        }
+      ],
+      "details": [
+        {
+          "entity": "三军",
+          "field": "hp",
+          "old": 23,
+          "new": 15,
+          "max": 23
+        },
+        {
+          "environment_hits": [
+            {
+              "target": "三军",
+              "target_name": "三军",
+              "damage": 8,
+              "effect": "fire",
+              "phase": "enter",
+              "position": [
+                6,
+                8
+              ]
+            }
+          ]
+        },
+        {
+          "actor": "三军",
+          "path": [
+            [
+              6,
+              9
+            ],
+            [
+              6,
+              8
+            ]
+          ],
+          "cost": 1,
+          "costs": [
+            "main"
+          ],
+          "intended_destination": [
+            6,
+            8
+          ],
+          "stopped": "",
+          "intended_path": [
+            [
+              6,
+              9
+            ],
+            [
+              6,
+              8
+            ]
+          ],
+          "expected_cost": 1
+        }
+      ],
+      "input_signature": "dd19dc2f27f312a21c08cf9f87885138dafd38c971185f5cdb08283765fb9572"
+    },
+    "7c806962-52f7-480c-b407-3a9ecff53858": {
+      "id": "7c806962-52f7-480c-b407-3a9ecff53858",
+      "signature": "48708b546bb8bb5f2d5c927407288a6eccbe54ed1a9fdacd1712e700c1d37b3c",
+      "status": "written",
+      "at": "2026-11-07T23:34:50+08:00",
+      "action": "end_turn",
+      "narration": "队伍已失去行动能力。结果已保存，交回当前剧情。",
+      "rolls": [
+        {
+          "expr_raw": "1d8 | 三军 火区回合末灼伤",
+          "expr_resolved": "(1)d8 = 1d8",
+          "label": "三军 火区回合末灼伤",
+          "dice_count": 1,
+          "rolls": [
+            8
+          ],
+          "explodes": [
+            {
+              "index": 0,
+              "trigger": 8,
+              "bonus_roll": 8
+            },
+            {
+              "index": 0,
+              "trigger": 8,
+              "bonus_roll": 2
+            }
+          ],
+          "all_rolls": [
+            8,
+            8,
+            2
+          ],
+          "total": 18,
+          "breakdown": "8+8(追骰)+2(追骰)=18",
+          "crits_count": 2,
+          "fumbles_count": 0,
+          "is_crit": false,
+          "is_fumble": false,
+          "dn": null,
+          "check_result": null,
+          "pool_remaining": null,
+          "warning": null,
+          "source": "local_formula_d8",
+          "evaluated_total": 18,
+          "policy": "sum"
+        },
+        {
+          "expr_raw": "3d8 vs DN12 | 三军 濒死",
+          "expr_resolved": "(3)d8 = 3d8",
+          "label": "三军 濒死",
+          "dice_count": 3,
+          "rolls": [
+            5,
+            7,
+            1
+          ],
+          "explodes": [],
+          "all_rolls": [
+            5,
+            7,
+            1
+          ],
+          "total": 13,
+          "breakdown": "5+7+1=13",
+          "crits_count": 0,
+          "fumbles_count": 1,
+          "is_crit": false,
+          "is_fumble": false,
+          "dn": 12,
+          "check_result": "稳妥",
+          "pool_remaining": null,
+          "warning": null,
+          "source": "local_formula_d8",
+          "evaluated_total": 13,
+          "policy": "sum"
+        }
+      ],
+      "details": [
+        {
+          "entity": "三军",
+          "field": "hp",
+          "old": 15,
+          "new": -3,
+          "max": 23
+        },
+        {
+          "environment_hits": [
+            {
+              "target": "三军",
+              "target_name": "三军",
+              "damage": 18,
+              "effect": "fire",
+              "phase": "end_turn",
+              "position": [
+                6,
+                8
+              ]
+            }
+          ]
+        },
+        {
+          "outcome": "defeat"
+        }
+      ],
+      "input_signature": "7628c8b9534e56c8b3867fa37d670fd55319220e2c9d0b0ac5c3c5ae5a1e1f9d"
+    }
+  },
+  "handoff": {
+    "event": "7c806962-52f7-480c-b407-3a9ecff53858",
+    "battle": "sanjun-narrow-start-20261107",
+    "outcome": "defeat",
+    "text": "队伍已失去行动能力。结果已保存，交回当前剧情。",
+    "status": "awaiting_dm_story"
+  },
+  "rules": {
+    "untrained": "lowest",
+    "firearms": "firearms-v1",
+    "remove_incapacitated_enemies": true
+  },
+  "updated_at": "2026-11-07T23:34:50+08:00",
+  "tactical_undo": {
+    "三军": {
+      "steps": [],
+      "fingerprint": "23936b5beeed770d76c04581e0cd2ec9df3f5a5aec60299f8d1cb632e9a030b4",
+      "code": "92c4084f2fd5a7e41d6dccd3d66c87b0357e635a865991c54e7855ec92df04e1"
+    }
+  }
+}

@@ -1,0 +1,1 @@
+{"id": "qa-403ef7856a5a4cb5bbfe634c4049dd95", "expected_revision": 4, "action": "move", "reason": "隔离浏览器验收；不影响正式剧情", "narration": "【隔离验证】move 已由本地 DM 裁决。", "actor": "验证角色", "request_id": "3a15ccce-5f1f-4ac8-9617-fc0bd5250242", "destination": [3, 3]}

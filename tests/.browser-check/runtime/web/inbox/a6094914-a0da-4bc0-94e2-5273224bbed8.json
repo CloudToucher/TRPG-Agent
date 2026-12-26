@@ -1,0 +1,20 @@
+{
+  "id": "a6094914-a0da-4bc0-94e2-5273224bbed8",
+  "kind": "action",
+  "text": "攻击 → 村民感染者F (pistol)",
+  "payload": {
+    "action": "attack",
+    "kind": "pistol",
+    "target": "村民感染者F"
+  },
+  "card_revision": "8e57166afe56dd105253108ad0dded0f43952e0f1c38f54f24e92b48ac16911a",
+  "combat_id": "browser-start-0001",
+  "turn": 1,
+  "viewer": "验证角色",
+  "status": "written",
+  "signature": "41932ab10fdd3d3274cbecb49ba2dea47eb32c3f219f9696da4515128856624e",
+  "created_at": "2026-11-04T22:11:55+08:00",
+  "submitted_revision": 6,
+  "reply": "【隔离验证】attack 已由本地 DM 裁决。",
+  "event_id": "qa-00d9ede2b2ef485a96e78abae8588e17"
+}

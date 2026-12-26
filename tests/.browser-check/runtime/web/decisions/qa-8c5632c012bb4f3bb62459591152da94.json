@@ -1,0 +1,1 @@
+{"id": "qa-8c5632c012bb4f3bb62459591152da94", "expected_revision": 19, "action": "reload", "reason": "隔离浏览器验收；不影响正式剧情", "narration": "【隔离验证】reload 已由本地 DM 裁决。", "actor": "验证角色", "request_id": "3b80eb19-ac7d-4817-a6bb-7c5d326396e8", "magazine": 1}

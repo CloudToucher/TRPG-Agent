@@ -1,0 +1,42 @@
+# ---- secrets -------------------------------------------------------------
+.env
+.env.*
+!.env.example
+
+# ---- python ----------------------------------------------------------------
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.venv/
+
+# ---- node / web-client -----------------------------------------------------
+web-client/node_modules/
+web-client/dist/
+web-client/test-results/
+web-client/playwright-report/
+
+# ---- runtime state (never commit live battle transactions) -----------------
+runtime/
+**/runtime/web/
+**/.web.lock
+**/transaction.json
+
+# ---- disposable playtests, QA fixtures and ad-hoc backups ------------------
+saves/playtests/
+tools/web_backup/
+tests/.browser-check/
+tests/.dynamic-check/
+tests/.tmp*/
+
+# ---- generated images / large media ----------------------------------------
+assets/generated/
+*.psd
+
+# ---- OS / editor -----------------------------------------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp

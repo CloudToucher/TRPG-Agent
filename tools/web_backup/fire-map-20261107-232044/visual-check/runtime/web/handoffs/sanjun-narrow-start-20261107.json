@@ -1,0 +1,1539 @@
+{
+  "event": "7c806962-52f7-480c-b407-3a9ecff53858",
+  "battle": "sanjun-narrow-start-20261107",
+  "outcome": "defeat",
+  "text": "队伍已失去行动能力。结果已保存，交回当前剧情。",
+  "status": "awaiting_dm_story",
+  "units": {
+    "三军": {
+      "id": "三军",
+      "name": "三军",
+      "controller": "三军",
+      "appearance": "",
+      "stats": {
+        "str": 3,
+        "agi": 3,
+        "con": 3,
+        "per": 3,
+        "int": 3,
+        "wil": 3,
+        "hp": -3,
+        "hp_max": 23,
+        "sp": 0,
+        "sp_max": 0,
+        "ep": 15,
+        "ep_max": 15,
+        "pp": 0
+      },
+      "skills": {
+        "melee": 0,
+        "shoot": 3,
+        "evade": 1,
+        "block": 0,
+        "first_aid": 0,
+        "search": 0,
+        "stealth": 0,
+        "survive": 1,
+        "lockpick": 0,
+        "mechanic": 0,
+        "electronic": 0,
+        "medicine": 0,
+        "knowledge": 0,
+        "persuade": 0,
+        "intimidate": 0,
+        "insight": 0,
+        "construct": 0
+      },
+      "equipment": {
+        "weapon": "AR-15",
+        "kind": "rifle",
+        "base_dmg": 4,
+        "armor": 0,
+        "firearm": {
+          "action": "semi",
+          "needs_cycle": false,
+          "jammed": false
+        },
+        "ammo": {
+          "current_mag": 60,
+          "mag_capacity": 60,
+          "magazines": [
+            60,
+            60
+          ],
+          "spare_mags": 2
+        },
+        "sidearm": {
+          "weapon": "9mm手枪",
+          "kind": "pistol",
+          "base_dmg": 3,
+          "armor": 0,
+          "firearm": {
+            "action": "semi",
+            "needs_cycle": false,
+            "jammed": false
+          },
+          "ammo": {
+            "current_mag": 15,
+            "mag_capacity": 15,
+            "magazines": [],
+            "spare_mags": 0
+          }
+        }
+      },
+      "tier": 0,
+      "inventory": [
+        {
+          "name": "手雷",
+          "quantity": 1,
+          "weight": "—",
+          "note": "破片手雷",
+          "row": 1117,
+          "item_id": "38ce07b3f9d20f54"
+        },
+        {
+          "name": "燃烧瓶",
+          "quantity": 0,
+          "weight": "—",
+          "note": "自制燃烧瓶",
+          "row": 1140,
+          "item_id": "54cae1e5574535d0"
+        }
+      ],
+      "load_limit": 15,
+      "equipment_rows": [],
+      "status_rows": [],
+      "status": [],
+      "item_rules": {},
+      "abilities": [],
+      "visual": {
+        "model": "kun"
+      },
+      "monster_rank": "",
+      "behavior": "manual",
+      "combat_rules": {},
+      "revision": "78e4051d46f4294ff9c6e7c0215685346c4bf03fd83e38a89d7c16ca9ae76fdb",
+      "path": "characters/active/三军.md",
+      "type": "player",
+      "side": "party",
+      "position": [
+        6,
+        8
+      ],
+      "disclose": [],
+      "known_info": "",
+      "group": null,
+      "speed": 3,
+      "removed": false,
+      "initiative": 505,
+      "actions": {
+        "main": 0,
+        "sub": 0,
+        "reaction": 1,
+        "movement": 2,
+        "move_started": true
+      }
+    },
+    "感染者01": {
+      "id": "感染者01",
+      "name": "感染者01",
+      "controller": "未标注",
+      "appearance": "",
+      "stats": {
+        "str": 3,
+        "agi": 3,
+        "con": 4,
+        "per": 2,
+        "int": 0,
+        "wil": 0,
+        "hp": 13,
+        "hp_max": 17,
+        "sp": 0,
+        "sp_max": 0,
+        "ep": 0,
+        "ep_max": 0,
+        "pp": 0
+      },
+      "skills": {
+        "melee": 1,
+        "evade": 1,
+        "block": 0
+      },
+      "equipment": {
+        "weapon": "爪击",
+        "kind": "melee",
+        "base_dmg": 1,
+        "armor": 1
+      },
+      "tier": 2,
+      "inventory": [],
+      "load_limit": 15,
+      "equipment_rows": [],
+      "status_rows": [],
+      "status": [],
+      "item_rules": {},
+      "abilities": [],
+      "visual": {
+        "model": "complete-infected"
+      },
+      "monster_rank": "",
+      "behavior": "aggressive_nearest",
+      "combat_rules": {
+        "melee_damage_dice": 2,
+        "fumble_status": "跌倒"
+      },
+      "revision": "62008485e641708a8f5bf94396e5a9578e2c1866185e440d6c3bf9deac33c2d6",
+      "path": "assets/active_enemies/感染者01.md",
+      "type": "enemy",
+      "side": "enemy",
+      "position": [
+        6,
+        6
+      ],
+      "disclose": [],
+      "known_info": "前倾的灰白躯干和隆起肩背，双手探出；指节泛着硬亮的灰色，黑液浸在领口。",
+      "group": "infected-horde",
+      "speed": 3,
+      "removed": false,
+      "initiative": 12,
+      "actions": {
+        "main": 1,
+        "sub": 1,
+        "reaction": 1,
+        "movement": 3,
+        "move_started": false
+      }
+    },
+    "感染者02": {
+      "id": "感染者02",
+      "name": "感染者02",
+      "controller": "未标注",
+      "appearance": "",
+      "stats": {
+        "str": 3,
+        "agi": 3,
+        "con": 4,
+        "per": 2,
+        "int": 0,
+        "wil": 0,
+        "hp": 13,
+        "hp_max": 17,
+        "sp": 0,
+        "sp_max": 0,
+        "ep": 0,
+        "ep_max": 0,
+        "pp": 0
+      },
+      "skills": {
+        "melee": 1,
+        "evade": 1,
+        "block": 0
+      },
+      "equipment": {
+        "weapon": "爪击",
+        "kind": "melee",
+        "base_dmg": 1,
+        "armor": 1
+      },
+      "tier": 2,
+      "inventory": [],
+      "load_limit": 15,
+      "equipment_rows": [],
+      "status_rows": [],
+      "status": [],
+      "item_rules": {},
+      "abilities": [],
+      "visual": {
+        "model": "complete-infected"
+      },
+      "monster_rank": "",
+      "behavior": "aggressive_nearest",
+      "combat_rules": {
+        "melee_damage_dice": 2,
+        "fumble_status": "跌倒"
+      },
+      "revision": "0d213d242a21cd72bbb8f73af1987b14bb1a8f92790a503627bfa46ea533a3fd",
+      "path": "assets/active_enemies/感染者02.md",
+      "type": "enemy",
+      "side": "enemy",
+      "position": [
+        7,
+        6
+      ],
+      "disclose": [],
+      "known_info": "前倾的灰白躯干和隆起肩背，双手探出；指节泛着硬亮的灰色，黑液浸在领口。",
+      "group": "infected-horde",
+      "speed": 3,
+      "removed": false,
+      "initiative": 12,
+      "actions": {
+        "main": 1,
+        "sub": 1,
+        "reaction": 1,
+        "movement": 3,
+        "move_started": false
+      }
+    },
+    "感染者03": {
+      "id": "感染者03",
+      "name": "感染者03",
+      "controller": "未标注",
+      "appearance": "",
+      "stats": {
+        "str": 3,
+        "agi": 3,
+        "con": 4,
+        "per": 2,
+        "int": 0,
+        "wil": 0,
+        "hp": 13,
+        "hp_max": 17,
+        "sp": 0,
+        "sp_max": 0,
+        "ep": 0,
+        "ep_max": 0,
+        "pp": 0
+      },
+      "skills": {
+        "melee": 1,
+        "evade": 1,
+        "block": 0
+      },
+      "equipment": {
+        "weapon": "爪击",
+        "kind": "melee",
+        "base_dmg": 1,
+        "armor": 1
+      },
+      "tier": 2,
+      "inventory": [],
+      "load_limit": 15,
+      "equipment_rows": [],
+      "status_rows": [],
+      "status": [],
+      "item_rules": {},
+      "abilities": [],
+      "visual": {
+        "model": "complete-infected"
+      },
+      "monster_rank": "",
+      "behavior": "aggressive_nearest",
+      "combat_rules": {
+        "melee_damage_dice": 2,
+        "fumble_status": "跌倒"
+      },
+      "revision": "ef28e6c37ea86558003c38ae3c8505969ce4418fb6a40352dcd23b0a7e6f0c18",
+      "path": "assets/active_enemies/感染者03.md",
+      "type": "enemy",
+      "side": "enemy",
+      "position": [
+        6,
+        5
+      ],
+      "disclose": [],
+      "known_info": "前倾的灰白躯干和隆起肩背，双手探出；指节泛着硬亮的灰色，黑液浸在领口。",
+      "group": "infected-horde",
+      "speed": 3,
+      "removed": false,
+      "initiative": 12,
+      "actions": {
+        "main": 1,
+        "sub": 1,
+        "reaction": 1,
+        "movement": 3,
+        "move_started": false
+      }
+    },
+    "感染者04": {
+      "id": "感染者04",
+      "name": "感染者04",
+      "controller": "未标注",
+      "appearance": "",
+      "stats": {
+        "str": 3,
+        "agi": 3,
+        "con": 4,
+        "per": 2,
+        "int": 0,
+        "wil": 0,
+        "hp": 13,
+        "hp_max": 17,
+        "sp": 0,
+        "sp_max": 0,
+        "ep": 0,
+        "ep_max": 0,
+        "pp": 0
+      },
+      "skills": {
+        "melee": 1,
+        "evade": 1,
+        "block": 0
+      },
+      "equipment": {
+        "weapon": "爪击",
+        "kind": "melee",
+        "base_dmg": 1,
+        "armor": 1
+      },
+      "tier": 2,
+      "inventory": [],
+      "load_limit": 15,
+      "equipment_rows": [],
+      "status_rows": [],
+      "status": [],
+      "item_rules": {},
+      "abilities": [],
+      "visual": {
+        "model": "complete-infected"
+      },
+      "monster_rank": "",
+      "behavior": "aggressive_nearest",
+      "combat_rules": {
+        "melee_damage_dice": 2,
+        "fumble_status": "跌倒"
+      },
+      "revision": "e67c9d9363f1b98f179128d517119945893f3d8345eece836ea72f5f2d16a9d3",
+      "path": "assets/active_enemies/感染者04.md",
+      "type": "enemy",
+      "side": "enemy",
+      "position": [
+        7,
+        5
+      ],
+      "disclose": [],
+      "known_info": "前倾的灰白躯干和隆起肩背，双手探出；指节泛着硬亮的灰色，黑液浸在领口。",
+      "group": "infected-horde",
+      "speed": 3,
+      "removed": false,
+      "initiative": 12,
+      "actions": {
+        "main": 1,
+        "sub": 1,
+        "reaction": 1,
+        "movement": 3,
+        "move_started": false
+      }
+    },
+    "感染者05": {
+      "id": "感染者05",
+      "name": "感染者05",
+      "controller": "未标注",
+      "appearance": "",
+      "stats": {
+        "str": 3,
+        "agi": 3,
+        "con": 4,
+        "per": 2,
+        "int": 0,
+        "wil": 0,
+        "hp": 13,
+        "hp_max": 17,
+        "sp": 0,
+        "sp_max": 0,
+        "ep": 0,
+        "ep_max": 0,
+        "pp": 0
+      },
+      "skills": {
+        "melee": 1,
+        "evade": 1,
+        "block": 0
+      },
+      "equipment": {
+        "weapon": "爪击",
+        "kind": "melee",
+        "base_dmg": 1,
+        "armor": 1
+      },
+      "tier": 2,
+      "inventory": [],
+      "load_limit": 15,
+      "equipment_rows": [],
+      "status_rows": [],
+      "status": [],
+      "item_rules": {},
+      "abilities": [],
+      "visual": {
+        "model": "complete-infected"
+      },
+      "monster_rank": "",
+      "behavior": "aggressive_nearest",
+      "combat_rules": {
+        "melee_damage_dice": 2,
+        "fumble_status": "跌倒"
+      },
+      "revision": "3d6123d67916a3ad0f1c7c34c9676b8dcf90cb9a589d7f73cf115af1f027d779",
+      "path": "assets/active_enemies/感染者05.md",
+      "type": "enemy",
+      "side": "enemy",
+      "position": [
+        6,
+        4
+      ],
+      "disclose": [],
+      "known_info": "前倾的灰白躯干和隆起肩背，双手探出；指节泛着硬亮的灰色，黑液浸在领口。",
+      "group": "infected-horde",
+      "speed": 3,
+      "removed": false,
+      "initiative": 12,
+      "actions": {
+        "main": 1,
+        "sub": 1,
+        "reaction": 1,
+        "movement": 3,
+        "move_started": false
+      }
+    },
+    "感染者06": {
+      "id": "感染者06",
+      "name": "感染者06",
+      "controller": "未标注",
+      "appearance": "",
+      "stats": {
+        "str": 3,
+        "agi": 3,
+        "con": 4,
+        "per": 2,
+        "int": 0,
+        "wil": 0,
+        "hp": 13,
+        "hp_max": 17,
+        "sp": 0,
+        "sp_max": 0,
+        "ep": 0,
+        "ep_max": 0,
+        "pp": 0
+      },
+      "skills": {
+        "melee": 1,
+        "evade": 1,
+        "block": 0
+      },
+      "equipment": {
+        "weapon": "爪击",
+        "kind": "melee",
+        "base_dmg": 1,
+        "armor": 1
+      },
+      "tier": 2,
+      "inventory": [],
+      "load_limit": 15,
+      "equipment_rows": [],
+      "status_rows": [],
+      "status": [],
+      "item_rules": {},
+      "abilities": [],
+      "visual": {
+        "model": "complete-infected"
+      },
+      "monster_rank": "",
+      "behavior": "aggressive_nearest",
+      "combat_rules": {
+        "melee_damage_dice": 2,
+        "fumble_status": "跌倒"
+      },
+      "revision": "17718cb6744705edcef8f1973bfd101d62f9c94386cb6c493475f8dd14e42bdb",
+      "path": "assets/active_enemies/感染者06.md",
+      "type": "enemy",
+      "side": "enemy",
+      "position": [
+        7,
+        4
+      ],
+      "disclose": [],
+      "known_info": "前倾的灰白躯干和隆起肩背，双手探出；指节泛着硬亮的灰色，黑液浸在领口。",
+      "group": "infected-horde",
+      "speed": 3,
+      "removed": false,
+      "initiative": 12,
+      "actions": {
+        "main": 1,
+        "sub": 1,
+        "reaction": 1,
+        "movement": 3,
+        "move_started": false
+      }
+    },
+    "感染者07": {
+      "id": "感染者07",
+      "name": "感染者07",
+      "controller": "未标注",
+      "appearance": "",
+      "stats": {
+        "str": 3,
+        "agi": 3,
+        "con": 4,
+        "per": 2,
+        "int": 0,
+        "wil": 0,
+        "hp": 17,
+        "hp_max": 17,
+        "sp": 0,
+        "sp_max": 0,
+        "ep": 0,
+        "ep_max": 0,
+        "pp": 0
+      },
+      "skills": {
+        "melee": 1,
+        "evade": 1,
+        "block": 0
+      },
+      "equipment": {
+        "weapon": "爪击",
+        "kind": "melee",
+        "base_dmg": 1,
+        "armor": 1
+      },
+      "tier": 2,
+      "inventory": [],
+      "load_limit": 15,
+      "equipment_rows": [],
+      "status_rows": [],
+      "status": [],
+      "item_rules": {},
+      "abilities": [],
+      "visual": {
+        "model": "complete-infected"
+      },
+      "monster_rank": "",
+      "behavior": "aggressive_nearest",
+      "combat_rules": {
+        "melee_damage_dice": 2,
+        "fumble_status": "跌倒"
+      },
+      "revision": "fa30563276e4162526eeb94aa8da34d359e89ceec0735b45bd62abc5fe0d69d2",
+      "path": "assets/active_enemies/感染者07.md",
+      "type": "enemy",
+      "side": "enemy",
+      "position": [
+        6,
+        3
+      ],
+      "disclose": [],
+      "known_info": "前倾的灰白躯干和隆起肩背，双手探出；指节泛着硬亮的灰色，黑液浸在领口。",
+      "group": "infected-horde",
+      "speed": 3,
+      "removed": false,
+      "initiative": 12,
+      "actions": {
+        "main": 1,
+        "sub": 1,
+        "reaction": 1,
+        "movement": 3,
+        "move_started": false
+      }
+    },
+    "感染者08": {
+      "id": "感染者08",
+      "name": "感染者08",
+      "controller": "未标注",
+      "appearance": "",
+      "stats": {
+        "str": 3,
+        "agi": 3,
+        "con": 4,
+        "per": 2,
+        "int": 0,
+        "wil": 0,
+        "hp": 17,
+        "hp_max": 17,
+        "sp": 0,
+        "sp_max": 0,
+        "ep": 0,
+        "ep_max": 0,
+        "pp": 0
+      },
+      "skills": {
+        "melee": 1,
+        "evade": 1,
+        "block": 0
+      },
+      "equipment": {
+        "weapon": "爪击",
+        "kind": "melee",
+        "base_dmg": 1,
+        "armor": 1
+      },
+      "tier": 2,
+      "inventory": [],
+      "load_limit": 15,
+      "equipment_rows": [],
+      "status_rows": [],
+      "status": [],
+      "item_rules": {},
+      "abilities": [],
+      "visual": {
+        "model": "complete-infected"
+      },
+      "monster_rank": "",
+      "behavior": "aggressive_nearest",
+      "combat_rules": {
+        "melee_damage_dice": 2,
+        "fumble_status": "跌倒"
+      },
+      "revision": "0b133429e4697ec2b0c0acd4ca071a9401480f29e618f51b829ec9ad9f1f94c5",
+      "path": "assets/active_enemies/感染者08.md",
+      "type": "enemy",
+      "side": "enemy",
+      "position": [
+        7,
+        3
+      ],
+      "disclose": [],
+      "known_info": "前倾的灰白躯干和隆起肩背，双手探出；指节泛着硬亮的灰色，黑液浸在领口。",
+      "group": "infected-horde",
+      "speed": 3,
+      "removed": false,
+      "initiative": 12,
+      "actions": {
+        "main": 1,
+        "sub": 1,
+        "reaction": 1,
+        "movement": 3,
+        "move_started": false
+      }
+    },
+    "感染者09": {
+      "id": "感染者09",
+      "name": "感染者09",
+      "controller": "未标注",
+      "appearance": "",
+      "stats": {
+        "str": 3,
+        "agi": 3,
+        "con": 4,
+        "per": 2,
+        "int": 0,
+        "wil": 0,
+        "hp": 17,
+        "hp_max": 17,
+        "sp": 0,
+        "sp_max": 0,
+        "ep": 0,
+        "ep_max": 0,
+        "pp": 0
+      },
+      "skills": {
+        "melee": 1,
+        "evade": 1,
+        "block": 0
+      },
+      "equipment": {
+        "weapon": "爪击",
+        "kind": "melee",
+        "base_dmg": 1,
+        "armor": 1
+      },
+      "tier": 2,
+      "inventory": [],
+      "load_limit": 15,
+      "equipment_rows": [],
+      "status_rows": [],
+      "status": [],
+      "item_rules": {},
+      "abilities": [],
+      "visual": {
+        "model": "complete-infected"
+      },
+      "monster_rank": "",
+      "behavior": "aggressive_nearest",
+      "combat_rules": {
+        "melee_damage_dice": 2,
+        "fumble_status": "跌倒"
+      },
+      "revision": "4a7fa8f5f40d1505257231659f5edbdf63bc4169a507fb64120f76a3b26aa750",
+      "path": "assets/active_enemies/感染者09.md",
+      "type": "enemy",
+      "side": "enemy",
+      "position": [
+        6,
+        2
+      ],
+      "disclose": [],
+      "known_info": "前倾的灰白躯干和隆起肩背，双手探出；指节泛着硬亮的灰色，黑液浸在领口。",
+      "group": "infected-horde",
+      "speed": 3,
+      "removed": false,
+      "initiative": 12,
+      "actions": {
+        "main": 1,
+        "sub": 1,
+        "reaction": 1,
+        "movement": 3,
+        "move_started": false
+      }
+    },
+    "感染者10": {
+      "id": "感染者10",
+      "name": "感染者10",
+      "controller": "未标注",
+      "appearance": "",
+      "stats": {
+        "str": 3,
+        "agi": 3,
+        "con": 4,
+        "per": 2,
+        "int": 0,
+        "wil": 0,
+        "hp": 17,
+        "hp_max": 17,
+        "sp": 0,
+        "sp_max": 0,
+        "ep": 0,
+        "ep_max": 0,
+        "pp": 0
+      },
+      "skills": {
+        "melee": 1,
+        "evade": 1,
+        "block": 0
+      },
+      "equipment": {
+        "weapon": "爪击",
+        "kind": "melee",
+        "base_dmg": 1,
+        "armor": 1
+      },
+      "tier": 2,
+      "inventory": [],
+      "load_limit": 15,
+      "equipment_rows": [],
+      "status_rows": [],
+      "status": [],
+      "item_rules": {},
+      "abilities": [],
+      "visual": {
+        "model": "complete-infected"
+      },
+      "monster_rank": "",
+      "behavior": "aggressive_nearest",
+      "combat_rules": {
+        "melee_damage_dice": 2,
+        "fumble_status": "跌倒"
+      },
+      "revision": "743ef0d2f99108eb968bb30bc49c675314c90dc9253b352da3b497816ee980e2",
+      "path": "assets/active_enemies/感染者10.md",
+      "type": "enemy",
+      "side": "enemy",
+      "position": [
+        7,
+        2
+      ],
+      "disclose": [],
+      "known_info": "前倾的灰白躯干和隆起肩背，双手探出；指节泛着硬亮的灰色，黑液浸在领口。",
+      "group": "infected-horde",
+      "speed": 3,
+      "removed": false,
+      "initiative": 12,
+      "actions": {
+        "main": 1,
+        "sub": 1,
+        "reaction": 1,
+        "movement": 3,
+        "move_started": false
+      }
+    },
+    "感染者11": {
+      "id": "感染者11",
+      "name": "感染者11",
+      "controller": "未标注",
+      "appearance": "",
+      "stats": {
+        "str": 3,
+        "agi": 3,
+        "con": 4,
+        "per": 2,
+        "int": 0,
+        "wil": 0,
+        "hp": 17,
+        "hp_max": 17,
+        "sp": 0,
+        "sp_max": 0,
+        "ep": 0,
+        "ep_max": 0,
+        "pp": 0
+      },
+      "skills": {
+        "melee": 1,
+        "evade": 1,
+        "block": 0
+      },
+      "equipment": {
+        "weapon": "爪击",
+        "kind": "melee",
+        "base_dmg": 1,
+        "armor": 1
+      },
+      "tier": 2,
+      "inventory": [],
+      "load_limit": 15,
+      "equipment_rows": [],
+      "status_rows": [],
+      "status": [],
+      "item_rules": {},
+      "abilities": [],
+      "visual": {
+        "model": "complete-infected"
+      },
+      "monster_rank": "",
+      "behavior": "aggressive_nearest",
+      "combat_rules": {
+        "melee_damage_dice": 2,
+        "fumble_status": "跌倒"
+      },
+      "revision": "4aebb44c9c5743429e636a06642296afa3f30cae29c1f6ab48a8390097e80ac6",
+      "path": "assets/active_enemies/感染者11.md",
+      "type": "enemy",
+      "side": "enemy",
+      "position": [
+        6,
+        1
+      ],
+      "disclose": [],
+      "known_info": "前倾的灰白躯干和隆起肩背，双手探出；指节泛着硬亮的灰色，黑液浸在领口。",
+      "group": "infected-horde",
+      "speed": 3,
+      "removed": false,
+      "initiative": 12,
+      "actions": {
+        "main": 1,
+        "sub": 1,
+        "reaction": 1,
+        "movement": 3,
+        "move_started": false
+      }
+    },
+    "感染者12": {
+      "id": "感染者12",
+      "name": "感染者12",
+      "controller": "未标注",
+      "appearance": "",
+      "stats": {
+        "str": 3,
+        "agi": 3,
+        "con": 4,
+        "per": 2,
+        "int": 0,
+        "wil": 0,
+        "hp": 17,
+        "hp_max": 17,
+        "sp": 0,
+        "sp_max": 0,
+        "ep": 0,
+        "ep_max": 0,
+        "pp": 0
+      },
+      "skills": {
+        "melee": 1,
+        "evade": 1,
+        "block": 0
+      },
+      "equipment": {
+        "weapon": "爪击",
+        "kind": "melee",
+        "base_dmg": 1,
+        "armor": 1
+      },
+      "tier": 2,
+      "inventory": [],
+      "load_limit": 15,
+      "equipment_rows": [],
+      "status_rows": [],
+      "status": [],
+      "item_rules": {},
+      "abilities": [],
+      "visual": {
+        "model": "complete-infected"
+      },
+      "monster_rank": "",
+      "behavior": "aggressive_nearest",
+      "combat_rules": {
+        "melee_damage_dice": 2,
+        "fumble_status": "跌倒"
+      },
+      "revision": "204ce1ae9c02068c40719ed76e015687ac1790d10a406dbf4a79a60f86176712",
+      "path": "assets/active_enemies/感染者12.md",
+      "type": "enemy",
+      "side": "enemy",
+      "position": [
+        7,
+        1
+      ],
+      "disclose": [],
+      "known_info": "前倾的灰白躯干和隆起肩背，双手探出；指节泛着硬亮的灰色，黑液浸在领口。",
+      "group": "infected-horde",
+      "speed": 3,
+      "removed": false,
+      "initiative": 12,
+      "actions": {
+        "main": 1,
+        "sub": 1,
+        "reaction": 1,
+        "movement": 3,
+        "move_started": false
+      }
+    },
+    "感染者13": {
+      "id": "感染者13",
+      "name": "感染者13",
+      "controller": "未标注",
+      "appearance": "",
+      "stats": {
+        "str": 3,
+        "agi": 3,
+        "con": 4,
+        "per": 2,
+        "int": 0,
+        "wil": 0,
+        "hp": 17,
+        "hp_max": 17,
+        "sp": 0,
+        "sp_max": 0,
+        "ep": 0,
+        "ep_max": 0,
+        "pp": 0
+      },
+      "skills": {
+        "melee": 1,
+        "evade": 1,
+        "block": 0
+      },
+      "equipment": {
+        "weapon": "爪击",
+        "kind": "melee",
+        "base_dmg": 1,
+        "armor": 1
+      },
+      "tier": 2,
+      "inventory": [],
+      "load_limit": 15,
+      "equipment_rows": [],
+      "status_rows": [],
+      "status": [],
+      "item_rules": {},
+      "abilities": [],
+      "visual": {
+        "model": "complete-infected"
+      },
+      "monster_rank": "",
+      "behavior": "aggressive_nearest",
+      "combat_rules": {
+        "melee_damage_dice": 2,
+        "fumble_status": "跌倒"
+      },
+      "revision": "dac0f6e68d88efb15088ae7a43e6dab76891ad03115c23e28907646ea6ff08b5",
+      "path": "assets/active_enemies/感染者13.md",
+      "type": "enemy",
+      "side": "enemy",
+      "position": [
+        6,
+        0
+      ],
+      "disclose": [],
+      "known_info": "前倾的灰白躯干和隆起肩背，双手探出；指节泛着硬亮的灰色，黑液浸在领口。",
+      "group": "infected-horde",
+      "speed": 3,
+      "removed": false,
+      "initiative": 12,
+      "actions": {
+        "main": 1,
+        "sub": 1,
+        "reaction": 1,
+        "movement": 3,
+        "move_started": false
+      }
+    },
+    "感染者14": {
+      "id": "感染者14",
+      "name": "感染者14",
+      "controller": "未标注",
+      "appearance": "",
+      "stats": {
+        "str": 3,
+        "agi": 3,
+        "con": 4,
+        "per": 2,
+        "int": 0,
+        "wil": 0,
+        "hp": 17,
+        "hp_max": 17,
+        "sp": 0,
+        "sp_max": 0,
+        "ep": 0,
+        "ep_max": 0,
+        "pp": 0
+      },
+      "skills": {
+        "melee": 1,
+        "evade": 1,
+        "block": 0
+      },
+      "equipment": {
+        "weapon": "爪击",
+        "kind": "melee",
+        "base_dmg": 1,
+        "armor": 1
+      },
+      "tier": 2,
+      "inventory": [],
+      "load_limit": 15,
+      "equipment_rows": [],
+      "status_rows": [],
+      "status": [],
+      "item_rules": {},
+      "abilities": [],
+      "visual": {
+        "model": "complete-infected"
+      },
+      "monster_rank": "",
+      "behavior": "aggressive_nearest",
+      "combat_rules": {
+        "melee_damage_dice": 2,
+        "fumble_status": "跌倒"
+      },
+      "revision": "2f5879702c97881771bd91ba076ef015b4c48dda05fe87db13b6c8dc7968326a",
+      "path": "assets/active_enemies/感染者14.md",
+      "type": "enemy",
+      "side": "enemy",
+      "position": [
+        7,
+        0
+      ],
+      "disclose": [],
+      "known_info": "前倾的灰白躯干和隆起肩背，双手探出；指节泛着硬亮的灰色，黑液浸在领口。",
+      "group": "infected-horde",
+      "speed": 3,
+      "removed": false,
+      "initiative": 12,
+      "actions": {
+        "main": 1,
+        "sub": 1,
+        "reaction": 1,
+        "movement": 3,
+        "move_started": false
+      }
+    },
+    "感染者15": {
+      "id": "感染者15",
+      "name": "感染者15",
+      "controller": "未标注",
+      "appearance": "",
+      "stats": {
+        "str": 3,
+        "agi": 3,
+        "con": 4,
+        "per": 2,
+        "int": 0,
+        "wil": 0,
+        "hp": 17,
+        "hp_max": 17,
+        "sp": 0,
+        "sp_max": 0,
+        "ep": 0,
+        "ep_max": 0,
+        "pp": 0
+      },
+      "skills": {
+        "melee": 1,
+        "evade": 1,
+        "block": 0
+      },
+      "equipment": {
+        "weapon": "爪击",
+        "kind": "melee",
+        "base_dmg": 1,
+        "armor": 1
+      },
+      "tier": 2,
+      "inventory": [],
+      "load_limit": 15,
+      "equipment_rows": [],
+      "status_rows": [],
+      "status": [],
+      "item_rules": {},
+      "abilities": [],
+      "visual": {
+        "model": "complete-infected"
+      },
+      "monster_rank": "",
+      "behavior": "aggressive_nearest",
+      "combat_rules": {
+        "melee_damage_dice": 2,
+        "fumble_status": "跌倒"
+      },
+      "revision": "8da9edba6f5897cad64d0e4dec16f5b12f00915e2998fbf57a9856e06753ca96",
+      "path": "assets/active_enemies/感染者15.md",
+      "type": "enemy",
+      "side": "enemy",
+      "position": [
+        6,
+        -1
+      ],
+      "disclose": [],
+      "known_info": "前倾的灰白躯干和隆起肩背，双手探出；指节泛着硬亮的灰色，黑液浸在领口。",
+      "group": "infected-horde",
+      "speed": 3,
+      "removed": false,
+      "initiative": 12,
+      "actions": {
+        "main": 1,
+        "sub": 1,
+        "reaction": 1,
+        "movement": 3,
+        "move_started": false
+      }
+    },
+    "感染者16": {
+      "id": "感染者16",
+      "name": "感染者16",
+      "controller": "未标注",
+      "appearance": "",
+      "stats": {
+        "str": 3,
+        "agi": 3,
+        "con": 4,
+        "per": 2,
+        "int": 0,
+        "wil": 0,
+        "hp": 17,
+        "hp_max": 17,
+        "sp": 0,
+        "sp_max": 0,
+        "ep": 0,
+        "ep_max": 0,
+        "pp": 0
+      },
+      "skills": {
+        "melee": 1,
+        "evade": 1,
+        "block": 0
+      },
+      "equipment": {
+        "weapon": "爪击",
+        "kind": "melee",
+        "base_dmg": 1,
+        "armor": 1
+      },
+      "tier": 2,
+      "inventory": [],
+      "load_limit": 15,
+      "equipment_rows": [],
+      "status_rows": [],
+      "status": [],
+      "item_rules": {},
+      "abilities": [],
+      "visual": {
+        "model": "complete-infected"
+      },
+      "monster_rank": "",
+      "behavior": "aggressive_nearest",
+      "combat_rules": {
+        "melee_damage_dice": 2,
+        "fumble_status": "跌倒"
+      },
+      "revision": "d873b07e4a0fa9739973e03c717fc408621ff7af18006a3697577af046f2981b",
+      "path": "assets/active_enemies/感染者16.md",
+      "type": "enemy",
+      "side": "enemy",
+      "position": [
+        7,
+        -1
+      ],
+      "disclose": [],
+      "known_info": "前倾的灰白躯干和隆起肩背，双手探出；指节泛着硬亮的灰色，黑液浸在领口。",
+      "group": "infected-horde",
+      "speed": 3,
+      "removed": false,
+      "initiative": 12,
+      "actions": {
+        "main": 1,
+        "sub": 1,
+        "reaction": 1,
+        "movement": 3,
+        "move_started": false
+      }
+    },
+    "感染者17": {
+      "id": "感染者17",
+      "name": "感染者17",
+      "controller": "未标注",
+      "appearance": "",
+      "stats": {
+        "str": 3,
+        "agi": 3,
+        "con": 4,
+        "per": 2,
+        "int": 0,
+        "wil": 0,
+        "hp": 17,
+        "hp_max": 17,
+        "sp": 0,
+        "sp_max": 0,
+        "ep": 0,
+        "ep_max": 0,
+        "pp": 0
+      },
+      "skills": {
+        "melee": 1,
+        "evade": 1,
+        "block": 0
+      },
+      "equipment": {
+        "weapon": "爪击",
+        "kind": "melee",
+        "base_dmg": 1,
+        "armor": 1
+      },
+      "tier": 2,
+      "inventory": [],
+      "load_limit": 15,
+      "equipment_rows": [],
+      "status_rows": [],
+      "status": [],
+      "item_rules": {},
+      "abilities": [],
+      "visual": {
+        "model": "complete-infected"
+      },
+      "monster_rank": "",
+      "behavior": "aggressive_nearest",
+      "combat_rules": {
+        "melee_damage_dice": 2,
+        "fumble_status": "跌倒"
+      },
+      "revision": "d9486a381f51127bfdb14a094740cf118f06ff00f588ffb94a71e324d88afea9",
+      "path": "assets/active_enemies/感染者17.md",
+      "type": "enemy",
+      "side": "enemy",
+      "position": [
+        6,
+        -2
+      ],
+      "disclose": [],
+      "known_info": "前倾的灰白躯干和隆起肩背，双手探出；指节泛着硬亮的灰色，黑液浸在领口。",
+      "group": "infected-horde",
+      "speed": 3,
+      "removed": false,
+      "initiative": 12,
+      "actions": {
+        "main": 1,
+        "sub": 1,
+        "reaction": 1,
+        "movement": 3,
+        "move_started": false
+      }
+    },
+    "感染者18": {
+      "id": "感染者18",
+      "name": "感染者18",
+      "controller": "未标注",
+      "appearance": "",
+      "stats": {
+        "str": 3,
+        "agi": 3,
+        "con": 4,
+        "per": 2,
+        "int": 0,
+        "wil": 0,
+        "hp": 17,
+        "hp_max": 17,
+        "sp": 0,
+        "sp_max": 0,
+        "ep": 0,
+        "ep_max": 0,
+        "pp": 0
+      },
+      "skills": {
+        "melee": 1,
+        "evade": 1,
+        "block": 0
+      },
+      "equipment": {
+        "weapon": "爪击",
+        "kind": "melee",
+        "base_dmg": 1,
+        "armor": 1
+      },
+      "tier": 2,
+      "inventory": [],
+      "load_limit": 15,
+      "equipment_rows": [],
+      "status_rows": [],
+      "status": [],
+      "item_rules": {},
+      "abilities": [],
+      "visual": {
+        "model": "complete-infected"
+      },
+      "monster_rank": "",
+      "behavior": "aggressive_nearest",
+      "combat_rules": {
+        "melee_damage_dice": 2,
+        "fumble_status": "跌倒"
+      },
+      "revision": "f379b93c1130056e955529480dec2f6455f8a022544aca8950828bc111096e53",
+      "path": "assets/active_enemies/感染者18.md",
+      "type": "enemy",
+      "side": "enemy",
+      "position": [
+        7,
+        -2
+      ],
+      "disclose": [],
+      "known_info": "前倾的灰白躯干和隆起肩背，双手探出；指节泛着硬亮的灰色，黑液浸在领口。",
+      "group": "infected-horde",
+      "speed": 3,
+      "removed": false,
+      "initiative": 12,
+      "actions": {
+        "main": 1,
+        "sub": 1,
+        "reaction": 1,
+        "movement": 3,
+        "move_started": false
+      }
+    },
+    "感染者19": {
+      "id": "感染者19",
+      "name": "感染者19",
+      "controller": "未标注",
+      "appearance": "",
+      "stats": {
+        "str": 3,
+        "agi": 3,
+        "con": 4,
+        "per": 2,
+        "int": 0,
+        "wil": 0,
+        "hp": 17,
+        "hp_max": 17,
+        "sp": 0,
+        "sp_max": 0,
+        "ep": 0,
+        "ep_max": 0,
+        "pp": 0
+      },
+      "skills": {
+        "melee": 1,
+        "evade": 1,
+        "block": 0
+      },
+      "equipment": {
+        "weapon": "爪击",
+        "kind": "melee",
+        "base_dmg": 1,
+        "armor": 1
+      },
+      "tier": 2,
+      "inventory": [],
+      "load_limit": 15,
+      "equipment_rows": [],
+      "status_rows": [],
+      "status": [],
+      "item_rules": {},
+      "abilities": [],
+      "visual": {
+        "model": "complete-infected"
+      },
+      "monster_rank": "",
+      "behavior": "aggressive_nearest",
+      "combat_rules": {
+        "melee_damage_dice": 2,
+        "fumble_status": "跌倒"
+      },
+      "revision": "7a0a997f3ec850de76413c36c628e81292a89721d8ebd5a3523c3f6f39c2a485",
+      "path": "assets/active_enemies/感染者19.md",
+      "type": "enemy",
+      "side": "enemy",
+      "position": [
+        6,
+        -3
+      ],
+      "disclose": [],
+      "known_info": "前倾的灰白躯干和隆起肩背，双手探出；指节泛着硬亮的灰色，黑液浸在领口。",
+      "group": "infected-horde",
+      "speed": 3,
+      "removed": false,
+      "initiative": 12,
+      "actions": {
+        "main": 1,
+        "sub": 1,
+        "reaction": 1,
+        "movement": 3,
+        "move_started": false
+      }
+    },
+    "感染者20": {
+      "id": "感染者20",
+      "name": "感染者20",
+      "controller": "未标注",
+      "appearance": "",
+      "stats": {
+        "str": 3,
+        "agi": 3,
+        "con": 4,
+        "per": 2,
+        "int": 0,
+        "wil": 0,
+        "hp": 17,
+        "hp_max": 17,
+        "sp": 0,
+        "sp_max": 0,
+        "ep": 0,
+        "ep_max": 0,
+        "pp": 0
+      },
+      "skills": {
+        "melee": 1,
+        "evade": 1,
+        "block": 0
+      },
+      "equipment": {
+        "weapon": "爪击",
+        "kind": "melee",
+        "base_dmg": 1,
+        "armor": 1
+      },
+      "tier": 2,
+      "inventory": [],
+      "load_limit": 15,
+      "equipment_rows": [],
+      "status_rows": [],
+      "status": [],
+      "item_rules": {},
+      "abilities": [],
+      "visual": {
+        "model": "complete-infected"
+      },
+      "monster_rank": "",
+      "behavior": "aggressive_nearest",
+      "combat_rules": {
+        "melee_damage_dice": 2,
+        "fumble_status": "跌倒"
+      },
+      "revision": "6a4866c0418b0a33411d87160518dc224fe3281acc2e01252b76c7f54e85b0e9",
+      "path": "assets/active_enemies/感染者20.md",
+      "type": "enemy",
+      "side": "enemy",
+      "position": [
+        7,
+        -3
+      ],
+      "disclose": [],
+      "known_info": "前倾的灰白躯干和隆起肩背，双手探出；指节泛着硬亮的灰色，黑液浸在领口。",
+      "group": "infected-horde",
+      "speed": 3,
+      "removed": false,
+      "initiative": 12,
+      "actions": {
+        "main": 1,
+        "sub": 1,
+        "reaction": 1,
+        "movement": 3,
+        "move_started": false
+      }
+    }
+  },
+  "requests": []
+}

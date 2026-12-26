@@ -1,0 +1,14 @@
+{
+  "id": "8865a831-fd28-4605-a300-1c49694e4036",
+  "kind": "free",
+  "text": "暂停观察：这个想法先记下，不消耗回合。",
+  "payload": {},
+  "card_revision": "1ad4efcf5ee729691e0197f1a34d8e93817700e0bde4b90f5a310b711b7eeb2e",
+  "combat_id": "dynamic-browser-start",
+  "turn": 2,
+  "viewer": "验证角色",
+  "status": "waiting_dm",
+  "signature": "850db30ab20cdaeb1231653a8c448b849047e81a34d2ddeaddeeac067b9c1d79",
+  "created_at": "2026-11-04T22:53:46+08:00",
+  "submitted_revision": 5
+}

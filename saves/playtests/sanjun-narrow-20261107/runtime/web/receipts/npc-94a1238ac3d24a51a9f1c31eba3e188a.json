@@ -1,0 +1,118 @@
+{
+  "event": {
+    "id": "npc-94a1238ac3d24a51a9f1c31eba3e188a",
+    "expected_revision": 58,
+    "actor": "感染者01",
+    "reason": "已声明 NPC 行为规则自动执行一个动作",
+    "narration": "感染者01 攻击 三军 · 自动防御",
+    "action": "attack",
+    "target": "三军",
+    "kind": "melee",
+    "defense": "evade",
+    "defense_confirmed": true
+  },
+  "receipt": {
+    "id": "npc-94a1238ac3d24a51a9f1c31eba3e188a",
+    "signature": "46b6d497c15772b6806da59ca3110e8c92e5b3aecd5520cce48295f2dab2c322",
+    "status": "written",
+    "at": "2026-11-08T00:19:19+08:00",
+    "action": "attack",
+    "narration": "感染者01 攻击 三军 · 自动防御",
+    "rolls": [
+      {
+        "expr_raw": "3d8 | 感染者01→三军 命中",
+        "expr_resolved": "(3)d8 = 3d8",
+        "label": "感染者01→三军 命中",
+        "dice_count": 3,
+        "rolls": [
+          2,
+          1,
+          4
+        ],
+        "explodes": [],
+        "all_rolls": [
+          2,
+          1,
+          4
+        ],
+        "total": 7,
+        "breakdown": "2+1+4=7",
+        "crits_count": 0,
+        "fumbles_count": 1,
+        "is_crit": false,
+        "is_fumble": false,
+        "dn": null,
+        "check_result": null,
+        "pool_remaining": null,
+        "warning": null,
+        "source": "local_formula_d8",
+        "evaluated_total": 7,
+        "policy": "sum"
+      },
+      {
+        "expr_raw": "3d8 | 三军 evade",
+        "expr_resolved": "(3)d8 = 3d8",
+        "label": "三军 evade",
+        "dice_count": 3,
+        "rolls": [
+          1,
+          8,
+          5
+        ],
+        "explodes": [
+          {
+            "index": 1,
+            "trigger": 8,
+            "bonus_roll": 8
+          },
+          {
+            "index": 1,
+            "trigger": 8,
+            "bonus_roll": 5
+          }
+        ],
+        "all_rolls": [
+          1,
+          8,
+          5,
+          8,
+          5
+        ],
+        "total": 27,
+        "breakdown": "1+8+5+8(追骰)+5(追骰)=27",
+        "crits_count": 2,
+        "fumbles_count": 1,
+        "is_crit": false,
+        "is_fumble": false,
+        "dn": null,
+        "check_result": null,
+        "pool_remaining": null,
+        "warning": null,
+        "source": "local_formula_d8",
+        "evaluated_total": 27,
+        "policy": "sum"
+      }
+    ],
+    "details": [
+      {
+        "hit": false,
+        "damage": 0,
+        "attack": 7,
+        "defense": 27,
+        "geometry": {
+          "distance": 1,
+          "cover": 0,
+          "range_penalty": 0,
+          "high": false,
+          "rubble_dn": 0,
+          "surround_positions": 1
+        }
+      },
+      {
+        "effect": "反击绊摔",
+        "actor": "三军",
+        "target": "感染者01"
+      }
+    ]
+  }
+}

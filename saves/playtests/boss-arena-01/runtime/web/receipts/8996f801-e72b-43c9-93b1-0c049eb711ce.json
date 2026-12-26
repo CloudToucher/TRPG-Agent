@@ -1,0 +1,23 @@
+{
+  "event": {
+    "id": "8996f801-e72b-43c9-93b1-0c049eb711ce",
+    "expected_revision": 4,
+    "action": "end_turn",
+    "actor": "凛",
+    "_input_signature": "cae02cf37e4f6b68ad8b5790199fb8484ee3657d79ceb02c87863e3eb5ca6ce2",
+    "reason": "网页玩家操作；按已实现规则执行",
+    "narration": "凛 · 结束回合",
+    "durations_resolved": true
+  },
+  "receipt": {
+    "id": "8996f801-e72b-43c9-93b1-0c049eb711ce",
+    "signature": "95ef190efdbbed23e9e721a25c3575b7183ae31cc3ce3e6039a993abf29b4a75",
+    "status": "written",
+    "at": "2026-11-10T20:05:44+08:00",
+    "action": "end_turn",
+    "narration": "凛 · 结束回合",
+    "rolls": [],
+    "details": [],
+    "input_signature": "cae02cf37e4f6b68ad8b5790199fb8484ee3657d79ceb02c87863e3eb5ca6ce2"
+  }
+}

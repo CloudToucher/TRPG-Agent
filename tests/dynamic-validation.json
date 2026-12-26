@@ -1,0 +1,20 @@
+{
+  "phase": "story",
+  "revision": 30,
+  "outcome": "defeat",
+  "handoff": "acknowledged",
+  "player_hp": -10,
+  "magazines": {
+    "current_mag": 7,
+    "mag_capacity": 8,
+    "magazines": [
+      2,
+      2
+    ],
+    "spare_mags": 2
+  },
+  "requests": 2,
+  "receipt_count": 28,
+  "logs_exist": true,
+  "save_exists": true
+}

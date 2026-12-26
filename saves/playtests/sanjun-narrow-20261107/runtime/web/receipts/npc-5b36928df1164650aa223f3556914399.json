@@ -1,0 +1,78 @@
+{
+  "event": {
+    "id": "npc-5b36928df1164650aa223f3556914399",
+    "expected_revision": 93,
+    "actor": "感染者17",
+    "reason": "已声明 NPC 行为规则自动执行一个动作",
+    "narration": "感染者17 结束回合",
+    "action": "end_turn",
+    "durations_resolved": true
+  },
+  "receipt": {
+    "id": "npc-5b36928df1164650aa223f3556914399",
+    "signature": "37a613080828a51a0f5d9f33e7636c6d02087772f6f6eb5076f00ba7af3421a7",
+    "status": "written",
+    "at": "2026-11-08T00:20:07+08:00",
+    "action": "end_turn",
+    "narration": "感染者17 结束回合",
+    "rolls": [
+      {
+        "expr_raw": "1d8 | 感染者17 火区回合末灼伤",
+        "expr_resolved": "(1)d8 = 1d8",
+        "label": "感染者17 火区回合末灼伤",
+        "dice_count": 1,
+        "rolls": [
+          8
+        ],
+        "explodes": [
+          {
+            "index": 0,
+            "trigger": 8,
+            "bonus_roll": 5
+          }
+        ],
+        "all_rolls": [
+          8,
+          5
+        ],
+        "total": 13,
+        "breakdown": "8+5(追骰)=13",
+        "crits_count": 1,
+        "fumbles_count": 0,
+        "is_crit": false,
+        "is_fumble": false,
+        "dn": null,
+        "check_result": null,
+        "pool_remaining": null,
+        "warning": null,
+        "source": "local_formula_d8",
+        "evaluated_total": 13,
+        "policy": "sum"
+      }
+    ],
+    "details": [
+      {
+        "entity": "感染者17",
+        "field": "hp",
+        "old": 15,
+        "new": 2,
+        "max": 17
+      },
+      {
+        "environment_hits": [
+          {
+            "target": "感染者17",
+            "target_name": "感染者17",
+            "damage": 13,
+            "effect": "fire",
+            "phase": "end_turn",
+            "position": [
+              6,
+              6
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

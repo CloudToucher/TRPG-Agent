@@ -1,0 +1,24 @@
+{
+  "event": {
+    "id": "8acb474a-449c-4d89-8f2b-f8a81aaccc27",
+    "expected_revision": 11,
+    "action": "reload",
+    "actor": "验证角色",
+    "_input_signature": "2989cae06761e11d20564e8d3c6f547c3561df340bd061cd256c64dc44129ad6",
+    "reason": "网页玩家操作；按已实现规则执行",
+    "narration": "验证角色 · reload",
+    "magazine": 1,
+    "cost": "sub"
+  },
+  "receipt": {
+    "id": "8acb474a-449c-4d89-8f2b-f8a81aaccc27",
+    "signature": "d3db9cceeb6017398ba4353da97417c0a0f6fa677c0ffcf81919023e89473bd5",
+    "status": "written",
+    "at": "2026-11-04T22:55:46+08:00",
+    "action": "reload",
+    "narration": "验证角色 · reload",
+    "rolls": [],
+    "details": [],
+    "input_signature": "2989cae06761e11d20564e8d3c6f547c3561df340bd061cd256c64dc44129ad6"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "event": {
+    "id": "npc-8cdd23701af148f1b5f85c24ebbc777e",
+    "expected_revision": 104,
+    "actor": "感染者01",
+    "reason": "已声明 NPC 行为规则自动执行一个动作",
+    "narration": "感染者01 起身，消耗副行动",
+    "action": "stand"
+  },
+  "receipt": {
+    "id": "npc-8cdd23701af148f1b5f85c24ebbc777e",
+    "signature": "000d69b1eb9a491f59defb788bf11fb9d33fa64f4311925c669cf5957ec1ea19",
+    "status": "written",
+    "at": "2026-11-08T01:44:46+08:00",
+    "action": "stand",
+    "narration": "感染者01 起身，消耗副行动",
+    "rolls": [],
+    "details": []
+  }
+}

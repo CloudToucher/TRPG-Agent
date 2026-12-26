@@ -1,0 +1,23 @@
+{
+  "out": "style-lab-shots",
+  "size": "1500x1100",
+  "frames": 2,
+  "shots": [
+    { "name": "S7", "query": "only=S7&t=12&tags=0", "cams": [
+      { "name": "S7_top", "az": 0.4, "el": 0.83, "zoom": 1.9, "tx": 0, "tz": -3, "ty": 23 }
+    ] },
+    { "name": "S7_interior", "query": "only=S7&t=12&tags=0&grid=1&roofOff=1&shot=1" },
+    { "name": "S8", "query": "only=S8&t=12&tags=0", "cams": [
+      { "name": "S8_mine", "az": 0.4, "el": 0.85, "zoom": 2.4, "tx": 17, "tz": 11, "ty": 3 },
+      { "name": "S8_wreck", "az": 0.5, "el": 0.62, "zoom": 3, "tx": -20, "tz": 18, "ty": 7 }
+    ] },
+    { "name": "S9", "query": "only=S9&t=12&tags=0", "cams": [
+      { "name": "S9_deck", "az": 0.3, "el": 1.05, "zoom": 2, "tx": 17, "tz": -8, "ty": 4.2 }
+    ] },
+    { "name": "S9_grid", "query": "only=S9&t=12&tags=0&grid=1&shot=1" },
+    { "name": "S3", "query": "only=S3&t=12&tags=0", "cams": [
+      { "name": "S3_alley", "az": 0.25, "el": 1.25, "zoom": 2.3, "tx": 10, "tz": -4, "ty": 1 }
+    ] },
+    { "name": "S3_store", "query": "only=S3&t=12&tags=0&shot=3" }
+  ]
+}

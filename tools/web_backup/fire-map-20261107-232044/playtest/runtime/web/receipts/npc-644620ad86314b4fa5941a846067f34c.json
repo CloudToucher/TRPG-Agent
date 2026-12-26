@@ -1,0 +1,100 @@
+{
+  "event": {
+    "id": "npc-644620ad86314b4fa5941a846067f34c",
+    "expected_revision": 9,
+    "actor": "感染者01",
+    "reason": "已声明 NPC 行为规则自动执行一个动作",
+    "narration": "感染者01 攻击 三军 · 自动防御",
+    "action": "attack",
+    "target": "三军",
+    "kind": "melee",
+    "defense": "evade",
+    "defense_confirmed": true
+  },
+  "receipt": {
+    "id": "npc-644620ad86314b4fa5941a846067f34c",
+    "signature": "32962a851059b4c1d2bbd19a5abb64106490b6c3bcd16a51963c0464a981c381",
+    "status": "written",
+    "at": "2026-11-07T23:19:38+08:00",
+    "action": "attack",
+    "narration": "感染者01 攻击 三军 · 自动防御",
+    "rolls": [
+      {
+        "expr_raw": "3d8 | 感染者01→三军 命中",
+        "expr_resolved": "(3)d8 = 3d8",
+        "label": "感染者01→三军 命中",
+        "dice_count": 3,
+        "rolls": [
+          1,
+          2,
+          3
+        ],
+        "explodes": [],
+        "all_rolls": [
+          1,
+          2,
+          3
+        ],
+        "total": 6,
+        "breakdown": "1+2+3=6",
+        "crits_count": 0,
+        "fumbles_count": 1,
+        "is_crit": false,
+        "is_fumble": false,
+        "dn": null,
+        "check_result": null,
+        "pool_remaining": null,
+        "warning": null,
+        "source": "local_formula_d8",
+        "evaluated_total": 6,
+        "policy": "sum"
+      },
+      {
+        "expr_raw": "3d8 | 三军 evade",
+        "expr_resolved": "(3)d8 = 3d8",
+        "label": "三军 evade",
+        "dice_count": 3,
+        "rolls": [
+          2,
+          6,
+          5
+        ],
+        "explodes": [],
+        "all_rolls": [
+          2,
+          6,
+          5
+        ],
+        "total": 13,
+        "breakdown": "2+6+5=13",
+        "crits_count": 0,
+        "fumbles_count": 0,
+        "is_crit": false,
+        "is_fumble": false,
+        "dn": null,
+        "check_result": null,
+        "pool_remaining": null,
+        "warning": null,
+        "source": "local_formula_d8",
+        "evaluated_total": 13,
+        "policy": "sum"
+      }
+    ],
+    "details": [
+      {
+        "hit": false,
+        "damage": 0,
+        "attack": 6,
+        "defense": 13,
+        "geometry": {
+          "distance": 1,
+          "cover": 0,
+          "range_penalty": 0,
+          "high": false,
+          "rubble_dn": 0,
+          "surround_positions": 1
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,145 @@
+{
+  "event": {
+    "id": "9316f59c-9f74-4dfc-ab2f-ca8c51f7e68b",
+    "expected_revision": 20,
+    "action": "attack",
+    "actor": "村民感染者G",
+    "_input_signature": "d2c3a770954ee1bb42407214564884edad26351d8de59ba116aca51ca106f97f",
+    "reason": "网页玩家操作；按已实现规则执行",
+    "narration": "验证角色 · 防御",
+    "target": "验证角色",
+    "kind": "melee",
+    "defense": "evade",
+    "defense_confirmed": true
+  },
+  "receipt": {
+    "id": "9316f59c-9f74-4dfc-ab2f-ca8c51f7e68b",
+    "signature": "086c99f9a4f753237fe4b5887ba624b905a0a93832bd4e5af661554f2a4b8e8d",
+    "status": "written",
+    "at": "2026-11-04T23:07:37+08:00",
+    "action": "attack",
+    "narration": "验证角色 · 防御",
+    "rolls": [
+      {
+        "expr_raw": "3d8 | 村民感染者G→验证角色 命中",
+        "expr_resolved": "(3)d8 = 3d8",
+        "label": "村民感染者G→验证角色 命中",
+        "dice_count": 3,
+        "rolls": [
+          5,
+          6,
+          6
+        ],
+        "explodes": [],
+        "all_rolls": [
+          5,
+          6,
+          6
+        ],
+        "total": 17,
+        "breakdown": "5+6+6=17",
+        "crits_count": 0,
+        "fumbles_count": 0,
+        "is_crit": false,
+        "is_fumble": false,
+        "dn": null,
+        "check_result": null,
+        "pool_remaining": null,
+        "warning": null,
+        "source": "local_formula_d8",
+        "evaluated_total": 17,
+        "policy": "sum"
+      },
+      {
+        "expr_raw": "5d8 | 验证角色 evade",
+        "expr_resolved": "(5)d8 = 5d8",
+        "label": "验证角色 evade",
+        "dice_count": 5,
+        "rolls": [
+          6,
+          3,
+          2,
+          1,
+          1
+        ],
+        "explodes": [],
+        "all_rolls": [
+          6,
+          3,
+          2,
+          1,
+          1
+        ],
+        "total": 13,
+        "breakdown": "6+3+2+1+1=13",
+        "crits_count": 0,
+        "fumbles_count": 2,
+        "is_crit": false,
+        "is_fumble": false,
+        "dn": null,
+        "check_result": null,
+        "pool_remaining": null,
+        "warning": null,
+        "source": "local_formula_d8",
+        "evaluated_total": 13,
+        "policy": "sum"
+      },
+      {
+        "expr_raw": "4d8 | 村民感染者G→验证角色 伤害",
+        "expr_resolved": "(4)d8 = 4d8",
+        "label": "村民感染者G→验证角色 伤害",
+        "dice_count": 4,
+        "rolls": [
+          6,
+          7,
+          3,
+          6
+        ],
+        "explodes": [],
+        "all_rolls": [
+          6,
+          7,
+          3,
+          6
+        ],
+        "total": 22,
+        "breakdown": "6+7+3+6=22",
+        "crits_count": 0,
+        "fumbles_count": 0,
+        "is_crit": false,
+        "is_fumble": false,
+        "dn": null,
+        "check_result": null,
+        "pool_remaining": null,
+        "warning": null,
+        "source": "local_formula_d8",
+        "evaluated_total": 22,
+        "policy": "sum"
+      }
+    ],
+    "details": [
+      {
+        "entity": "验证角色",
+        "field": "hp",
+        "old": 29,
+        "new": 7,
+        "max": 29
+      },
+      {
+        "hit": true,
+        "damage": 22,
+        "attack": 17,
+        "defense": 13,
+        "geometry": {
+          "distance": 1,
+          "cover": 0,
+          "range_penalty": 0,
+          "high": false,
+          "rubble_dn": 0,
+          "surround_positions": 1
+        }
+      }
+    ],
+    "input_signature": "d2c3a770954ee1bb42407214564884edad26351d8de59ba116aca51ca106f97f"
+  }
+}

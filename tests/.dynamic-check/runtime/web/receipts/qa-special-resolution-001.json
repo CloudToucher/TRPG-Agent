@@ -1,0 +1,22 @@
+{
+  "event": {
+    "id": "qa-special-resolution-001",
+    "expected_revision": 23,
+    "action": "patch",
+    "reason": "隔离验收：模拟 DM 对防御大成功回传，验证 pending_effect 清理与游标继续，不代表正式剧情裁定",
+    "narration": "隔离验收：特殊效果由测试 DM 回传确认，继续原游标。",
+    "resolve_effects": [
+      "c777003b-d1fe-4c0e-be59-6d0f3d5048d4"
+    ]
+  },
+  "receipt": {
+    "id": "qa-special-resolution-001",
+    "signature": "84a728815b1a17a36c85cf6a5f92e51cff920c2c129f74ea676a119f913651d6",
+    "status": "written",
+    "at": "2026-11-04T23:10:57+08:00",
+    "action": "patch",
+    "narration": "隔离验收：特殊效果由测试 DM 回传确认，继续原游标。",
+    "rolls": [],
+    "details": []
+  }
+}

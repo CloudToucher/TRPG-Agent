@@ -1,0 +1,38 @@
+[
+  {
+    "path": "tools/dynamic_game.py",
+    "sha256": "9be57875bf25c9796c650f8af8c64cab1c737e4ea326dbc120d65add6f44f064"
+  },
+  {
+    "path": "tools/web_bridge.py",
+    "sha256": "2c080896c4402fe39072cdce5e168f34a2fee389448b21b7099666bbf896bce8"
+  },
+  {
+    "path": "web-client/src/campaign.js",
+    "sha256": "9e9a2bf602fcb9393f606e7e42c8b47b422f2f21a49e7fe7a95171b664cc2021"
+  },
+  {
+    "path": "web-client/src/campaign.css",
+    "sha256": "f041b6726c2e7025c5427bb2ae021dab56d99a338ef345184945b5b2a9a358be"
+  },
+  {
+    "path": "rules/09_网页战斗规则书.md",
+    "sha256": "f7150def0129d632c6f9433de7a93188e3ada37815672b70859f7df507fa693b"
+  },
+  {
+    "path": "tools/WEB_BRIDGE.md",
+    "sha256": "2bc95935dbde4a79de7d43fc336d11e3f5926549e32728addfc951af9f590091"
+  },
+  {
+    "path": "WEB_TASK_CARD.md",
+    "sha256": "848f0294a1a77501652d8298d91fcc9d8029aefb6fe5ff84f16929a49be969e1"
+  },
+  {
+    "path": "tests/test_dynamic_game.py",
+    "sha256": "adb8b49bd607cebd79bf938a8c878588ab65f6d0187d61bf1e9e954610c97c62"
+  },
+  {
+    "path": "tests/test_web_bridge.py",
+    "sha256": "32327c225d073fc5cd5b1f05a98b0c95aa5c89dadee408870fe2926d6c93d11d"
+  }
+]

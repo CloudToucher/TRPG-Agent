@@ -1,0 +1,133 @@
+{
+  "event": {
+    "id": "npc-a447b52f738d41f69045ef658d843595",
+    "expected_revision": 61,
+    "actor": "感染者02",
+    "reason": "已声明 NPC 行为规则自动执行一个动作",
+    "narration": "感染者02 攻击 三军 · 自动防御",
+    "action": "attack",
+    "target": "三军",
+    "kind": "melee",
+    "defense": "evade",
+    "defense_confirmed": true
+  },
+  "receipt": {
+    "id": "npc-a447b52f738d41f69045ef658d843595",
+    "signature": "835b37f15d19835b11fe466de36dfddefdc524fb1a68a00222e91f416f77a802",
+    "status": "written",
+    "at": "2026-11-08T00:19:23+08:00",
+    "action": "attack",
+    "narration": "感染者02 攻击 三军 · 自动防御",
+    "rolls": [
+      {
+        "expr_raw": "2d8 | 感染者02→三军 命中",
+        "expr_resolved": "(2)d8 = 2d8",
+        "label": "感染者02→三军 命中",
+        "dice_count": 2,
+        "rolls": [
+          4,
+          3
+        ],
+        "explodes": [],
+        "all_rolls": [
+          4,
+          3
+        ],
+        "total": 7,
+        "breakdown": "4+3=7",
+        "crits_count": 0,
+        "fumbles_count": 0,
+        "is_crit": false,
+        "is_fumble": false,
+        "dn": null,
+        "check_result": null,
+        "pool_remaining": null,
+        "warning": null,
+        "source": "local_formula_d8",
+        "evaluated_total": 7,
+        "policy": "sum"
+      },
+      {
+        "expr_raw": "3d8 | 三军 evade",
+        "expr_resolved": "(3)d8 = 3d8",
+        "label": "三军 evade",
+        "dice_count": 3,
+        "rolls": [
+          2,
+          2,
+          2
+        ],
+        "explodes": [],
+        "all_rolls": [
+          2,
+          2,
+          2
+        ],
+        "total": 6,
+        "breakdown": "2+2+2=6",
+        "crits_count": 0,
+        "fumbles_count": 0,
+        "is_crit": false,
+        "is_fumble": false,
+        "dn": null,
+        "check_result": null,
+        "pool_remaining": null,
+        "warning": null,
+        "source": "local_formula_d8",
+        "evaluated_total": 6,
+        "policy": "sum"
+      },
+      {
+        "expr_raw": "2d8 | 感染者02→三军 伤害",
+        "expr_resolved": "(2)d8 = 2d8",
+        "label": "感染者02→三军 伤害",
+        "dice_count": 2,
+        "rolls": [
+          1,
+          6
+        ],
+        "explodes": [],
+        "all_rolls": [
+          1,
+          6
+        ],
+        "total": 7,
+        "breakdown": "1+6=7",
+        "crits_count": 0,
+        "fumbles_count": 1,
+        "is_crit": false,
+        "is_fumble": false,
+        "dn": null,
+        "check_result": null,
+        "pool_remaining": null,
+        "warning": null,
+        "source": "local_formula_d8",
+        "evaluated_total": 7,
+        "policy": "sum"
+      }
+    ],
+    "details": [
+      {
+        "entity": "三军",
+        "field": "hp",
+        "old": 23,
+        "new": 16,
+        "max": 23
+      },
+      {
+        "hit": true,
+        "damage": 7,
+        "attack": 7,
+        "defense": 6,
+        "geometry": {
+          "distance": 1,
+          "cover": 0,
+          "range_penalty": 0,
+          "high": false,
+          "rubble_dn": 0,
+          "surround_positions": 2
+        }
+      }
+    ]
+  }
+}

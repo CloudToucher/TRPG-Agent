@@ -1,0 +1,19 @@
+{
+  "event": {
+    "id": "hold-93a24d7db8f04071b59b4f790b98cea4",
+    "expected_revision": 8,
+    "action": "game_pause",
+    "reason": "自动策略遇到未实现规则",
+    "narration": "NPC 已暂停：该单位的策略尚需 Claude Code 指定或实现。可回 Claude Code 对话。"
+  },
+  "receipt": {
+    "id": "hold-93a24d7db8f04071b59b4f790b98cea4",
+    "signature": "2f69fc954de1df13684cbeeaee2c438901a47da087e2b472f3a4a4a70df73351",
+    "status": "written",
+    "at": "2026-11-10T20:05:50+08:00",
+    "action": "game_pause",
+    "narration": "NPC 已暂停：该单位的策略尚需 Claude Code 指定或实现。可回 Claude Code 对话。",
+    "rolls": [],
+    "details": []
+  }
+}

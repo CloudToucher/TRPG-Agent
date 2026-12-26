@@ -1,0 +1,164 @@
+{
+  "event": {
+    "id": "54dc7073-a0d3-4f91-8091-1492fc6d5980",
+    "expected_revision": 3,
+    "action": "attack",
+    "actor": "验证角色",
+    "_input_signature": "4145cb2374af34a7797637153b865a517522b8ef28ec0e942e30440d77446859",
+    "reason": "网页玩家操作；按已实现规则执行",
+    "narration": "验证角色 · attack",
+    "target": "村民感染者F",
+    "kind": "pistol",
+    "defense": "evade"
+  },
+  "receipt": {
+    "id": "54dc7073-a0d3-4f91-8091-1492fc6d5980",
+    "signature": "976c9bd159c0cc504a8956f0b728f50c40ce0a1ce29f30edc1042544c83ce62b",
+    "status": "written",
+    "at": "2026-11-04T22:52:38+08:00",
+    "action": "attack",
+    "narration": "验证角色 · attack",
+    "rolls": [
+      {
+        "expr_raw": "5d8 | 验证角色→村民感染者F 命中",
+        "expr_resolved": "(5)d8 = 5d8",
+        "label": "验证角色→村民感染者F 命中",
+        "dice_count": 5,
+        "rolls": [
+          1,
+          2,
+          3,
+          2,
+          2
+        ],
+        "explodes": [],
+        "all_rolls": [
+          1,
+          2,
+          3,
+          2,
+          2
+        ],
+        "total": 10,
+        "breakdown": "1+2+3+2+2=10",
+        "crits_count": 0,
+        "fumbles_count": 1,
+        "is_crit": false,
+        "is_fumble": false,
+        "dn": null,
+        "check_result": null,
+        "pool_remaining": null,
+        "warning": null,
+        "source": "local_formula_d8",
+        "evaluated_total": 10,
+        "policy": "sum"
+      },
+      {
+        "expr_raw": "2d8 | 村民感染者F evade",
+        "expr_resolved": "(2)d8 = 2d8",
+        "label": "村民感染者F evade",
+        "dice_count": 2,
+        "rolls": [
+          1,
+          3
+        ],
+        "explodes": [],
+        "all_rolls": [
+          1,
+          3
+        ],
+        "total": 4,
+        "breakdown": "1+3=4",
+        "crits_count": 0,
+        "fumbles_count": 1,
+        "is_crit": false,
+        "is_fumble": false,
+        "dn": null,
+        "check_result": null,
+        "pool_remaining": null,
+        "warning": null,
+        "source": "local_formula_d8",
+        "evaluated_total": 4,
+        "policy": "sum"
+      },
+      {
+        "expr_raw": "8d8 | 验证角色→村民感染者F 伤害",
+        "expr_resolved": "(8)d8 = 8d8",
+        "label": "验证角色→村民感染者F 伤害",
+        "dice_count": 8,
+        "rolls": [
+          6,
+          6,
+          8,
+          6,
+          1,
+          7,
+          4,
+          6
+        ],
+        "explodes": [
+          {
+            "index": 2,
+            "trigger": 8,
+            "bonus_roll": 2
+          }
+        ],
+        "all_rolls": [
+          6,
+          6,
+          8,
+          6,
+          1,
+          7,
+          4,
+          6,
+          2
+        ],
+        "total": 46,
+        "breakdown": "6+6+8+6+1+7+4+6+2(追骰)=46",
+        "crits_count": 1,
+        "fumbles_count": 1,
+        "is_crit": false,
+        "is_fumble": false,
+        "dn": null,
+        "check_result": null,
+        "pool_remaining": null,
+        "warning": null,
+        "source": "local_formula_d8",
+        "evaluated_total": 46,
+        "policy": "sum"
+      }
+    ],
+    "details": [
+      {
+        "entity": "验证角色",
+        "field": "equipment.ammo.current_mag",
+        "old": 3,
+        "new": 2,
+        "max": null
+      },
+      {
+        "entity": "村民感染者F",
+        "field": "hp",
+        "old": 13,
+        "new": -33,
+        "max": 13
+      },
+      {
+        "hit": true,
+        "damage": 46,
+        "attack": 10,
+        "defense": 4,
+        "geometry": {
+          "distance": 3,
+          "cover": 0,
+          "range_penalty": 0,
+          "high": false,
+          "rubble_dn": 0,
+          "surround_positions": 0
+        }
+      }
+    ],
+    "input_signature": "4145cb2374af34a7797637153b865a517522b8ef28ec0e942e30440d77446859"
+  }
+}

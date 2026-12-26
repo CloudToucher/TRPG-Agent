@@ -1,0 +1,76 @@
+{
+  "event": {
+    "id": "02294b67-6cc3-47ce-a8d5-62b80864987f",
+    "expected_revision": 101,
+    "action": "move",
+    "actor": "三军",
+    "_input_signature": "fb105c608360994c8fe37b24b8233e839ffc4feb5ee3dc4ca7c2216b87f25e22",
+    "reason": "网页玩家操作；按已实现规则执行",
+    "narration": "三军 · 尝试移动，实际前进 3 格",
+    "destination": [
+      6,
+      15
+    ]
+  },
+  "receipt": {
+    "id": "02294b67-6cc3-47ce-a8d5-62b80864987f",
+    "signature": "974e45a6668637bfc6bdf60419db6b4ae3fd5d35102a890afbf87aaaff7f628b",
+    "status": "written",
+    "at": "2026-11-08T01:44:42+08:00",
+    "action": "move",
+    "narration": "三军 · 尝试移动，实际前进 3 格",
+    "rolls": [],
+    "details": [
+      {
+        "actor": "三军",
+        "path": [
+          [
+            6,
+            12
+          ],
+          [
+            6,
+            13
+          ],
+          [
+            6,
+            14
+          ],
+          [
+            6,
+            15
+          ]
+        ],
+        "cost": 3,
+        "costs": [
+          "main"
+        ],
+        "intended_destination": [
+          6,
+          15
+        ],
+        "stopped": "",
+        "intended_path": [
+          [
+            6,
+            12
+          ],
+          [
+            6,
+            13
+          ],
+          [
+            6,
+            14
+          ],
+          [
+            6,
+            15
+          ]
+        ],
+        "expected_cost": 3
+      }
+    ],
+    "input_signature": "fb105c608360994c8fe37b24b8233e839ffc4feb5ee3dc4ca7c2216b87f25e22"
+  }
+}

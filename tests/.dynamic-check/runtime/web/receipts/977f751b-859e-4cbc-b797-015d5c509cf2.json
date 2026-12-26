@@ -1,0 +1,27 @@
+{
+  "event": {
+    "id": "977f751b-859e-4cbc-b797-015d5c509cf2",
+    "expected_revision": 13,
+    "action": "end_turn",
+    "actor": "验证角色",
+    "_input_signature": "90cc25f329f93c386e4783b82392d563b39da904c2e62a6abafacf2e51d587bc",
+    "reason": "网页玩家操作；按已实现规则执行",
+    "narration": "验证角色 · 结束回合",
+    "durations_resolved": true
+  },
+  "receipt": {
+    "id": "977f751b-859e-4cbc-b797-015d5c509cf2",
+    "signature": "e37c42cffe65e0766667b32c6f4bdf84404215c73f2200fd622db7fc133b573e",
+    "status": "written",
+    "at": "2026-11-04T22:58:10+08:00",
+    "action": "end_turn",
+    "narration": "验证角色 · 结束回合",
+    "rolls": [],
+    "details": [
+      {
+        "note": "下一单位失去行动能力；等待DM advance确认，不会自动跳过"
+      }
+    ],
+    "input_signature": "90cc25f329f93c386e4783b82392d563b39da904c2e62a6abafacf2e51d587bc"
+  }
+}

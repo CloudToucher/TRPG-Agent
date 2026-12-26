@@ -1,0 +1,21 @@
+{
+  "event": {
+    "id": "npc-76552096a97a4450af4caad0cb3a3bdc",
+    "expected_revision": 118,
+    "actor": "感染者08",
+    "reason": "已声明 NPC 行为规则自动执行一个动作",
+    "narration": "感染者08 行动",
+    "action": "advance",
+    "durations_resolved": true
+  },
+  "receipt": {
+    "id": "npc-76552096a97a4450af4caad0cb3a3bdc",
+    "signature": "b68a92af9988451ceaa47e580e0a773b66db357e99ea4ef923b0aa61d7f32271",
+    "status": "written",
+    "at": "2026-11-08T01:45:05+08:00",
+    "action": "advance",
+    "narration": "感染者08 行动",
+    "rolls": [],
+    "details": []
+  }
+}

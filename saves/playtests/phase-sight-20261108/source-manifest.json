@@ -1,0 +1,15 @@
+{
+  "tools/ability_runtime.py": "e9ddd76cc81e85447e650c93655a5e1acb3dcce8be31b6eff5cfd2e7db7ff0b5",
+  "tools/web_rules.py": "dbb2eab753dcdefe6fdf30134f4d73b0d022cbc5088c164bc9b30d3d370d4699",
+  "tools/web_bridge.py": "3de1a2703bd63084ca15521cdc3abe1f86f5a219e994575bb9890055bf6f63ba",
+  "tools/dynamic_game.py": "d51038de369f0017f303ff47b303f7463e4013e11ae8d0da3ba7b80dbd68209b",
+  "tools/game_extensions.py": "92c4084f2fd5a7e41d6dccd3d66c87b0357e635a865991c54e7855ec92df04e1",
+  "web-client/src/tactical-ui.js": "b63046f43c422d112a31a25e0955294e000455b74a7ecd90686d270094f912c8",
+  "web-client/src/tactics.js": "5abf0071c94f42df54abd459765011114996a4f7b697804efab1dbb8f380aa6d",
+  "GOAL_TASK_CARD.md": "dd9207d8e3f53ef36eb73158119abb9e5d0a0792993938850191055872bfd5a4",
+  "tools/WEB_BRIDGE.md": "c79d5ef04a982cbd295a91b0bf45048ea8fcd21490f953a3d5fc9237805505b1",
+  "source_state_sha256": "e36fb2ca564848240d6bb85d5a8822a62b57b73e528e43b4bdc4c864cab6c6c0",
+  "source_revision": 141,
+  "started_at": "2026-11-08T13:07:36.230360+00:00",
+  "destination": "D:\\TRPG_PLAYCC\\trpg\\saves\\playtests\\phase-sight-20261108"
+}

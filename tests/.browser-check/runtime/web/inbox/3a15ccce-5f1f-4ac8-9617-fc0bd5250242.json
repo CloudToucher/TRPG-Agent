@@ -1,0 +1,22 @@
+{
+  "id": "3a15ccce-5f1f-4ac8-9617-fc0bd5250242",
+  "kind": "action",
+  "text": "移动 → 3,3",
+  "payload": {
+    "action": "move",
+    "destination": [
+      3,
+      3
+    ]
+  },
+  "card_revision": "8e57166afe56dd105253108ad0dded0f43952e0f1c38f54f24e92b48ac16911a",
+  "combat_id": "browser-start-0001",
+  "turn": 1,
+  "viewer": "验证角色",
+  "status": "written",
+  "signature": "e1f1368584fb2830f355d864b99d396d7aae03ff59375b4360ab60a39567f732",
+  "created_at": "2026-11-04T22:11:02+08:00",
+  "submitted_revision": 2,
+  "reply": "【隔离验证】move 已由本地 DM 裁决。",
+  "event_id": "qa-403ef7856a5a4cb5bbfe634c4049dd95"
+}

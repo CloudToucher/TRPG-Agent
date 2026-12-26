@@ -1,0 +1,119 @@
+{
+  "event": {
+    "id": "7c806962-52f7-480c-b407-3a9ecff53858",
+    "expected_revision": 4,
+    "action": "end_turn",
+    "actor": "三军",
+    "_input_signature": "7628c8b9534e56c8b3867fa37d670fd55319220e2c9d0b0ac5c3c5ae5a1e1f9d",
+    "reason": "网页玩家操作；按已实现规则执行",
+    "narration": "队伍已失去行动能力。结果已保存，交回当前剧情。",
+    "durations_resolved": true
+  },
+  "receipt": {
+    "id": "7c806962-52f7-480c-b407-3a9ecff53858",
+    "signature": "48708b546bb8bb5f2d5c927407288a6eccbe54ed1a9fdacd1712e700c1d37b3c",
+    "status": "written",
+    "at": "2026-11-07T23:34:50+08:00",
+    "action": "end_turn",
+    "narration": "队伍已失去行动能力。结果已保存，交回当前剧情。",
+    "rolls": [
+      {
+        "expr_raw": "1d8 | 三军 火区回合末灼伤",
+        "expr_resolved": "(1)d8 = 1d8",
+        "label": "三军 火区回合末灼伤",
+        "dice_count": 1,
+        "rolls": [
+          8
+        ],
+        "explodes": [
+          {
+            "index": 0,
+            "trigger": 8,
+            "bonus_roll": 8
+          },
+          {
+            "index": 0,
+            "trigger": 8,
+            "bonus_roll": 2
+          }
+        ],
+        "all_rolls": [
+          8,
+          8,
+          2
+        ],
+        "total": 18,
+        "breakdown": "8+8(追骰)+2(追骰)=18",
+        "crits_count": 2,
+        "fumbles_count": 0,
+        "is_crit": false,
+        "is_fumble": false,
+        "dn": null,
+        "check_result": null,
+        "pool_remaining": null,
+        "warning": null,
+        "source": "local_formula_d8",
+        "evaluated_total": 18,
+        "policy": "sum"
+      },
+      {
+        "expr_raw": "3d8 vs DN12 | 三军 濒死",
+        "expr_resolved": "(3)d8 = 3d8",
+        "label": "三军 濒死",
+        "dice_count": 3,
+        "rolls": [
+          5,
+          7,
+          1
+        ],
+        "explodes": [],
+        "all_rolls": [
+          5,
+          7,
+          1
+        ],
+        "total": 13,
+        "breakdown": "5+7+1=13",
+        "crits_count": 0,
+        "fumbles_count": 1,
+        "is_crit": false,
+        "is_fumble": false,
+        "dn": 12,
+        "check_result": "稳妥",
+        "pool_remaining": null,
+        "warning": null,
+        "source": "local_formula_d8",
+        "evaluated_total": 13,
+        "policy": "sum"
+      }
+    ],
+    "details": [
+      {
+        "entity": "三军",
+        "field": "hp",
+        "old": 15,
+        "new": -3,
+        "max": 23
+      },
+      {
+        "environment_hits": [
+          {
+            "target": "三军",
+            "target_name": "三军",
+            "damage": 18,
+            "effect": "fire",
+            "phase": "end_turn",
+            "position": [
+              6,
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "outcome": "defeat"
+      }
+    ],
+    "input_signature": "7628c8b9534e56c8b3867fa37d670fd55319220e2c9d0b0ac5c3c5ae5a1e1f9d"
+  }
+}

@@ -1,0 +1,45 @@
+# 坤哥实卡试玩 · 2026-11-05
+
+全程 HTTP/CLI，无 computer use，无固定骰点。
+
+- 已载入原卡：黄坤（坤哥），HP 23/23，SP 7/7，EP 17/17；检修锤、护甲1；背包7行。
+- 玩家操作：equip {"gear": "held"}
+- 玩家操作：equip {"gear": "stored:检修锤"}
+- 玩家操作：item {"item_id": "000caaefb304ec1b", "operation": "drop", "quantity": 1}
+- 玩家操作：pickup {"ground_id": "a3722f2b-2317-4f52-9494-dac4b87a7049", "quantity": 1}
+- 先攻：坤哥 先攻 3+8+6(追骰)=17；村民感染者F 先攻 5+7=12
+- 已保存独立开局副本；相同先攻，不重掷，NPC 初始暂停，供用户接手。
+- 玩家操作：move {"destination": [4, 2]}
+- 玩家操作：end_turn {}
+- NPC：村民感染者F 移动
+- NPC：村民感染者F 攻击 黄坤（坤哥），请选择防御
+- NPC 攻击等待防御时暂停，跨后台调度周期游标/骰点/HP不变。
+- 玩家操作：defend {"attack_id": "npc-e1527200e3e849b496eb3efcf7194828", "defense": "evade"}
+  - 村民感染者F→坤哥 命中：2+2+8+6(追骰)=18；采用值 2
+  - 坤哥 evade：3+8+8(追骰)+4(追骰)=23；采用值 23
+- 特殊裁决待处理：[{"event": "ebfdd290-228c-4804-bc80-0f2296ff25b3", "type": "defense_critical", "actor": "坤哥", "target": "村民感染者F", "note": "DM处理绊倒/武器脱手"}]
+- 当前结果：{"character": "黄坤（坤哥）", "mode": "combat", "round": 1, "hp": 23, "hp_max": 23, "sp": 7, "ep": 17, "weapon": "检修锤", "handoff": null, "pending": [{"event": "ebfdd290-228c-4804-bc80-0f2296ff25b3", "type": "defense_critical", "actor": "坤哥", "target": "村民感染者F", "note": "DM处理绊倒/武器脱手"}], "pause_checked": true, "source_cards_unchanged": true, "events": 15}
+- 从当前已保存战斗继续；不重开或重投先攻。
+- NPC：村民感染者F 行动
+- NPC：村民感染者G 移动
+- NPC：村民感染者G 攻击 黄坤（坤哥），请选择防御
+- 玩家操作：defend {"attack_id": "npc-eab049363f5b419082b16b6d3e508268", "defense": "evade"}
+  - 村民感染者G→坤哥 命中：1+7+6=14；采用值 1
+  - 坤哥 evade：2+5=7；采用值 7
+- NPC：村民感染者G 行动
+- 玩家操作：attack {"target": "村民感染者F"}
+  - 坤哥→村民感染者F 命中：6+1+8+5+6+8+7(追骰)+4(追骰)=45；采用值 45
+  - 村民感染者F evade：6=6；采用值 6
+  - 坤哥→村民感染者F 伤害：8+7+8+4+7+7+5+3+3(追骰)+2(追骰)=54；采用值 54
+- 玩家操作：end_turn {}
+- NPC：村民感染者F 行动
+- NPC：村民感染者G 攻击 黄坤（坤哥），请选择防御
+- 玩家操作：defend {"attack_id": "npc-97c46a37112444bb90a54caa80bea846", "defense": "evade"}
+  - 村民感染者G→坤哥 命中：3+8+2+3(追骰)=16；采用值 2
+  - 坤哥 evade：2+2=4；采用值 4
+- NPC：村民感染者G 行动
+- 玩家操作：attack {"target": "村民感染者G"}
+  - 坤哥→村民感染者G 命中：5+5+8+4+3+2+5(追骰)=32；采用值 32
+  - 村民感染者G evade：4+6=10；采用值 4
+  - 坤哥→村民感染者G 伤害：7+8+1+7+5+1+8+5+4(追骰)+6(追骰)=52；采用值 52
+- 当前结果：{"character": "黄坤（坤哥）", "mode": "story", "round": 3, "hp": 23, "hp_max": 23, "sp": 7, "ep": 17, "weapon": "检修锤", "handoff": {"event": "2f1320f6-20d4-4219-8fec-46027639c901", "battle": "kunge-start-20261105", "outcome": "victory", "text": "敌方已失去行动能力。战斗结果已保存，返回剧情。", "status": "acknowledged"}, "pending": [], "pause_checked": true, "source_cards_unchanged": true, "events": 30}

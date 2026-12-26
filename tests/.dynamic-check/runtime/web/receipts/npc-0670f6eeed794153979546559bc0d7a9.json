@@ -1,0 +1,21 @@
+{
+  "event": {
+    "id": "npc-0670f6eeed794153979546559bc0d7a9",
+    "expected_revision": 7,
+    "actor": "村民感染者F",
+    "reason": "已声明 NPC 行为规则自动执行一个动作",
+    "narration": "村民感染者F 行动",
+    "action": "advance",
+    "durations_resolved": true
+  },
+  "receipt": {
+    "id": "npc-0670f6eeed794153979546559bc0d7a9",
+    "signature": "9f4d9511231f23bda1b11fdece6187e25bf09f8489a907d2625abec9a68c748b",
+    "status": "written",
+    "at": "2026-11-04T22:54:06+08:00",
+    "action": "advance",
+    "narration": "村民感染者F 行动",
+    "rolls": [],
+    "details": []
+  }
+}

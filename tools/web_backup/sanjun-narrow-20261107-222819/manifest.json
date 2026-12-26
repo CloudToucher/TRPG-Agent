@@ -1,0 +1,30 @@
+{
+  "created_at": "2026-11-07T22:28:20.0108209+08:00",
+  "reason": "三军窄道20感染者隔离试玩与投掷物闭环",
+  "files": [
+    {
+      "path": "tests/test_dynamic_game.py",
+      "sha256": "d4d85297f0b0c903e0b6b40fb6ae2ae94e8ee711b558c6a145d86868b61e143e"
+    },
+    {
+      "path": "tools/ability_runtime.py",
+      "sha256": "68ef2451e0abcab81aa97925956179f30346d08e0e5669c5464e0568368568e8"
+    },
+    {
+      "path": "tools/dynamic_game.py",
+      "sha256": "b7e789cdd4e28ad73b4070cf7e5bf27cb88b8fabba8cd2b563e52de0d8e22126"
+    },
+    {
+      "path": "web-client/src/ability-effects.js",
+      "sha256": "3600e54a79ebbf62e0e23134ecf018b95f385c98e9f1df4e3b1bf1865cc06be9"
+    },
+    {
+      "path": "web-client/src/scene.js",
+      "sha256": "84f6121eee96b10bad2aa35620724d5f552c48f347ffd0546e96ea814e058bf9"
+    },
+    {
+      "path": "web-client/src/tactics.js",
+      "sha256": "790290b038191074d1869c71dc77d8a5b06501dcbb9800074bc813bf749c2d59"
+    }
+  ]
+}

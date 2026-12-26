@@ -1,0 +1,1 @@
+{"id": "qa-00d9ede2b2ef485a96e78abae8588e17", "expected_revision": 7, "action": "attack", "reason": "隔离浏览器验收；不影响正式剧情", "narration": "【隔离验证】attack 已由本地 DM 裁决。", "actor": "验证角色", "request_id": "a6094914-a0da-4bc0-94e2-5273224bbed8", "target": "村民感染者F", "kind": "pistol", "defense": "tank", "burst": false, "aim": false}

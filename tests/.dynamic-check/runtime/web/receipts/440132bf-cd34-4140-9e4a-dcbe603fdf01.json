@@ -1,0 +1,114 @@
+{
+  "event": {
+    "id": "440132bf-cd34-4140-9e4a-dcbe603fdf01",
+    "expected_revision": 28,
+    "action": "attack",
+    "actor": "村民感染者G",
+    "_input_signature": "c329666add83a7cc3616cecd7772144d58b0ada1e642ab2297b74f102296f9f7",
+    "reason": "网页玩家操作；按已实现规则执行",
+    "narration": "队伍已失去行动能力。结果已保存，交回当前剧情。",
+    "target": "验证角色",
+    "kind": "melee",
+    "defense": "tank",
+    "defense_confirmed": true
+  },
+  "receipt": {
+    "id": "440132bf-cd34-4140-9e4a-dcbe603fdf01",
+    "signature": "3e20813d0e70a362b7ad79352ea658c434b9f71c010eb4c78db286faea4687cd",
+    "status": "written",
+    "at": "2026-11-04T23:12:27+08:00",
+    "action": "attack",
+    "narration": "队伍已失去行动能力。结果已保存，交回当前剧情。",
+    "rolls": [
+      {
+        "expr_raw": "3d8 | 村民感染者G→验证角色 命中",
+        "expr_resolved": "(3)d8 = 3d8",
+        "label": "村民感染者G→验证角色 命中",
+        "dice_count": 3,
+        "rolls": [
+          3,
+          2,
+          2
+        ],
+        "explodes": [],
+        "all_rolls": [
+          3,
+          2,
+          2
+        ],
+        "total": 7,
+        "breakdown": "3+2+2=7",
+        "crits_count": 0,
+        "fumbles_count": 0,
+        "is_crit": false,
+        "is_fumble": false,
+        "dn": null,
+        "check_result": null,
+        "pool_remaining": null,
+        "warning": null,
+        "source": "local_formula_d8",
+        "evaluated_total": 7,
+        "policy": "sum"
+      },
+      {
+        "expr_raw": "4d8 | 村民感染者G→验证角色 伤害",
+        "expr_resolved": "(4)d8 = 4d8",
+        "label": "村民感染者G→验证角色 伤害",
+        "dice_count": 4,
+        "rolls": [
+          4,
+          7,
+          3,
+          3
+        ],
+        "explodes": [],
+        "all_rolls": [
+          4,
+          7,
+          3,
+          3
+        ],
+        "total": 17,
+        "breakdown": "4+7+3+3=17",
+        "crits_count": 0,
+        "fumbles_count": 0,
+        "is_crit": false,
+        "is_fumble": false,
+        "dn": null,
+        "check_result": null,
+        "pool_remaining": null,
+        "warning": null,
+        "source": "local_formula_d8",
+        "evaluated_total": 17,
+        "policy": "sum"
+      }
+    ],
+    "details": [
+      {
+        "entity": "验证角色",
+        "field": "hp",
+        "old": 7,
+        "new": -10,
+        "max": 29
+      },
+      {
+        "hit": true,
+        "damage": 17,
+        "attack": 7,
+        "defense": 4.0,
+        "geometry": {
+          "distance": 1,
+          "cover": 0,
+          "range_penalty": 0,
+          "high": false,
+          "rubble_dn": 0,
+          "surround_positions": 1
+        }
+      },
+      {
+        "outcome": "defeat"
+      }
+    ],
+    "input_signature": "c329666add83a7cc3616cecd7772144d58b0ada1e642ab2297b74f102296f9f7"
+  }
+}

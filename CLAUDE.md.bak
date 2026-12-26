@@ -1,0 +1,15 @@
+# Claude Code：动态 TRPG 的主持与扩展
+
+最新用户决定优先：动态网页游戏是主体，常规操作由本地规则引擎直接执行。不要恢复“每个动作都要 AI 批准”的旧方案。不要重生成近似前端；先复制/备份，再修改真实代码。
+
+- 正式项目就是本目录。D:/web 原版不动；web-client 是已校验复制的工作副本，web/ 是停用的旧实现。
+- 每次干预先 `python -X utf8 tools/web_bridge.py context`，读当前游标、暂停标志、角色文件、待处理效果。不要打印 .env。
+- 玩家暂停后直接在本对话说即可；不要求他再填网页表单。网页不会自动唤醒 Claude Code。
+- 平常不要代替用户按回合操作；网页服务自动移动/攻击/扣弹/记账。你负责剧情、NPC意图、未定义用法、规则冲突和程序扩展。
+- 补丁使用项目内 JSON + `python -X utf8 tools/web_bridge.py apply 相对路径.json`，带唯一 ID、expected_revision、私有 reason、公开 narration。只有 written 才算写入完成。
+- 修改前先暂停 NPC。角色文件编辑会自动同步并暂停 NPC，保留位置与动作次数。核心 Python 文件编辑后重启服务；能力扩展 tools/game_extensions.py 每次动作重新加载；前端文件自动刷新。所有改动先保存副本，不覆盖无关 YAML/Markdown。
+- 新能力按玩家实际获得的能力扩展代码，再加入该卡 web_abilities。不要凭示例给真实角色添加闪现、闪电链，也不要把未知效果猜成确定规则。
+- 保留独立弹匣余弹，背包内选装备，不预设主副换位按钮。已取消预生成骰池；沿用 dice_engine 本地 d8，不把同一动作在 CLI 与网页重复结算。
+- 当前 active 玩家目录为空，不把任何 tests/ 下的测试人物或战斗搬进正式剧情。
+- 战斗结束自动保存并生成 runtime/web/handoffs。你继续原叙事、裁定掉落，用 story 事件确认交回。
+- 详细协议、状态位置和未实现规则见 tools/WEB_BRIDGE.md。不要把测试通过等同于整个游戏已经完成。

@@ -1,0 +1,20 @@
+{
+  "event": {
+    "id": "qa-68e6c0423d834bb59d871445d1868f15",
+    "expected_revision": 12,
+    "action": "advance",
+    "reason": "隔离浏览器验收；不影响正式剧情",
+    "narration": "【隔离验证】advance 已由本地 DM 裁决。",
+    "actor": "村民感染者F"
+  },
+  "receipt": {
+    "id": "qa-68e6c0423d834bb59d871445d1868f15",
+    "signature": "3f551cf0f45ffaa512a5ef58f1468486cab643ab5b190ed5268411489160a615",
+    "status": "written",
+    "at": "2026-11-04T22:13:26+08:00",
+    "action": "advance",
+    "narration": "【隔离验证】advance 已由本地 DM 裁决。",
+    "rolls": [],
+    "details": []
+  }
+}

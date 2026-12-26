@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "image-viewer": {
+      "type": "stdio",
+      "command": "cmd",
+      "args": [
+        "/c",
+        "npx",
+        "inchat-image-viewer-mcp"
+      ],
+      "env": {}
+    }
+  }
+}

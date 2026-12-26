@@ -1,0 +1,47 @@
+{
+  "event": {
+    "id": "npc-2947b40e206648d1a42aa0d294f73505",
+    "expected_revision": 8,
+    "actor": "村民感染者G",
+    "reason": "已声明 NPC 行为规则自动执行一个动作",
+    "narration": "村民感染者G 移动",
+    "action": "move",
+    "destination": [
+      3,
+      3
+    ]
+  },
+  "receipt": {
+    "id": "npc-2947b40e206648d1a42aa0d294f73505",
+    "signature": "d2addc25520491bcc7eb03e3683a79a32da9f8940ce01642facf394c3a5ad791",
+    "status": "written",
+    "at": "2026-11-04T22:54:07+08:00",
+    "action": "move",
+    "narration": "村民感染者G 移动",
+    "rolls": [],
+    "details": [
+      {
+        "actor": "村民感染者G",
+        "path": [
+          [
+            6,
+            2
+          ],
+          [
+            5,
+            3
+          ],
+          [
+            4,
+            3
+          ],
+          [
+            3,
+            3
+          ]
+        ],
+        "cost": 3
+      }
+    ]
+  }
+}

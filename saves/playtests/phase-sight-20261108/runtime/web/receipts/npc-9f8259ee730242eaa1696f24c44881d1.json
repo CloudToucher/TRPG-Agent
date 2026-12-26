@@ -1,0 +1,99 @@
+{
+  "event": {
+    "id": "npc-9f8259ee730242eaa1696f24c44881d1",
+    "expected_revision": 109,
+    "actor": "感染者03",
+    "reason": "已声明 NPC 行为规则自动执行一个动作",
+    "narration": "感染者03 · 尝试移动，实际前进 6 格",
+    "action": "move",
+    "destination": [
+      7,
+      15
+    ]
+  },
+  "receipt": {
+    "id": "npc-9f8259ee730242eaa1696f24c44881d1",
+    "signature": "0486aea76c026627faf6c2068d4958a2c8827fbf46f9e4495afbd00c5219a148",
+    "status": "written",
+    "at": "2026-11-08T01:44:53+08:00",
+    "action": "move",
+    "narration": "感染者03 · 尝试移动，实际前进 6 格",
+    "rolls": [],
+    "details": [
+      {
+        "actor": "感染者03",
+        "path": [
+          [
+            5,
+            12
+          ],
+          [
+            6,
+            12
+          ],
+          [
+            6,
+            13
+          ],
+          [
+            7,
+            13
+          ],
+          [
+            8,
+            13
+          ],
+          [
+            8,
+            14
+          ],
+          [
+            7,
+            15
+          ]
+        ],
+        "cost": 6,
+        "costs": [
+          "sub",
+          "main"
+        ],
+        "intended_destination": [
+          7,
+          15
+        ],
+        "stopped": "",
+        "intended_path": [
+          [
+            5,
+            12
+          ],
+          [
+            6,
+            12
+          ],
+          [
+            6,
+            13
+          ],
+          [
+            7,
+            13
+          ],
+          [
+            8,
+            13
+          ],
+          [
+            8,
+            14
+          ],
+          [
+            7,
+            15
+          ]
+        ],
+        "expected_cost": 6
+      }
+    ]
+  }
+}

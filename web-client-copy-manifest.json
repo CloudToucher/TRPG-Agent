@@ -1,0 +1,57 @@
+[
+  {
+    "path": ".gitignore",
+    "sha256": "526A59AEA6590BB788358C994B22B4C5D74A97D81B8B50C53E662C2B3DDCA291",
+    "bytes": 44
+  },
+  {
+    "path": "index.html",
+    "sha256": "9EE6705176D49248FC8FB23F8878BB08BE8330E38DC5D36824DD7D2804C06374",
+    "bytes": 528
+  },
+  {
+    "path": "package-lock.json",
+    "sha256": "9DE5AD1D1C81E4B01198E84664E6CC6098DE2F9E70903085B886091DEA6B3C5E",
+    "bytes": 26794
+  },
+  {
+    "path": "package.json",
+    "sha256": "7A60F0791D6B85A7947923C475DB78287F3ADB82DB2D1E2150F60D077B5B505F",
+    "bytes": 406
+  },
+  {
+    "path": "public\\favicon.svg",
+    "sha256": "DF2CFE3C46338FFE1C1E0E5E0127EA6D7A5F34DDD1FB54F8E1558C2FCC288158",
+    "bytes": 217
+  },
+  {
+    "path": "scripts\\verify-browser.mjs",
+    "sha256": "BB1AFC782C0A9444AC728308684935316CBC431C3A78A2390C1D36298A05BFBB",
+    "bytes": 16789
+  },
+  {
+    "path": "src\\game.js",
+    "sha256": "AA6D151AA25EA347A3263D477AE99176E42DCA2BF59849F2997D162A458A606A",
+    "bytes": 3994
+  },
+  {
+    "path": "src\\main.js",
+    "sha256": "FC1667B88A86136F9DB9664F73E85C89B4134BB24E3FD864C2E4F7EEA382B487",
+    "bytes": 26629
+  },
+  {
+    "path": "src\\scene.js",
+    "sha256": "7E730E57D55B25B0567DA5749AE25ED3B21C125A77542FFBF23268BD10412253",
+    "bytes": 23640
+  },
+  {
+    "path": "src\\style.css",
+    "sha256": "F7262DCB0E7C416D9C331CCE5C06CB8E93FE1571BED6E6A1BDE50660194EF206",
+    "bytes": 23189
+  },
+  {
+    "path": "tests\\game.test.js",
+    "sha256": "5A40E440645BC20869F658B7B292DA87D05221F6F8E421DF3AA68E5E02F4B942",
+    "bytes": 2657
+  }
+]

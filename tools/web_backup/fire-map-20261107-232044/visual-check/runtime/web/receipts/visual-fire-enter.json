@@ -1,0 +1,111 @@
+{
+  "event": {
+    "id": "visual-fire-enter",
+    "expected_revision": 3,
+    "action": "move",
+    "actor": "三军",
+    "_input_signature": "dd19dc2f27f312a21c08cf9f87885138dafd38c971185f5cdb08283765fb9572",
+    "reason": "网页玩家操作；按已实现规则执行",
+    "narration": "三军 · 尝试移动，实际前进 1 格",
+    "destination": [
+      6,
+      8
+    ]
+  },
+  "receipt": {
+    "id": "visual-fire-enter",
+    "signature": "cc033ef8b1ea0e3b79c72d47fa13716efeb967e7020ae82b13f5269196a0cff2",
+    "status": "written",
+    "at": "2026-11-07T23:34:43+08:00",
+    "action": "move",
+    "narration": "三军 · 尝试移动，实际前进 1 格",
+    "rolls": [
+      {
+        "expr_raw": "2d8 | 三军 进入火区灼伤",
+        "expr_resolved": "(2)d8 = 2d8",
+        "label": "三军 进入火区灼伤",
+        "dice_count": 2,
+        "rolls": [
+          4,
+          4
+        ],
+        "explodes": [],
+        "all_rolls": [
+          4,
+          4
+        ],
+        "total": 8,
+        "breakdown": "4+4=8",
+        "crits_count": 0,
+        "fumbles_count": 0,
+        "is_crit": false,
+        "is_fumble": false,
+        "dn": null,
+        "check_result": null,
+        "pool_remaining": null,
+        "warning": null,
+        "source": "local_formula_d8",
+        "evaluated_total": 8,
+        "policy": "sum"
+      }
+    ],
+    "details": [
+      {
+        "entity": "三军",
+        "field": "hp",
+        "old": 23,
+        "new": 15,
+        "max": 23
+      },
+      {
+        "environment_hits": [
+          {
+            "target": "三军",
+            "target_name": "三军",
+            "damage": 8,
+            "effect": "fire",
+            "phase": "enter",
+            "position": [
+              6,
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "actor": "三军",
+        "path": [
+          [
+            6,
+            9
+          ],
+          [
+            6,
+            8
+          ]
+        ],
+        "cost": 1,
+        "costs": [
+          "main"
+        ],
+        "intended_destination": [
+          6,
+          8
+        ],
+        "stopped": "",
+        "intended_path": [
+          [
+            6,
+            9
+          ],
+          [
+            6,
+            8
+          ]
+        ],
+        "expected_cost": 1
+      }
+    ],
+    "input_signature": "dd19dc2f27f312a21c08cf9f87885138dafd38c971185f5cdb08283765fb9572"
+  }
+}

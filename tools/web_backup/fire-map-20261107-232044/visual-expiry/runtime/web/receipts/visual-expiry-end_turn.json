@@ -1,0 +1,77 @@
+{
+  "event": {
+    "id": "visual-expiry-end_turn",
+    "expected_revision": 3,
+    "action": "end_turn",
+    "actor": "三军",
+    "_input_signature": "74485fac8e36005ef5b8980522bcdcc5a0d458d98e9caae5e43222790e91e7d3",
+    "reason": "网页玩家操作；按已实现规则执行",
+    "narration": "三军 · 结束回合",
+    "durations_resolved": true
+  },
+  "receipt": {
+    "id": "visual-expiry-end_turn",
+    "signature": "c9491ad0502a5c709e9632b97c68b6305d3de4dc1e4caaf1770f0e432da7945a",
+    "status": "written",
+    "at": "2026-11-07T23:38:06+08:00",
+    "action": "end_turn",
+    "narration": "三军 · 结束回合",
+    "rolls": [
+      {
+        "expr_raw": "1d8 | 三军 火区回合末灼伤",
+        "expr_resolved": "(1)d8 = 1d8",
+        "label": "三军 火区回合末灼伤",
+        "dice_count": 1,
+        "rolls": [
+          4
+        ],
+        "explodes": [],
+        "all_rolls": [
+          4
+        ],
+        "total": 4,
+        "breakdown": "4=4",
+        "crits_count": 0,
+        "fumbles_count": 0,
+        "is_crit": false,
+        "is_fumble": false,
+        "dn": null,
+        "check_result": null,
+        "pool_remaining": null,
+        "warning": null,
+        "source": "local_formula_d8",
+        "evaluated_total": 4,
+        "policy": "sum"
+      }
+    ],
+    "details": [
+      {
+        "entity": "三军",
+        "field": "hp",
+        "old": 15,
+        "new": 11,
+        "max": 23
+      },
+      {
+        "environment_hits": [
+          {
+            "target": "三军",
+            "target_name": "三军",
+            "damage": 4,
+            "effect": "fire",
+            "phase": "end_turn",
+            "position": [
+              6,
+              10
+            ]
+          }
+        ]
+      },
+      {
+        "zone_expired": "qa-fire",
+        "effect": "fire"
+      }
+    ],
+    "input_signature": "74485fac8e36005ef5b8980522bcdcc5a0d458d98e9caae5e43222790e91e7d3"
+  }
+}

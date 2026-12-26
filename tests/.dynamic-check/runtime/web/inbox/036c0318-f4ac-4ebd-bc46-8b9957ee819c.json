@@ -1,0 +1,14 @@
+{
+  "id": "036c0318-f4ac-4ebd-bc46-8b9957ee819c",
+  "kind": "free",
+  "text": "服务中断验证：这条便条只应出现一次。",
+  "payload": {},
+  "card_revision": "53ddb60e5160838344f736558be95134ace34fc5dc9df5b4e0d3d18b768df327",
+  "combat_id": "dynamic-browser-start",
+  "turn": 4,
+  "viewer": "验证角色",
+  "status": "waiting_dm",
+  "signature": "4577af61e0292b508cd7474b2fe2717370bfab781ba351b3c4d58bde7775ee8f",
+  "created_at": "2026-11-04T22:57:05+08:00",
+  "submitted_revision": 12
+}

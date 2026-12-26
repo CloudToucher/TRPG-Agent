@@ -1,0 +1,71 @@
+{
+  "event": {
+    "id": "npc-bf2deef3c03a4da8b39e4aeb5114639b",
+    "expected_revision": 33,
+    "actor": "感染者10",
+    "reason": "已声明 NPC 行为规则自动执行一个动作",
+    "narration": "感染者10 结束回合",
+    "action": "end_turn",
+    "durations_resolved": true
+  },
+  "receipt": {
+    "id": "npc-bf2deef3c03a4da8b39e4aeb5114639b",
+    "signature": "5c82bbb5b41eb48d997576faadfa48c4699257928a98bf65a9b1f5496e1b856e",
+    "status": "written",
+    "at": "2026-11-07T23:54:56+08:00",
+    "action": "end_turn",
+    "narration": "感染者10 结束回合",
+    "rolls": [
+      {
+        "expr_raw": "1d8 | 感染者10 火区回合末灼伤",
+        "expr_resolved": "(1)d8 = 1d8",
+        "label": "感染者10 火区回合末灼伤",
+        "dice_count": 1,
+        "rolls": [
+          3
+        ],
+        "explodes": [],
+        "all_rolls": [
+          3
+        ],
+        "total": 3,
+        "breakdown": "3=3",
+        "crits_count": 0,
+        "fumbles_count": 0,
+        "is_crit": false,
+        "is_fumble": false,
+        "dn": null,
+        "check_result": null,
+        "pool_remaining": null,
+        "warning": null,
+        "source": "local_formula_d8",
+        "evaluated_total": 3,
+        "policy": "sum"
+      }
+    ],
+    "details": [
+      {
+        "entity": "感染者10",
+        "field": "hp",
+        "old": 14,
+        "new": 11,
+        "max": 17
+      },
+      {
+        "environment_hits": [
+          {
+            "target": "感染者10",
+            "target_name": "感染者10",
+            "damage": 3,
+            "effect": "fire",
+            "phase": "end_turn",
+            "position": [
+              7,
+              5
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

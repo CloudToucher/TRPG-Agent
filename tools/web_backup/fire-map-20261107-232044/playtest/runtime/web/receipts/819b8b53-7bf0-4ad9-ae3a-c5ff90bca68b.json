@@ -1,0 +1,165 @@
+{
+  "event": {
+    "id": "819b8b53-7bf0-4ad9-ae3a-c5ff90bca68b",
+    "expected_revision": 4,
+    "action": "attack",
+    "actor": "三军",
+    "_input_signature": "f6ae2adb3a985a62f50469d4ae087d1b2935f78cffbb22dd59661ff4e77a2d51",
+    "reason": "网页玩家操作；按已实现规则执行",
+    "narration": "三军 · 单发 → 感染者02；消耗 1 发，检定 23 / 防御 20，命中，伤害 10",
+    "target": "感染者02",
+    "fire_mode": "single",
+    "kind": "rifle",
+    "defense": "evade"
+  },
+  "receipt": {
+    "id": "819b8b53-7bf0-4ad9-ae3a-c5ff90bca68b",
+    "signature": "b0547708323c774941198343e71970d3a7f624b84496135c765fa7c20f8c21f6",
+    "status": "written",
+    "at": "2026-11-07T23:19:09+08:00",
+    "action": "attack",
+    "narration": "三军 · 单发 → 感染者02；消耗 1 发，检定 23 / 防御 20，命中，伤害 10",
+    "rolls": [
+      {
+        "expr_raw": "5d8 | 三军→感染者02 命中",
+        "expr_resolved": "(5)d8 = 5d8",
+        "label": "三军→感染者02 命中",
+        "dice_count": 5,
+        "rolls": [
+          4,
+          3,
+          6,
+          5,
+          5
+        ],
+        "explodes": [],
+        "all_rolls": [
+          4,
+          3,
+          6,
+          5,
+          5
+        ],
+        "total": 23,
+        "breakdown": "4+3+6+5+5=23",
+        "crits_count": 0,
+        "fumbles_count": 0,
+        "is_crit": false,
+        "is_fumble": false,
+        "dn": null,
+        "check_result": null,
+        "pool_remaining": null,
+        "warning": null,
+        "source": "local_formula_d8",
+        "evaluated_total": 23,
+        "policy": "sum"
+      },
+      {
+        "expr_raw": "3d8 | 感染者02 evade",
+        "expr_resolved": "(3)d8 = 3d8",
+        "label": "感染者02 evade",
+        "dice_count": 3,
+        "rolls": [
+          8,
+          2,
+          5
+        ],
+        "explodes": [
+          {
+            "index": 0,
+            "trigger": 8,
+            "bonus_roll": 5
+          }
+        ],
+        "all_rolls": [
+          8,
+          2,
+          5,
+          5
+        ],
+        "total": 20,
+        "breakdown": "8+2+5+5(追骰)=20",
+        "crits_count": 1,
+        "fumbles_count": 0,
+        "is_crit": false,
+        "is_fumble": false,
+        "dn": null,
+        "check_result": null,
+        "pool_remaining": null,
+        "warning": null,
+        "source": "local_formula_d8",
+        "evaluated_total": 20,
+        "policy": "sum"
+      },
+      {
+        "expr_raw": "3d8 | 三军→感染者02 伤害",
+        "expr_resolved": "(3)d8 = 3d8",
+        "label": "三军→感染者02 伤害",
+        "dice_count": 3,
+        "rolls": [
+          1,
+          5,
+          4
+        ],
+        "explodes": [],
+        "all_rolls": [
+          1,
+          5,
+          4
+        ],
+        "total": 10,
+        "breakdown": "1+5+4=10",
+        "crits_count": 0,
+        "fumbles_count": 1,
+        "is_crit": false,
+        "is_fumble": false,
+        "dn": null,
+        "check_result": null,
+        "pool_remaining": null,
+        "warning": null,
+        "source": "local_formula_d8",
+        "evaluated_total": 10,
+        "policy": "sum"
+      }
+    ],
+    "details": [
+      {
+        "entity": "三军",
+        "field": "equipment.ammo.current_mag",
+        "old": 60,
+        "new": 59,
+        "max": null
+      },
+      {
+        "fire_mode": "single",
+        "rounds": 1,
+        "costs": [
+          "main"
+        ],
+        "damage_policy": "firearms-v1"
+      },
+      {
+        "entity": "感染者02",
+        "field": "hp",
+        "old": 17,
+        "new": 7,
+        "max": 17
+      },
+      {
+        "hit": true,
+        "damage": 10,
+        "attack": 23,
+        "defense": 20,
+        "geometry": {
+          "distance": 3,
+          "cover": 0,
+          "range_penalty": 0,
+          "high": false,
+          "rubble_dn": 0,
+          "surround_positions": 0
+        }
+      }
+    ],
+    "input_signature": "f6ae2adb3a985a62f50469d4ae087d1b2935f78cffbb22dd59661ff4e77a2d51"
+  }
+}

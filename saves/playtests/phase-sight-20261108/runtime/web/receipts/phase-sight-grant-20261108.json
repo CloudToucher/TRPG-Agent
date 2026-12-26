@@ -1,0 +1,27 @@
+{
+  "event": {
+    "id": "phase-sight-grant-20261108",
+    "expected_revision": 142,
+    "action": "patch",
+    "reason": "用户授权在隔离副本试用；只授予能力，保留回合与资源",
+    "narration": "穿墙感知已加入构式，可在当前回合自由施放。",
+    "markdown": [
+      {
+        "path": "characters/active/三军.md",
+        "sha256": "656e0bc14bcb0248c67b0778fd51342d739ffb29067c717878e93c0249d9d724",
+        "find": "---\r\nid: 三军\r\nstats:\r\n  str: 3\r\n  agi: 3\r\n  con: 3\r\n  per: 3\r\n  int: 3\r\n  wil: 3\r\n  hp: 16\r\n  hp_max: 23\r\n  sp: 0\r\n  sp_max: 0\r\n  ep: 15\r\n  ep_max: 15\r\n  pp: 0\r\nskills:\r\n  melee: 0\r\n  shoot: 3\r\n  evade: 1\r\n  block: 0\r\n  first_aid: 0\r\n  search: 0\r\n  stealth: 0\r\n  survive: 1\r\n  lockpick: 0\r\n  mechanic: 0\r\n  electronic: 0\r\n  medicine: 0\r\n  knowledge: 0\r\n  persuade: 0\r\n  intimidate: 0\r\n  insight: 0\r\n  construct: 0\r\nequipment:\r\n  weapon: AR-15\r\n  kind: rifle\r\n  base_dmg: 4\r\n  armor: 0\r\n  firearm:\r\n    action: semi\r\n    needs_cycle: false\r\n    jammed: false\r\n  ammo:\r\n    current_mag: 56\r\n    mag_capacity: 60\r\n    magazines:\r\n    - 60\r\n    - 60\r\n    spare_mags: 2\r\n  sidearm:\r\n    weapon: 9mm手枪\r\n    kind: pistol\r\n    base_dmg: 3\r\n    armor: 0\r\n    firearm:\r\n      action: semi\r\n      needs_cycle: false\r\n      jammed: false\r\n    ammo:\r\n      current_mag: 15\r\n      mag_capacity: 15\r\n      magazines: []\r\n      spare_mags: 0\r\ntier: 0\r\nxp: 0\r\nweb_status: []\r\nweb_visual:\r\n  model: kun\r\n---\r\n\r\n# 三军\r\n\r\n## 基本信息\r\n\r\n| 项目 | 内容 |\r\n|---|---|\r\n| 姓名 | 三军 |\r\n| 控制者 | 三军 |\r\n\r\n## 物品栏\r\n\r\n| 物品 | 数量 | 重量 | 备注 |\r\n|---|---:|---|---|\r\n| 手雷 | 0 | — | 破片手雷 |\r\n| 燃烧瓶 | 0 | — | 自制燃烧瓶 |\r\n",
+        "replace": "---\r\nid: 三军\r\nstats:\r\n  str: 3\r\n  agi: 3\r\n  con: 3\r\n  per: 3\r\n  int: 3\r\n  wil: 3\r\n  hp: 16\r\n  hp_max: 23\r\n  sp: 0\r\n  sp_max: 0\r\n  ep: 15\r\n  ep_max: 15\r\n  pp: 0\r\nskills:\r\n  melee: 0\r\n  shoot: 3\r\n  evade: 1\r\n  block: 0\r\n  first_aid: 0\r\n  search: 0\r\n  stealth: 0\r\n  survive: 1\r\n  lockpick: 0\r\n  mechanic: 0\r\n  electronic: 0\r\n  medicine: 0\r\n  knowledge: 0\r\n  persuade: 0\r\n  intimidate: 0\r\n  insight: 0\r\n  construct: 0\r\nequipment:\r\n  weapon: AR-15\r\n  kind: rifle\r\n  base_dmg: 4\r\n  armor: 0\r\n  firearm:\r\n    action: semi\r\n    needs_cycle: false\r\n    jammed: false\r\n  ammo:\r\n    current_mag: 56\r\n    mag_capacity: 60\r\n    magazines:\r\n    - 60\r\n    - 60\r\n    spare_mags: 2\r\n  sidearm:\r\n    weapon: 9mm手枪\r\n    kind: pistol\r\n    base_dmg: 3\r\n    armor: 0\r\n    firearm:\r\n      action: semi\r\n      needs_cycle: false\r\n      jammed: false\r\n    ammo:\r\n      current_mag: 15\r\n      mag_capacity: 15\r\n      magazines: []\r\n      spare_mags: 0\r\ntier: 0\r\nxp: 0\r\nweb_status: []\r\nweb_visual:\r\n  model: kun\nweb_abilities: [phase_sight]\r\n---\r\n\r\n# 三军\r\n\r\n## 基本信息\r\n\r\n| 项目 | 内容 |\r\n|---|---|\r\n| 姓名 | 三军 |\r\n| 控制者 | 三军 |\r\n\r\n## 物品栏\r\n\r\n| 物品 | 数量 | 重量 | 备注 |\r\n|---|---:|---|---|\r\n| 手雷 | 0 | — | 破片手雷 |\r\n| 燃烧瓶 | 0 | — | 自制燃烧瓶 |\r\n"
+      }
+    ]
+  },
+  "receipt": {
+    "id": "phase-sight-grant-20261108",
+    "signature": "59a4911a843627de24f92eba2b66224a9ab2874b83ac8a17edcb97b72070759f",
+    "status": "written",
+    "at": "2026-11-08T21:11:42+08:00",
+    "action": "patch",
+    "narration": "穿墙感知已加入构式，可在当前回合自由施放。",
+    "rolls": [],
+    "details": []
+  }
+}

@@ -1,0 +1,1 @@
+{"id": "qa-baf1f650dd4848d6a116a60b6680dd80", "expected_revision": 13, "action": "move", "reason": "隔离浏览器验收；不影响正式剧情", "narration": "【隔离验证】move 已由本地 DM 裁决。", "actor": "村民感染者G", "destination": [7, 4]}

@@ -1,0 +1,40 @@
+{
+  "event": {
+    "id": "qa-403ef7856a5a4cb5bbfe634c4049dd95",
+    "expected_revision": 4,
+    "action": "move",
+    "reason": "隔离浏览器验收；不影响正式剧情",
+    "narration": "【隔离验证】move 已由本地 DM 裁决。",
+    "actor": "验证角色",
+    "request_id": "3a15ccce-5f1f-4ac8-9617-fc0bd5250242",
+    "destination": [
+      3,
+      3
+    ]
+  },
+  "receipt": {
+    "id": "qa-403ef7856a5a4cb5bbfe634c4049dd95",
+    "signature": "a49573221ced753b260a47e7567ce928ddb4c2b1d98783e803ea3360ea7c34cb",
+    "status": "written",
+    "at": "2026-11-04T22:11:44+08:00",
+    "action": "move",
+    "narration": "【隔离验证】move 已由本地 DM 裁决。",
+    "rolls": [],
+    "details": [
+      {
+        "cost": 1,
+        "path": [
+          [
+            3,
+            4
+          ],
+          [
+            3,
+            3
+          ]
+        ],
+        "warnings": []
+      }
+    ]
+  }
+}

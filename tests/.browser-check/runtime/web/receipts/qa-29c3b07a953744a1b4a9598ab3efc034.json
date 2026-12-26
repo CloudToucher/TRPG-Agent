@@ -1,0 +1,20 @@
+{
+  "event": {
+    "id": "qa-29c3b07a953744a1b4a9598ab3efc034",
+    "expected_revision": 5,
+    "action": "reply",
+    "reason": "隔离浏览器验收；不影响正式剧情",
+    "narration": "【隔离验证】reply 已由本地 DM 裁决。",
+    "request_id": "342aa6c8-d5b6-4d38-8515-1f6cf2f630d0"
+  },
+  "receipt": {
+    "id": "qa-29c3b07a953744a1b4a9598ab3efc034",
+    "signature": "a45cf2a6cfd3cc83373ab5ed62f66e84f1a078881982e82c3bdd470f4c3de724",
+    "status": "written",
+    "at": "2026-11-04T22:11:44+08:00",
+    "action": "reply",
+    "narration": "【隔离验证】reply 已由本地 DM 裁决。",
+    "rolls": [],
+    "details": []
+  }
+}

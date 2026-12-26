@@ -1,0 +1,74 @@
+{
+  "event": {
+    "id": "npc-a93115a1204a4e2fba89b711c2368a9d",
+    "expected_revision": 42,
+    "actor": "感染者15",
+    "reason": "已声明 NPC 行为规则自动执行一个动作",
+    "narration": "感染者15 · 尝试移动，实际前进 3 格",
+    "action": "move",
+    "destination": [
+      6,
+      2
+    ]
+  },
+  "receipt": {
+    "id": "npc-a93115a1204a4e2fba89b711c2368a9d",
+    "signature": "215f1e9e74e44d3b8d7bfed9cdd93fb75af6ceff4c0ddccaa876d5f5c38d8ca4",
+    "status": "written",
+    "at": "2026-11-07T23:55:08+08:00",
+    "action": "move",
+    "narration": "感染者15 · 尝试移动，实际前进 3 格",
+    "rolls": [],
+    "details": [
+      {
+        "actor": "感染者15",
+        "path": [
+          [
+            6,
+            -1
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            6,
+            2
+          ]
+        ],
+        "cost": 3,
+        "costs": [
+          "sub"
+        ],
+        "intended_destination": [
+          6,
+          2
+        ],
+        "stopped": "",
+        "intended_path": [
+          [
+            6,
+            -1
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            6,
+            2
+          ]
+        ],
+        "expected_cost": 3
+      }
+    ]
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "event": {
+    "id": "sanjun-rules-ready-20261107",
+    "expected_revision": 3,
+    "action": "sync",
+    "reason": "试玩前对齐既定2d8感染者伤害；倒地个体让出通路；未重置任何行动",
+    "narration": "墙壁间传来指节的刮擦声。"
+  },
+  "receipt": {
+    "id": "sanjun-rules-ready-20261107",
+    "signature": "fdf7dc32c690ee2b2eed50b2a4f606c9222b83b37d091603cbf9968067e46421",
+    "status": "written",
+    "at": "2026-11-07T23:14:27+08:00",
+    "action": "sync",
+    "narration": "墙壁间传来指节的刮擦声。",
+    "rolls": [],
+    "details": []
+  }
+}

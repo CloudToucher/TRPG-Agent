@@ -1,0 +1,117 @@
+{
+  "event": {
+    "id": "npc-6fc4bdbfe0da43e5aa2d9dbb8b422500",
+    "expected_revision": 99,
+    "actor": "感染者20",
+    "reason": "已声明 NPC 行为规则自动执行一个动作",
+    "narration": "感染者20 结束回合",
+    "action": "end_turn",
+    "durations_resolved": true
+  },
+  "receipt": {
+    "id": "npc-6fc4bdbfe0da43e5aa2d9dbb8b422500",
+    "signature": "947edaab010974a6688b2f08a15be14ced9bf36a2c51989b047fa29df900627b",
+    "status": "written",
+    "at": "2026-11-08T00:20:15+08:00",
+    "action": "end_turn",
+    "narration": "感染者20 结束回合",
+    "rolls": [
+      {
+        "expr_raw": "1d8 | 感染者20 火区回合末灼伤",
+        "expr_resolved": "(1)d8 = 1d8",
+        "label": "感染者20 火区回合末灼伤",
+        "dice_count": 1,
+        "rolls": [
+          8
+        ],
+        "explodes": [
+          {
+            "index": 0,
+            "trigger": 8,
+            "bonus_roll": 4
+          }
+        ],
+        "all_rolls": [
+          8,
+          4
+        ],
+        "total": 12,
+        "breakdown": "8+4(追骰)=12",
+        "crits_count": 1,
+        "fumbles_count": 0,
+        "is_crit": false,
+        "is_fumble": false,
+        "dn": null,
+        "check_result": null,
+        "pool_remaining": null,
+        "warning": null,
+        "source": "local_formula_d8",
+        "evaluated_total": 12,
+        "policy": "sum"
+      },
+      {
+        "expr_raw": "4d8 vs DN12 | 感染者20 濒死",
+        "expr_resolved": "(4)d8 = 4d8",
+        "label": "感染者20 濒死",
+        "dice_count": 4,
+        "rolls": [
+          6,
+          8,
+          5,
+          2
+        ],
+        "explodes": [
+          {
+            "index": 1,
+            "trigger": 8,
+            "bonus_roll": 3
+          }
+        ],
+        "all_rolls": [
+          6,
+          8,
+          5,
+          2,
+          3
+        ],
+        "total": 24,
+        "breakdown": "6+8+5+2+3(追骰)=24",
+        "crits_count": 1,
+        "fumbles_count": 0,
+        "is_crit": false,
+        "is_fumble": false,
+        "dn": 12,
+        "check_result": "完美",
+        "pool_remaining": null,
+        "warning": null,
+        "source": "local_formula_d8",
+        "evaluated_total": 24,
+        "policy": "sum"
+      }
+    ],
+    "details": [
+      {
+        "entity": "感染者20",
+        "field": "hp",
+        "old": 10,
+        "new": -2,
+        "max": 17
+      },
+      {
+        "environment_hits": [
+          {
+            "target": "感染者20",
+            "target_name": "感染者20",
+            "damage": 12,
+            "effect": "fire",
+            "phase": "end_turn",
+            "position": [
+              7,
+              5
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

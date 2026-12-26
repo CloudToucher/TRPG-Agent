@@ -1,0 +1,1170 @@
+{
+  "schema": 1,
+  "revision": 22,
+  "viewer": "验证角色",
+  "scene": "隔离验证 · 街道战术桌",
+  "narration": "【隔离验证】reload 已由本地 DM 裁决。",
+  "mode": "combat",
+  "units": {
+    "验证角色": {
+      "id": "验证角色",
+      "name": "验证角色",
+      "controller": "[玩家名]",
+      "role": "[前排/远程/侦查/支援/谈判]",
+      "stats": {
+        "agi": 5,
+        "con": 4,
+        "ep": 20,
+        "ep_max": 20,
+        "hp": 29,
+        "hp_max": 29,
+        "int": 1,
+        "per": 4,
+        "pp": 0,
+        "sp": 4,
+        "sp_max": 4,
+        "str": 4,
+        "wil": 1
+      },
+      "skills": {
+        "block": 1,
+        "construct": 0,
+        "evade": 1,
+        "first_aid": 1,
+        "melee": 2,
+        "shoot": 2
+      },
+      "equipment": {
+        "ammo": {
+          "current_mag": 8,
+          "mag_capacity": 8,
+          "magazines": [
+            2,
+            2
+          ],
+          "spare_mags": 2
+        },
+        "armor": 0,
+        "base_dmg": 3,
+        "weapon": ".45ACP手枪"
+      },
+      "tier": 0,
+      "inventory": [
+        {
+          "name": "瓶装水",
+          "quantity": 2,
+          "weight": "",
+          "note": "",
+          "row": 2902,
+          "item_id": "44bc85155f99eaad"
+        },
+        {
+          "name": "罐头食物",
+          "quantity": 1,
+          "weight": "",
+          "note": "",
+          "row": 2919,
+          "item_id": "86442843e4ecc888"
+        },
+        {
+          "name": "绷带",
+          "quantity": 2,
+          "weight": "",
+          "note": "",
+          "row": 2937,
+          "item_id": "4a985452a474f28e"
+        }
+      ],
+      "load_limit": 20,
+      "equipment_rows": [
+        [
+          "栏位",
+          "武器名",
+          "基础骰数",
+          "特性",
+          "耐久"
+        ],
+        [
+          "主武器",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "栏位",
+          "防具名",
+          "护甲骰数(DM裁量)",
+          "特性",
+          "耐久"
+        ],
+        [
+          "身体",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "status_rows": [
+        [
+          "状态项",
+          "当前"
+        ],
+        [
+          "感染值",
+          "0/10"
+        ],
+        [
+          "饥饿等级",
+          "0/4"
+        ],
+        [
+          "口渴等级",
+          "0/4"
+        ],
+        [
+          "经验值",
+          "0"
+        ],
+        [
+          "等级",
+          "1"
+        ],
+        [
+          "效果名",
+          "来源",
+          "具体效果",
+          "剩余轮数",
+          "结束时"
+        ],
+        [
+          "（无活跃效果）",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "status": [],
+      "revision": "53ddb60e5160838344f736558be95134ace34fc5dc9df5b4e0d3d18b768df327",
+      "path": "characters/active/验证角色.md",
+      "type": "player",
+      "side": "party",
+      "position": [
+        3,
+        3
+      ],
+      "disclose": [],
+      "known_info": "",
+      "group": null,
+      "speed": 3,
+      "removed": false,
+      "initiative": 124,
+      "actions": {
+        "main": 1,
+        "sub": 0,
+        "reaction": 1,
+        "movement": 0,
+        "move_started": false
+      }
+    },
+    "村民感染者F": {
+      "id": "村民感染者F",
+      "name": "村民感染者F",
+      "controller": "未标注",
+      "role": "",
+      "stats": {
+        "str": 3,
+        "agi": 2,
+        "con": 3,
+        "per": 2,
+        "int": 1,
+        "wil": 1,
+        "hp": -29,
+        "hp_max": 13,
+        "sp": 0,
+        "sp_max": 0,
+        "ep": 0,
+        "ep_max": 0,
+        "pp": 0
+      },
+      "skills": {
+        "melee": 0,
+        "shoot": 0,
+        "evade": 0,
+        "block": 0
+      },
+      "equipment": {
+        "weapon": "扑击",
+        "base_dmg": 1,
+        "armor": 0
+      },
+      "tier": 1,
+      "inventory": [],
+      "load_limit": 15,
+      "equipment_rows": [],
+      "status_rows": [],
+      "status": [],
+      "revision": "ba2f1d0c150f64899f78964c55655c4a0c1a2002b5f2b4082edb802e20c6124a",
+      "path": "assets/active_enemies/村民感染者F.md",
+      "type": "enemy",
+      "side": "enemy",
+      "position": [
+        6,
+        3
+      ],
+      "disclose": [
+        "hp"
+      ],
+      "known_info": "",
+      "group": "村民感染者",
+      "speed": 3,
+      "removed": false,
+      "initiative": 5,
+      "actions": {
+        "main": 1,
+        "sub": 1,
+        "reaction": 1,
+        "movement": 2,
+        "move_started": false
+      }
+    },
+    "村民感染者G": {
+      "id": "村民感染者G",
+      "name": "村民感染者G",
+      "controller": "未标注",
+      "role": "",
+      "stats": {
+        "str": 3,
+        "agi": 2,
+        "con": 3,
+        "per": 2,
+        "int": 1,
+        "wil": 1,
+        "hp": 13,
+        "hp_max": 13,
+        "sp": 0,
+        "sp_max": 0,
+        "ep": 0,
+        "ep_max": 0,
+        "pp": 0
+      },
+      "skills": {
+        "melee": 0,
+        "shoot": 0,
+        "evade": 0,
+        "block": 0
+      },
+      "equipment": {
+        "weapon": "扑击",
+        "base_dmg": 1,
+        "armor": 0
+      },
+      "tier": 1,
+      "inventory": [],
+      "load_limit": 15,
+      "equipment_rows": [],
+      "status_rows": [],
+      "status": [],
+      "revision": "6b4f7323bf9ec3fa64b6f31c71174c7137d161dbf8dd35e8724c30adc58523ac",
+      "path": "assets/active_enemies/村民感染者G.md",
+      "type": "enemy",
+      "side": "enemy",
+      "position": [
+        7,
+        4
+      ],
+      "disclose": [],
+      "known_info": "",
+      "group": "村民感染者",
+      "speed": 3,
+      "removed": false,
+      "initiative": 5,
+      "actions": {
+        "main": 1,
+        "sub": 0,
+        "reaction": 1,
+        "movement": 2,
+        "move_started": true
+      }
+    }
+  },
+  "board": {
+    "cols": 17,
+    "rows": 13,
+    "terrain": {
+      "5,3": {
+        "type": "cover"
+      },
+      "5,4": {
+        "type": "wall"
+      },
+      "6,4": {
+        "type": "rubble"
+      },
+      "3,2": {
+        "type": "high"
+      },
+      "4,5": {
+        "type": "difficult"
+      },
+      "9,3": {
+        "type": "fire"
+      }
+    }
+  },
+  "combat": {
+    "id": "browser-start-0001",
+    "order": [
+      "验证角色",
+      "村民感染者F",
+      "村民感染者G"
+    ],
+    "cursor": 0,
+    "round": 2,
+    "turn": 4,
+    "paused": false,
+    "pending_effects": [],
+    "attackers": {}
+  },
+  "requests": {
+    "3a15ccce-5f1f-4ac8-9617-fc0bd5250242": {
+      "id": "3a15ccce-5f1f-4ac8-9617-fc0bd5250242",
+      "kind": "action",
+      "text": "移动 → 3,3",
+      "payload": {
+        "action": "move",
+        "destination": [
+          3,
+          3
+        ]
+      },
+      "card_revision": "8e57166afe56dd105253108ad0dded0f43952e0f1c38f54f24e92b48ac16911a",
+      "combat_id": "browser-start-0001",
+      "turn": 1,
+      "viewer": "验证角色",
+      "status": "written",
+      "signature": "e1f1368584fb2830f355d864b99d396d7aae03ff59375b4360ab60a39567f732",
+      "created_at": "2026-11-04T22:11:02+08:00",
+      "submitted_revision": 2,
+      "reply": "【隔离验证】move 已由本地 DM 裁决。",
+      "event_id": "qa-403ef7856a5a4cb5bbfe634c4049dd95"
+    },
+    "342aa6c8-d5b6-4d38-8515-1f6cf2f630d0": {
+      "id": "342aa6c8-d5b6-4d38-8515-1f6cf2f630d0",
+      "kind": "free",
+      "text": "隔离验证：暂停时询问环境，不消耗行动。",
+      "payload": {},
+      "card_revision": "8e57166afe56dd105253108ad0dded0f43952e0f1c38f54f24e92b48ac16911a",
+      "combat_id": "browser-start-0001",
+      "turn": 1,
+      "viewer": "验证角色",
+      "status": "written",
+      "signature": "c0b7fcbf33657a4710271ab10723bb09eb0ffa97f70bcb8597dec1b91a8c00fe",
+      "created_at": "2026-11-04T22:11:02+08:00",
+      "submitted_revision": 3,
+      "reply": "【隔离验证】reply 已由本地 DM 裁决。",
+      "event_id": "qa-29c3b07a953744a1b4a9598ab3efc034"
+    },
+    "a6094914-a0da-4bc0-94e2-5273224bbed8": {
+      "id": "a6094914-a0da-4bc0-94e2-5273224bbed8",
+      "kind": "action",
+      "text": "攻击 → 村民感染者F (pistol)",
+      "payload": {
+        "action": "attack",
+        "kind": "pistol",
+        "target": "村民感染者F"
+      },
+      "card_revision": "8e57166afe56dd105253108ad0dded0f43952e0f1c38f54f24e92b48ac16911a",
+      "combat_id": "browser-start-0001",
+      "turn": 1,
+      "viewer": "验证角色",
+      "status": "written",
+      "signature": "41932ab10fdd3d3274cbecb49ba2dea47eb32c3f219f9696da4515128856624e",
+      "created_at": "2026-11-04T22:11:55+08:00",
+      "submitted_revision": 6,
+      "reply": "【隔离验证】attack 已由本地 DM 裁决。",
+      "event_id": "qa-00d9ede2b2ef485a96e78abae8588e17"
+    },
+    "0c84a4bf-9502-4f2d-88ad-5b18a9502ce7": {
+      "id": "0c84a4bf-9502-4f2d-88ad-5b18a9502ce7",
+      "kind": "free",
+      "text": "隔离验证：敌人阶段暂停，询问后继续。",
+      "payload": {},
+      "card_revision": "1ad4efcf5ee729691e0197f1a34d8e93817700e0bde4b90f5a310b711b7eeb2e",
+      "combat_id": "browser-start-0001",
+      "turn": 2,
+      "viewer": "验证角色",
+      "status": "written",
+      "signature": "7970fb6c6de340cd723815439b53fa05e46c40d74827603096ef9600b75da3b0",
+      "created_at": "2026-11-04T22:12:18+08:00",
+      "submitted_revision": 9,
+      "reply": "【隔离验证】reply 已由本地 DM 裁决。",
+      "event_id": "qa-0bfe01bea3d7488e8acc7128061e9fe1"
+    },
+    "3b80eb19-ac7d-4817-a6bb-7c5d326396e8": {
+      "id": "3b80eb19-ac7d-4817-a6bb-7c5d326396e8",
+      "kind": "action",
+      "text": "换弹匣 · 备用弹匣#2",
+      "payload": {
+        "action": "reload",
+        "magazine": 1
+      },
+      "card_revision": "1ad4efcf5ee729691e0197f1a34d8e93817700e0bde4b90f5a310b711b7eeb2e",
+      "combat_id": "browser-start-0001",
+      "turn": 4,
+      "viewer": "验证角色",
+      "status": "written",
+      "signature": "d4b1e743715eeec2d3ec52b0e0eadf43f1e2f7413c3213dcc61f492546774733",
+      "created_at": "2026-11-04T22:21:47+08:00",
+      "submitted_revision": 17,
+      "reply": "【隔离验证】reload 已由本地 DM 裁决。",
+      "event_id": "qa-8c5632c012bb4f3bb62459591152da94"
+    },
+    "33b7d5c8-ca9d-46f2-be00-f74d4347234d": {
+      "id": "33b7d5c8-ca9d-46f2-be00-f74d4347234d",
+      "kind": "item",
+      "text": "使用 瓶装水 ×1",
+      "payload": {
+        "item_id": "e654fd94dda242a3",
+        "quantity": 1,
+        "operation": "使用",
+        "note": ""
+      },
+      "card_revision": "1ad4efcf5ee729691e0197f1a34d8e93817700e0bde4b90f5a310b711b7eeb2e",
+      "combat_id": "browser-start-0001",
+      "turn": 4,
+      "viewer": "验证角色",
+      "status": "rejected",
+      "signature": "8cba33aff1dbdc69e0f7f359ab323dba49fc4f5cfc0bc66efa1eecb2dc13896a",
+      "created_at": "2026-11-04T22:21:48+08:00",
+      "submitted_revision": 18,
+      "reply": "【隔离验证】reply 已由本地 DM 裁决。",
+      "event_id": "qa-546218d47fd6414cb9570daf602c9fda"
+    }
+  },
+  "events": [
+    {
+      "id": "browser-scene-0001",
+      "at": "2026-11-04T22:08:36+08:00",
+      "action": "scene",
+      "narration": "【隔离验证】模板角色与真实敌人卡副本。此场景仅测试网页操作。",
+      "rolls": []
+    },
+    {
+      "id": "browser-start-0001",
+      "at": "2026-11-04T22:08:36+08:00",
+      "action": "start",
+      "narration": "【隔离验证】选择移动或攻击，随后提交给 DM。",
+      "rolls": [
+        {
+          "expr_raw": "25d8 | 验证角色 先攻",
+          "expr_resolved": "(25)d8 = 25d8",
+          "label": "验证角色 先攻",
+          "dice_count": 25,
+          "rolls": [
+            2,
+            6,
+            7,
+            6,
+            5,
+            3,
+            4,
+            6,
+            1,
+            1,
+            4,
+            7,
+            7,
+            1,
+            8,
+            6,
+            1,
+            2,
+            8,
+            5,
+            4,
+            4,
+            1,
+            8,
+            6
+          ],
+          "explodes": [
+            {
+              "index": 14,
+              "trigger": 8,
+              "bonus_roll": 3
+            },
+            {
+              "index": 18,
+              "trigger": 8,
+              "bonus_roll": 1
+            },
+            {
+              "index": 23,
+              "trigger": 8,
+              "bonus_roll": 7
+            }
+          ],
+          "all_rolls": [
+            2,
+            6,
+            7,
+            6,
+            5,
+            3,
+            4,
+            6,
+            1,
+            1,
+            4,
+            7,
+            7,
+            1,
+            8,
+            6,
+            1,
+            2,
+            8,
+            5,
+            4,
+            4,
+            1,
+            8,
+            6,
+            3,
+            1,
+            7
+          ],
+          "total": 124,
+          "breakdown": "2+6+7+6+5+3+4+6+1+1+4+7+7+1+8+6+1+2+8+5+4+4+1+8+6+3(追骰)+1(追骰)+7(追骰)=124",
+          "crits_count": 3,
+          "fumbles_count": 5,
+          "is_crit": false,
+          "is_fumble": false,
+          "dn": null,
+          "check_result": null,
+          "pool_remaining": null,
+          "warning": null,
+          "source": "local_formula_d8",
+          "evaluated_total": 124,
+          "policy": "sum"
+        },
+        {
+          "expr_raw": "2d8 | 村民感染者F 先攻",
+          "expr_resolved": "(2)d8 = 2d8",
+          "label": "村民感染者F 先攻",
+          "dice_count": 2,
+          "rolls": [
+            1,
+            4
+          ],
+          "explodes": [],
+          "all_rolls": [
+            1,
+            4
+          ],
+          "total": 5,
+          "breakdown": "1+4=5",
+          "crits_count": 0,
+          "fumbles_count": 1,
+          "is_crit": false,
+          "is_fumble": false,
+          "dn": null,
+          "check_result": null,
+          "pool_remaining": null,
+          "warning": null,
+          "source": "local_formula_d8",
+          "evaluated_total": 5,
+          "policy": "sum"
+        }
+      ]
+    },
+    {
+      "id": "qa-403ef7856a5a4cb5bbfe634c4049dd95",
+      "at": "2026-11-04T22:11:44+08:00",
+      "action": "move",
+      "narration": "【隔离验证】move 已由本地 DM 裁决。",
+      "rolls": []
+    },
+    {
+      "id": "qa-29c3b07a953744a1b4a9598ab3efc034",
+      "at": "2026-11-04T22:11:44+08:00",
+      "action": "reply",
+      "narration": "【隔离验证】reply 已由本地 DM 裁决。",
+      "rolls": []
+    },
+    {
+      "id": "qa-00d9ede2b2ef485a96e78abae8588e17",
+      "at": "2026-11-04T22:12:08+08:00",
+      "action": "attack",
+      "narration": "【隔离验证】attack 已由本地 DM 裁决。",
+      "rolls": [
+        {
+          "expr_raw": "5d8 | 验证角色→村民感染者F 命中",
+          "expr_resolved": "(5)d8 = 5d8",
+          "label": "验证角色→村民感染者F 命中",
+          "dice_count": 5,
+          "rolls": [
+            1,
+            3,
+            2,
+            3,
+            7
+          ],
+          "explodes": [],
+          "all_rolls": [
+            1,
+            3,
+            2,
+            3,
+            7
+          ],
+          "total": 16,
+          "breakdown": "1+3+2+3+7=16",
+          "crits_count": 0,
+          "fumbles_count": 1,
+          "is_crit": false,
+          "is_fumble": false,
+          "dn": null,
+          "check_result": null,
+          "pool_remaining": null,
+          "warning": null,
+          "source": "local_formula_d8",
+          "evaluated_total": 16,
+          "policy": "sum"
+        },
+        {
+          "expr_raw": "8d8 | 验证角色→村民感染者F 伤害",
+          "expr_resolved": "(8)d8 = 8d8",
+          "label": "验证角色→村民感染者F 伤害",
+          "dice_count": 8,
+          "rolls": [
+            7,
+            6,
+            2,
+            5,
+            2,
+            8,
+            4,
+            3
+          ],
+          "explodes": [
+            {
+              "index": 5,
+              "trigger": 8,
+              "bonus_roll": 5
+            }
+          ],
+          "all_rolls": [
+            7,
+            6,
+            2,
+            5,
+            2,
+            8,
+            4,
+            3,
+            5
+          ],
+          "total": 42,
+          "breakdown": "7+6+2+5+2+8+4+3+5(追骰)=42",
+          "crits_count": 1,
+          "fumbles_count": 0,
+          "is_crit": false,
+          "is_fumble": false,
+          "dn": null,
+          "check_result": null,
+          "pool_remaining": null,
+          "warning": null,
+          "source": "local_formula_d8",
+          "evaluated_total": 42,
+          "policy": "sum"
+        }
+      ]
+    },
+    {
+      "id": "qa-345f03644bac42f7823ff4d4a9a9aa1f",
+      "at": "2026-11-04T22:12:09+08:00",
+      "action": "end_turn",
+      "narration": "【隔离验证】end_turn 已由本地 DM 裁决。",
+      "rolls": []
+    },
+    {
+      "id": "qa-0bfe01bea3d7488e8acc7128061e9fe1",
+      "at": "2026-11-04T22:13:00+08:00",
+      "action": "reply",
+      "narration": "【隔离验证】reply 已由本地 DM 裁决。",
+      "rolls": []
+    },
+    {
+      "id": "d558c805-8de8-40e1-851e-b444d6402c64",
+      "at": "2026-11-04T22:13:16+08:00",
+      "action": "pause",
+      "narration": "已允许 DM 继续 NPC 行动；等待下一条裁决。",
+      "rolls": []
+    },
+    {
+      "id": "qa-68e6c0423d834bb59d871445d1868f15",
+      "at": "2026-11-04T22:13:26+08:00",
+      "action": "advance",
+      "narration": "【隔离验证】advance 已由本地 DM 裁决。",
+      "rolls": []
+    },
+    {
+      "id": "qa-baf1f650dd4848d6a116a60b6680dd80",
+      "at": "2026-11-04T22:13:27+08:00",
+      "action": "move",
+      "narration": "【隔离验证】move 已由本地 DM 裁决。",
+      "rolls": []
+    },
+    {
+      "id": "ef19ee50-f6e7-4a1d-bad1-bf9aa830fbe5",
+      "at": "2026-11-04T22:13:35+08:00",
+      "action": "pause",
+      "narration": "NPC行动已暂停，可回 Claude Code 对话。",
+      "rolls": []
+    },
+    {
+      "id": "e868d9d6-db71-4666-80fd-bfaf34f2dcf5",
+      "at": "2026-11-04T22:21:09+08:00",
+      "action": "pause",
+      "narration": "已允许 DM 继续 NPC 行动；等待下一条裁决。",
+      "rolls": []
+    },
+    {
+      "id": "qa-a004522e556b4ed7a92ec3f59189c319",
+      "at": "2026-11-04T22:21:36+08:00",
+      "action": "end_turn",
+      "narration": "【隔离验证】end_turn 已由本地 DM 裁决。",
+      "rolls": []
+    },
+    {
+      "id": "qa-8c5632c012bb4f3bb62459591152da94",
+      "at": "2026-11-04T22:23:15+08:00",
+      "action": "reload",
+      "narration": "【隔离验证】reload 已由本地 DM 裁决。",
+      "rolls": []
+    },
+    {
+      "id": "qa-546218d47fd6414cb9570daf602c9fda",
+      "at": "2026-11-04T22:23:34+08:00",
+      "action": "reply",
+      "narration": "【隔离验证】reply 已由本地 DM 裁决。",
+      "rolls": []
+    }
+  ],
+  "receipts": {
+    "browser-scene-0001": {
+      "id": "browser-scene-0001",
+      "signature": "aa2cf207c6bb0d99bf63eb619501b61e55ea90e10931d1cd7785b29bdb1f6fdd",
+      "status": "written",
+      "at": "2026-11-04T22:08:36+08:00",
+      "action": "scene",
+      "narration": "【隔离验证】模板角色与真实敌人卡副本。此场景仅测试网页操作。",
+      "rolls": [],
+      "details": []
+    },
+    "browser-start-0001": {
+      "id": "browser-start-0001",
+      "signature": "f577c9f3b1e2d3f42209267cbda55ef926e8a49aef0efc846a6d6af343385c3b",
+      "status": "written",
+      "at": "2026-11-04T22:08:36+08:00",
+      "action": "start",
+      "narration": "【隔离验证】选择移动或攻击，随后提交给 DM。",
+      "rolls": [
+        {
+          "expr_raw": "25d8 | 验证角色 先攻",
+          "expr_resolved": "(25)d8 = 25d8",
+          "label": "验证角色 先攻",
+          "dice_count": 25,
+          "rolls": [
+            2,
+            6,
+            7,
+            6,
+            5,
+            3,
+            4,
+            6,
+            1,
+            1,
+            4,
+            7,
+            7,
+            1,
+            8,
+            6,
+            1,
+            2,
+            8,
+            5,
+            4,
+            4,
+            1,
+            8,
+            6
+          ],
+          "explodes": [
+            {
+              "index": 14,
+              "trigger": 8,
+              "bonus_roll": 3
+            },
+            {
+              "index": 18,
+              "trigger": 8,
+              "bonus_roll": 1
+            },
+            {
+              "index": 23,
+              "trigger": 8,
+              "bonus_roll": 7
+            }
+          ],
+          "all_rolls": [
+            2,
+            6,
+            7,
+            6,
+            5,
+            3,
+            4,
+            6,
+            1,
+            1,
+            4,
+            7,
+            7,
+            1,
+            8,
+            6,
+            1,
+            2,
+            8,
+            5,
+            4,
+            4,
+            1,
+            8,
+            6,
+            3,
+            1,
+            7
+          ],
+          "total": 124,
+          "breakdown": "2+6+7+6+5+3+4+6+1+1+4+7+7+1+8+6+1+2+8+5+4+4+1+8+6+3(追骰)+1(追骰)+7(追骰)=124",
+          "crits_count": 3,
+          "fumbles_count": 5,
+          "is_crit": false,
+          "is_fumble": false,
+          "dn": null,
+          "check_result": null,
+          "pool_remaining": null,
+          "warning": null,
+          "source": "local_formula_d8",
+          "evaluated_total": 124,
+          "policy": "sum"
+        },
+        {
+          "expr_raw": "2d8 | 村民感染者F 先攻",
+          "expr_resolved": "(2)d8 = 2d8",
+          "label": "村民感染者F 先攻",
+          "dice_count": 2,
+          "rolls": [
+            1,
+            4
+          ],
+          "explodes": [],
+          "all_rolls": [
+            1,
+            4
+          ],
+          "total": 5,
+          "breakdown": "1+4=5",
+          "crits_count": 0,
+          "fumbles_count": 1,
+          "is_crit": false,
+          "is_fumble": false,
+          "dn": null,
+          "check_result": null,
+          "pool_remaining": null,
+          "warning": null,
+          "source": "local_formula_d8",
+          "evaluated_total": 5,
+          "policy": "sum"
+        }
+      ],
+      "details": []
+    },
+    "qa-403ef7856a5a4cb5bbfe634c4049dd95": {
+      "id": "qa-403ef7856a5a4cb5bbfe634c4049dd95",
+      "signature": "a49573221ced753b260a47e7567ce928ddb4c2b1d98783e803ea3360ea7c34cb",
+      "status": "written",
+      "at": "2026-11-04T22:11:44+08:00",
+      "action": "move",
+      "narration": "【隔离验证】move 已由本地 DM 裁决。",
+      "rolls": [],
+      "details": [
+        {
+          "cost": 1,
+          "path": [
+            [
+              3,
+              4
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          "warnings": []
+        }
+      ]
+    },
+    "qa-29c3b07a953744a1b4a9598ab3efc034": {
+      "id": "qa-29c3b07a953744a1b4a9598ab3efc034",
+      "signature": "a45cf2a6cfd3cc83373ab5ed62f66e84f1a078881982e82c3bdd470f4c3de724",
+      "status": "written",
+      "at": "2026-11-04T22:11:44+08:00",
+      "action": "reply",
+      "narration": "【隔离验证】reply 已由本地 DM 裁决。",
+      "rolls": [],
+      "details": []
+    },
+    "qa-00d9ede2b2ef485a96e78abae8588e17": {
+      "id": "qa-00d9ede2b2ef485a96e78abae8588e17",
+      "signature": "02949bd58da5ca2329cacecf12278357761c3ac454c89f1054518d71903f74fc",
+      "status": "written",
+      "at": "2026-11-04T22:12:08+08:00",
+      "action": "attack",
+      "narration": "【隔离验证】attack 已由本地 DM 裁决。",
+      "rolls": [
+        {
+          "expr_raw": "5d8 | 验证角色→村民感染者F 命中",
+          "expr_resolved": "(5)d8 = 5d8",
+          "label": "验证角色→村民感染者F 命中",
+          "dice_count": 5,
+          "rolls": [
+            1,
+            3,
+            2,
+            3,
+            7
+          ],
+          "explodes": [],
+          "all_rolls": [
+            1,
+            3,
+            2,
+            3,
+            7
+          ],
+          "total": 16,
+          "breakdown": "1+3+2+3+7=16",
+          "crits_count": 0,
+          "fumbles_count": 1,
+          "is_crit": false,
+          "is_fumble": false,
+          "dn": null,
+          "check_result": null,
+          "pool_remaining": null,
+          "warning": null,
+          "source": "local_formula_d8",
+          "evaluated_total": 16,
+          "policy": "sum"
+        },
+        {
+          "expr_raw": "8d8 | 验证角色→村民感染者F 伤害",
+          "expr_resolved": "(8)d8 = 8d8",
+          "label": "验证角色→村民感染者F 伤害",
+          "dice_count": 8,
+          "rolls": [
+            7,
+            6,
+            2,
+            5,
+            2,
+            8,
+            4,
+            3
+          ],
+          "explodes": [
+            {
+              "index": 5,
+              "trigger": 8,
+              "bonus_roll": 5
+            }
+          ],
+          "all_rolls": [
+            7,
+            6,
+            2,
+            5,
+            2,
+            8,
+            4,
+            3,
+            5
+          ],
+          "total": 42,
+          "breakdown": "7+6+2+5+2+8+4+3+5(追骰)=42",
+          "crits_count": 1,
+          "fumbles_count": 0,
+          "is_crit": false,
+          "is_fumble": false,
+          "dn": null,
+          "check_result": null,
+          "pool_remaining": null,
+          "warning": null,
+          "source": "local_formula_d8",
+          "evaluated_total": 42,
+          "policy": "sum"
+        }
+      ],
+      "details": [
+        {
+          "entity": "验证角色",
+          "field": "equipment.ammo.current_mag",
+          "old": 3,
+          "new": 2,
+          "max": null
+        },
+        {
+          "entity": "村民感染者F",
+          "field": "hp",
+          "old": 13,
+          "new": -29,
+          "max": 13
+        },
+        {
+          "hit": true,
+          "damage": 42,
+          "attack": 16,
+          "defense": 3.0,
+          "geometry": {
+            "distance": 3,
+            "cover": 1,
+            "range_penalty": 0,
+            "high": false,
+            "rubble_dn": 0,
+            "surround_positions": 0
+          }
+        }
+      ]
+    },
+    "qa-345f03644bac42f7823ff4d4a9a9aa1f": {
+      "id": "qa-345f03644bac42f7823ff4d4a9a9aa1f",
+      "signature": "ba77e16fec2455d90665c282397fbe71976efdc98a8390862ba6d8425090a91e",
+      "status": "written",
+      "at": "2026-11-04T22:12:09+08:00",
+      "action": "end_turn",
+      "narration": "【隔离验证】end_turn 已由本地 DM 裁决。",
+      "rolls": [],
+      "details": [
+        {
+          "note": "下一单位失去行动能力；等待DM advance确认，不会自动跳过"
+        }
+      ]
+    },
+    "qa-0bfe01bea3d7488e8acc7128061e9fe1": {
+      "id": "qa-0bfe01bea3d7488e8acc7128061e9fe1",
+      "signature": "4342c4b853987a04b20b843942c9883affd611ce6e8340cd3365bcd62005084e",
+      "status": "written",
+      "at": "2026-11-04T22:13:00+08:00",
+      "action": "reply",
+      "narration": "【隔离验证】reply 已由本地 DM 裁决。",
+      "rolls": [],
+      "details": []
+    },
+    "d558c805-8de8-40e1-851e-b444d6402c64": {
+      "id": "d558c805-8de8-40e1-851e-b444d6402c64",
+      "signature": "443abe30a1c404eb55f4d134e40f00843dd018c38fc17f842d00126d51c1f0f8",
+      "status": "written",
+      "paused": false
+    },
+    "qa-68e6c0423d834bb59d871445d1868f15": {
+      "id": "qa-68e6c0423d834bb59d871445d1868f15",
+      "signature": "3f551cf0f45ffaa512a5ef58f1468486cab643ab5b190ed5268411489160a615",
+      "status": "written",
+      "at": "2026-11-04T22:13:26+08:00",
+      "action": "advance",
+      "narration": "【隔离验证】advance 已由本地 DM 裁决。",
+      "rolls": [],
+      "details": []
+    },
+    "qa-baf1f650dd4848d6a116a60b6680dd80": {
+      "id": "qa-baf1f650dd4848d6a116a60b6680dd80",
+      "signature": "a07956f8e8af1b9612c44341b685cd3a19509bdacb8aed432d6548c366ab62d3",
+      "status": "written",
+      "at": "2026-11-04T22:13:27+08:00",
+      "action": "move",
+      "narration": "【隔离验证】move 已由本地 DM 裁决。",
+      "rolls": [],
+      "details": [
+        {
+          "cost": 1,
+          "path": [
+            [
+              8,
+              4
+            ],
+            [
+              7,
+              4
+            ]
+          ],
+          "warnings": []
+        }
+      ]
+    },
+    "ef19ee50-f6e7-4a1d-bad1-bf9aa830fbe5": {
+      "id": "ef19ee50-f6e7-4a1d-bad1-bf9aa830fbe5",
+      "signature": "706d750b294d60648bd9c878a6e98c28e314f8c7e47c88266ec1805b7d87e70e",
+      "status": "written",
+      "paused": true
+    },
+    "e868d9d6-db71-4666-80fd-bfaf34f2dcf5": {
+      "id": "e868d9d6-db71-4666-80fd-bfaf34f2dcf5",
+      "signature": "6bfa50b091d092dcfdb5a3fee8230441bb5aad128554df13d29da36fc434b3c0",
+      "status": "written",
+      "paused": false
+    },
+    "qa-a004522e556b4ed7a92ec3f59189c319": {
+      "id": "qa-a004522e556b4ed7a92ec3f59189c319",
+      "signature": "b2d73d3fc71f91e276973e6ac9702586eb3246512166071d23fc0488c87b4060",
+      "status": "written",
+      "at": "2026-11-04T22:21:36+08:00",
+      "action": "end_turn",
+      "narration": "【隔离验证】end_turn 已由本地 DM 裁决。",
+      "rolls": [],
+      "details": []
+    },
+    "qa-8c5632c012bb4f3bb62459591152da94": {
+      "id": "qa-8c5632c012bb4f3bb62459591152da94",
+      "signature": "b1d3ece1b4f5192f3c830ea7a50eab99fddf9d085b6c8fae2de87687c420c8a8",
+      "status": "written",
+      "at": "2026-11-04T22:23:15+08:00",
+      "action": "reload",
+      "narration": "【隔离验证】reload 已由本地 DM 裁决。",
+      "rolls": [],
+      "details": []
+    },
+    "qa-546218d47fd6414cb9570daf602c9fda": {
+      "id": "qa-546218d47fd6414cb9570daf602c9fda",
+      "signature": "8d2dcad653ed0dcee99397b8504b88d71b39ceb7746ac8ad171b53545d5bc597",
+      "status": "written",
+      "at": "2026-11-04T22:23:34+08:00",
+      "action": "reply",
+      "narration": "【隔离验证】reply 已由本地 DM 裁决。",
+      "rolls": [],
+      "details": []
+    }
+  },
+  "handoff": null,
+  "rules": {
+    "untrained": "sum"
+  },
+  "updated_at": "2026-11-04T22:23:34+08:00"
+}

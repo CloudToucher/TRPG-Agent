@@ -1,0 +1,144 @@
+{
+  "event": {
+    "id": "browser-start-0001",
+    "expected_revision": 1,
+    "action": "start",
+    "reason": "仅UI验证给予先攻情境，确保玩家操作可检验；非剧情裁决",
+    "narration": "【隔离验证】选择移动或攻击，随后提交给 DM。",
+    "initiative_context": {
+      "验证角色": 20
+    }
+  },
+  "receipt": {
+    "id": "browser-start-0001",
+    "signature": "f577c9f3b1e2d3f42209267cbda55ef926e8a49aef0efc846a6d6af343385c3b",
+    "status": "written",
+    "at": "2026-11-04T22:08:36+08:00",
+    "action": "start",
+    "narration": "【隔离验证】选择移动或攻击，随后提交给 DM。",
+    "rolls": [
+      {
+        "expr_raw": "25d8 | 验证角色 先攻",
+        "expr_resolved": "(25)d8 = 25d8",
+        "label": "验证角色 先攻",
+        "dice_count": 25,
+        "rolls": [
+          2,
+          6,
+          7,
+          6,
+          5,
+          3,
+          4,
+          6,
+          1,
+          1,
+          4,
+          7,
+          7,
+          1,
+          8,
+          6,
+          1,
+          2,
+          8,
+          5,
+          4,
+          4,
+          1,
+          8,
+          6
+        ],
+        "explodes": [
+          {
+            "index": 14,
+            "trigger": 8,
+            "bonus_roll": 3
+          },
+          {
+            "index": 18,
+            "trigger": 8,
+            "bonus_roll": 1
+          },
+          {
+            "index": 23,
+            "trigger": 8,
+            "bonus_roll": 7
+          }
+        ],
+        "all_rolls": [
+          2,
+          6,
+          7,
+          6,
+          5,
+          3,
+          4,
+          6,
+          1,
+          1,
+          4,
+          7,
+          7,
+          1,
+          8,
+          6,
+          1,
+          2,
+          8,
+          5,
+          4,
+          4,
+          1,
+          8,
+          6,
+          3,
+          1,
+          7
+        ],
+        "total": 124,
+        "breakdown": "2+6+7+6+5+3+4+6+1+1+4+7+7+1+8+6+1+2+8+5+4+4+1+8+6+3(追骰)+1(追骰)+7(追骰)=124",
+        "crits_count": 3,
+        "fumbles_count": 5,
+        "is_crit": false,
+        "is_fumble": false,
+        "dn": null,
+        "check_result": null,
+        "pool_remaining": null,
+        "warning": null,
+        "source": "local_formula_d8",
+        "evaluated_total": 124,
+        "policy": "sum"
+      },
+      {
+        "expr_raw": "2d8 | 村民感染者F 先攻",
+        "expr_resolved": "(2)d8 = 2d8",
+        "label": "村民感染者F 先攻",
+        "dice_count": 2,
+        "rolls": [
+          1,
+          4
+        ],
+        "explodes": [],
+        "all_rolls": [
+          1,
+          4
+        ],
+        "total": 5,
+        "breakdown": "1+4=5",
+        "crits_count": 0,
+        "fumbles_count": 1,
+        "is_crit": false,
+        "is_fumble": false,
+        "dn": null,
+        "check_result": null,
+        "pool_remaining": null,
+        "warning": null,
+        "source": "local_formula_d8",
+        "evaluated_total": 5,
+        "policy": "sum"
+      }
+    ],
+    "details": []
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "event": {
+    "id": "fecc0af6-7e5a-413c-9859-5ca478090b6c",
+    "expected_revision": 56,
+    "action": "end_turn",
+    "actor": "三军",
+    "_input_signature": "847c3094fd75ce67c1145f0cf4e96ff8f5696c0f7882811f3228144c068f9d06",
+    "reason": "网页玩家操作；按已实现规则执行",
+    "narration": "三军 · 结束回合",
+    "durations_resolved": true
+  },
+  "receipt": {
+    "id": "fecc0af6-7e5a-413c-9859-5ca478090b6c",
+    "signature": "8156d50869b509751453620df9b7ce9f72fb740ea60bccbc54aac87215c38afb",
+    "status": "written",
+    "at": "2026-11-08T00:19:17+08:00",
+    "action": "end_turn",
+    "narration": "三军 · 结束回合",
+    "rolls": [],
+    "details": [],
+    "input_signature": "847c3094fd75ce67c1145f0cf4e96ff8f5696c0f7882811f3228144c068f9d06"
+  }
+}

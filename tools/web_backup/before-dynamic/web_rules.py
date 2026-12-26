@@ -1,0 +1,164 @@
+"""Deterministic hex geometry. Semantic exceptions remain explicit DM rulings."""
+from __future__ import annotations
+import heapq
+import math
+
+DIRECTIONS = ((1, 0), (1, -1), (0, -1), (-1, 0), (-1, 1), (0, 1))
+TERRAINS = {'normal', 'difficult', 'high', 'water', 'danger', 'fire', 'wall',
+            'cover', 'rubble', 'fence', 'collapse', 'special'}
+
+
+def pos(value):
+    if isinstance(value, dict):
+        q, r = value['q'], value['r']
+        if value.get('s', -q-r) != -q-r:
+            raise ValueError('Cube坐标必须满足 q+r+s=0')
+    else:
+        q, r = value
+    if type(q) is not int or type(r) is not int:
+        raise ValueError('格坐标必须为整数')
+    return q, r
+
+
+def distance(a, b):
+    aq, ar = pos(a)
+    bq, br = pos(b)
+    return max(abs(aq-bq), abs(ar-br), abs(aq+ar-bq-br))
+
+
+def key(p):
+    return ','.join(map(str, pos(p)))
+
+
+def cells(board):
+    return {(q, row - q//2) for q in range(board['cols']) for row in range(board['rows'])}
+
+
+def validate_board(board):
+    if not (1 <= board['cols'] <= 25 and 1 <= board['rows'] <= 19):
+        raise ValueError('地图最大25×19格')
+    valid = cells(board)
+    for k, value in board.get('terrain', {}).items():
+        p = tuple(map(int, k.split(',')))
+        if p not in valid or value['type'] not in TERRAINS:
+            raise ValueError('地图地形或坐标无效')
+
+
+def terrain(board, p):
+    return board.get('terrain', {}).get(key(p), {'type': 'normal'})
+
+
+def status_names(unit):
+    return {s if isinstance(s, str) else s.get('name', '') for s in unit.get('status', [])}
+
+
+def speed(unit):
+    names = status_names(unit)
+    hp, maximum = unit['stats'].get('hp', 0), unit['stats'].get('hp_max', 1)
+    base = unit.get('speed', 3)
+    if maximum and hp / maximum < .25:
+        base = min(base, 2)
+    if '减速' in names:
+        base //= 2
+    return 0 if '锁定' in names else base
+
+
+def movement(board, units, actor, destination=None):
+    unit = units[actor]
+    start = pos(unit['position'])
+    occupied = {pos(u['position']) for ident, u in units.items()
+                if ident != actor and not u.get('removed')}
+    valid = cells(board)
+    available = unit['actions']['movement']
+    if not unit['actions'].get('move_started') and unit['actions']['sub'] < 1:
+        available = 0
+    costs, paths, warnings = {start: 0}, {start: [start]}, {start: []}
+    queue = [(0, start)]
+    while queue:
+        cost, p = heapq.heappop(queue)
+        if cost != costs[p]:
+            continue
+        for dq, dr in DIRECTIONS:
+            nxt = p[0]+dq, p[1]+dr
+            if nxt not in valid or nxt in occupied:
+                continue
+            t = terrain(board, nxt)
+            kind = t['type']
+            if kind == 'wall':
+                continue
+            step = 2 if kind in ('difficult', 'high', 'water', 'cover', 'rubble', 'collapse') else t.get('cost', 1)
+            if step < 1:
+                raise ValueError('移动消耗必须为正数')
+            if '跌倒' in status_names(unit):
+                step *= 2
+            total = cost + step
+            if total > available or total >= costs.get(nxt, math.inf):
+                continue
+            warn = list(warnings[p])
+            if kind in ('water', 'rubble', 'collapse', 'fire', 'special'):
+                warn.append(f'{key(nxt)}:{kind} 需DM检定/效果裁决')
+            for other in units.values():
+                if other['side'] != unit['side'] and not other.get('removed') and other['stats'].get('hp', 0) > 0:
+                    if distance(p, other['position']) == 1 and distance(nxt, other['position']) > 1:
+                        warn.append('离开敌方相邻格：借机攻击需反应确认')
+            costs[nxt], paths[nxt], warnings[nxt] = total, paths[p]+[nxt], list(dict.fromkeys(warn))
+            heapq.heappush(queue, (total, nxt))
+    if destination is not None:
+        dest = pos(destination)
+        if dest not in costs or dest == start:
+            raise ValueError('目的地不可达或移动力不足')
+        return dict(cost=costs[dest], path=paths[dest], warnings=warnings[dest])
+    return {key(p): dict(cost=costs[p], path=paths[p], warnings=warnings[p]) for p in costs}
+
+
+def cube_round(q, r):
+    s = -q-r
+    rq, rr, rs = round(q), round(r), round(s)
+    errors = abs(rq-q), abs(rr-r), abs(rs-s)
+    if errors[0] > errors[1] and errors[0] > errors[2]:
+        rq = -rr-rs
+    elif errors[1] > errors[2]:
+        rr = -rq-rs
+    return rq, rr
+
+
+def sight_line(a, b):
+    a, b = pos(a), pos(b)
+    count = distance(a, b)
+    result = set()
+    # Both sides of an exact hex edge count; prevents firing through wall cracks.
+    for eps in (-1e-6, 1e-6):
+        for i in range(1, count):
+            t = i / count
+            result.add(cube_round(a[0]*(1-t)+b[0]*t+eps, a[1]*(1-t)+b[1]*t+eps))
+    return result
+
+
+def attack_geometry(board, units, actor, target, kind):
+    a, b = units[actor], units[target]
+    if actor == target or b.get('removed') or b['stats'].get('hp', 0) <= 0:
+        raise ValueError('目标已失去行动能力或无效')
+    if kind not in ('melee', 'pistol', 'rifle', 'throw', 'construct'):
+        raise ValueError('未知攻击类型')
+    d = distance(a['position'], b['position'])
+    ranges = {'melee': (1, 1), 'pistol': (8, 15), 'rifle': (15, 25), 'throw': (3, 5),
+              'construct': (4, 4) if a.get('tier', 0) <= 1 else (7, 7) if a['tier'] == 2 else (999, 999)}
+    effective, maximum = ranges[kind]
+    high = terrain(board, a['position'])['type'] == 'high'
+    if high and kind in ('pistol', 'rifle', 'construct'):
+        effective += 1
+    if not 1 <= d <= maximum:
+        raise ValueError('目标超出射程')
+    cover, rubble = 0, 0
+    for p in sight_line(a['position'], b['position']):
+        t = terrain(board, p)['type']
+        if kind != 'melee' and t == 'wall':
+            raise ValueError('完整遮蔽阻断视线')
+        if t in ('cover', 'rubble', 'collapse') and distance(p, b['position']) == 1:
+            cover = max(cover, 1)
+        if t == 'rubble':
+            rubble = 1
+    adjacent = {pos(u['position']) for u in units.values() if u['side'] == a['side']
+                and not u.get('removed') and u['stats'].get('hp', 0) > 0 and distance(u['position'], b['position']) == 1}
+    return dict(distance=d, cover=cover, range_penalty=2 if d > effective else 0,
+                high=high, rubble_dn=rubble, surround_positions=len(adjacent))

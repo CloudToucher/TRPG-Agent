@@ -1,0 +1,21 @@
+{
+  "event": {
+    "id": "npc-f1fc5765306d4f4aa2460b823f2dbb25",
+    "expected_revision": 66,
+    "actor": "感染者04",
+    "reason": "已声明 NPC 行为规则自动执行一个动作",
+    "narration": "感染者04 行动",
+    "action": "advance",
+    "durations_resolved": true
+  },
+  "receipt": {
+    "id": "npc-f1fc5765306d4f4aa2460b823f2dbb25",
+    "signature": "ea9dd497010464410dc8996372819bdfc6b657f8b59aa81790bf3fca7861ecde",
+    "status": "written",
+    "at": "2026-11-08T00:19:29+08:00",
+    "action": "advance",
+    "narration": "感染者04 行动",
+    "rolls": [],
+    "details": []
+  }
+}

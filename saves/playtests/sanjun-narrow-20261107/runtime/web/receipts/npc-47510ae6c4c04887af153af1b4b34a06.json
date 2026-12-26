@@ -1,0 +1,107 @@
+{
+  "event": {
+    "id": "npc-47510ae6c4c04887af153af1b4b34a06",
+    "expected_revision": 64,
+    "actor": "感染者03",
+    "reason": "已声明 NPC 行为规则自动执行一个动作",
+    "narration": "感染者03 攻击 三军 · 自动防御",
+    "action": "attack",
+    "target": "三军",
+    "kind": "melee",
+    "defense": "evade",
+    "defense_confirmed": true
+  },
+  "receipt": {
+    "id": "npc-47510ae6c4c04887af153af1b4b34a06",
+    "signature": "d762acd54073ca1b3ca53931c63178aa13e616530ad4f6d4b0cc5483ac4be080",
+    "status": "written",
+    "at": "2026-11-08T00:19:27+08:00",
+    "action": "attack",
+    "narration": "感染者03 攻击 三军 · 自动防御",
+    "rolls": [
+      {
+        "expr_raw": "3d8 | 感染者03→三军 命中",
+        "expr_resolved": "(3)d8 = 3d8",
+        "label": "感染者03→三军 命中",
+        "dice_count": 3,
+        "rolls": [
+          1,
+          5,
+          4
+        ],
+        "explodes": [],
+        "all_rolls": [
+          1,
+          5,
+          4
+        ],
+        "total": 10,
+        "breakdown": "1+5+4=10",
+        "crits_count": 0,
+        "fumbles_count": 1,
+        "is_crit": false,
+        "is_fumble": false,
+        "dn": null,
+        "check_result": null,
+        "pool_remaining": null,
+        "warning": null,
+        "source": "local_formula_d8",
+        "evaluated_total": 10,
+        "policy": "sum"
+      },
+      {
+        "expr_raw": "3d8 | 三军 evade",
+        "expr_resolved": "(3)d8 = 3d8",
+        "label": "三军 evade",
+        "dice_count": 3,
+        "rolls": [
+          8,
+          1,
+          3
+        ],
+        "explodes": [
+          {
+            "index": 0,
+            "trigger": 8,
+            "bonus_roll": 2
+          }
+        ],
+        "all_rolls": [
+          8,
+          1,
+          3,
+          2
+        ],
+        "total": 14,
+        "breakdown": "8+1+3+2(追骰)=14",
+        "crits_count": 1,
+        "fumbles_count": 1,
+        "is_crit": false,
+        "is_fumble": false,
+        "dn": null,
+        "check_result": null,
+        "pool_remaining": null,
+        "warning": null,
+        "source": "local_formula_d8",
+        "evaluated_total": 14,
+        "policy": "sum"
+      }
+    ],
+    "details": [
+      {
+        "hit": false,
+        "damage": 0,
+        "attack": 10,
+        "defense": 14,
+        "geometry": {
+          "distance": 1,
+          "cover": 0,
+          "range_penalty": 0,
+          "high": false,
+          "rubble_dn": 0,
+          "surround_positions": 3
+        }
+      }
+    ]
+  }
+}

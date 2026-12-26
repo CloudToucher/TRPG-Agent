@@ -1,0 +1,35 @@
+{
+  "event": {
+    "id": "20d05ca8-85ba-4bbf-8fdb-1e1cf92f4633",
+    "expected_revision": 143,
+    "action": "game_ability",
+    "actor": "三军",
+    "_input_signature": "584aff1935eefa8a9f9c83a590a4687d7c8df9858ceec99c125381f751bad9e9",
+    "reason": "网页玩家操作；按已实现规则执行",
+    "narration": "三军 · 穿墙感知；持续三个自身回合",
+    "ability": "phase_sight",
+    "payload": {},
+    "use_main": false
+  },
+  "receipt": {
+    "id": "20d05ca8-85ba-4bbf-8fdb-1e1cf92f4633",
+    "signature": "a6c0d4f595270227db5f407af4df04034d1211a9eaa1317fcd97d8991d637c00",
+    "status": "written",
+    "at": "2026-11-09T01:57:19+08:00",
+    "action": "game_ability",
+    "narration": "三军 · 穿墙感知；持续三个自身回合",
+    "rolls": [],
+    "details": [
+      {
+        "ability": "phase_sight",
+        "cost": "free",
+        "sp": 0
+      },
+      {
+        "ability": "phase_sight",
+        "ability_label": "穿墙感知"
+      }
+    ],
+    "input_signature": "584aff1935eefa8a9f9c83a590a4687d7c8df9858ceec99c125381f751bad9e9"
+  }
+}
