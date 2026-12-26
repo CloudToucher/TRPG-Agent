@@ -102,7 +102,7 @@ export function generateMap(id='clinic',seed) {
     rect(9,12,9,10,{hazard:true});
     mark('01  七号中继站',10,2);mark('02  卤水池',4,4);mark('03  盐脊台阶',9,7);mark('信号接收区',10,4,'objective');
   }
-  map.units=[{id:'leader',name:'铳卫',archetype:'gunner',side:'party',at:spec.start},{id:'medic',name:'随队医者',archetype:'medic',side:'party',at:[spec.start[0]+1,spec.start[1]]},{id:'sentry',name:'守区哨机',archetype:'shield',side:'enemy',at:spec.enemy}];
+  map.units=[{id:'leader',name:'铳卫',archetype:'gunner',side:'party',at:spec.start},{id:'medic',name:'随队医者',archetype:'healer',side:'party',at:[spec.start[0]+1,spec.start[1]]},{id:'sentry',name:'守区哨机',archetype:'shield',side:'enemy',at:spec.enemy}];
   map.route=findPath(map,spec.start,spec.goal,{safe:true});
   return map;
 }

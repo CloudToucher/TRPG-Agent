@@ -4,7 +4,11 @@ import { SCENARIOS, TERRAINS, TERRAIN_LABELS, cellAt, findPath, generateMap, wal
 const params = new URLSearchParams(location.search);
 const byId = id => document.getElementById(id);
 const scenarioById = id => SCENARIOS.find(s => s.id === id) || SCENARIOS[0];
-const numberOr = (value, fallback) => Number.isFinite(Number(value)) ? Number(value) >>> 0 : fallback;
+const numberOr = (value, fallback) => {
+  if (value === null || value === undefined || String(value).trim() === '') return fallback;
+  const parsed = Number(value);
+  return Number.isFinite(parsed) ? parsed >>> 0 : fallback;
+};
 const state = {
   scene: scenarioById(params.get('scene')),
   seed: null,

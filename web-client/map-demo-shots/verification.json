@@ -1,0 +1,732 @@
+{
+  "baseUrl": "http://127.0.0.1:5173/map-demos.html",
+  "screenshots": [
+    "D:\\TRPG_PLAYCC\\trpg\\web-client\\map-demo-shots\\clinic-scene-overview.png",
+    "D:\\TRPG_PLAYCC\\trpg\\web-client\\map-demo-shots\\clinic-tactical-overview.png",
+    "D:\\TRPG_PLAYCC\\trpg\\web-client\\map-demo-shots\\clinic-tactical-top.png",
+    "D:\\TRPG_PLAYCC\\trpg\\web-client\\map-demo-shots\\clinic-tactical-detail.png",
+    "D:\\TRPG_PLAYCC\\trpg\\web-client\\map-demo-shots\\harbor-scene-overview.png",
+    "D:\\TRPG_PLAYCC\\trpg\\web-client\\map-demo-shots\\harbor-tactical-overview.png",
+    "D:\\TRPG_PLAYCC\\trpg\\web-client\\map-demo-shots\\harbor-tactical-top.png",
+    "D:\\TRPG_PLAYCC\\trpg\\web-client\\map-demo-shots\\harbor-tactical-detail.png",
+    "D:\\TRPG_PLAYCC\\trpg\\web-client\\map-demo-shots\\salt-scene-overview.png",
+    "D:\\TRPG_PLAYCC\\trpg\\web-client\\map-demo-shots\\salt-tactical-overview.png",
+    "D:\\TRPG_PLAYCC\\trpg\\web-client\\map-demo-shots\\salt-tactical-top.png",
+    "D:\\TRPG_PLAYCC\\trpg\\web-client\\map-demo-shots\\salt-tactical-detail.png"
+  ],
+  "checks": [
+    {
+      "scene": "clinic",
+      "mode": "scene",
+      "view": "overview",
+      "ready": true,
+      "frames": 3,
+      "audit": {
+        "version": 1,
+        "scene": "clinic",
+        "seed": 24031,
+        "cells": 247,
+        "walkable": 194,
+        "reachable": 194,
+        "routeLength": 11,
+        "routeCost": 10,
+        "violations": [],
+        "mode": "scene",
+        "meshes": 1224,
+        "triangles": 22844,
+        "drawCalls": 397,
+        "geometryViolations": []
+      },
+      "canvas": {
+        "x": 21,
+        "y": 212.625,
+        "width": 1150,
+        "height": 723.59375,
+        "top": 212.625,
+        "right": 1171,
+        "bottom": 936.21875,
+        "left": 21
+      },
+      "labels": [
+        {
+          "name": "01  急救站",
+          "col": 7,
+          "row": 2,
+          "kind": "landmark",
+          "x": 605.2057710162279,
+          "y": 201.1768915606412,
+          "visible": true
+        },
+        {
+          "name": "02  后门侧巷",
+          "col": 2,
+          "row": 3,
+          "kind": "landmark",
+          "x": 463.70053461650144,
+          "y": 142.07523003421872,
+          "visible": true
+        },
+        {
+          "name": "03  便利店",
+          "col": 16,
+          "row": 3,
+          "kind": "landmark",
+          "x": 829.1478517745799,
+          "y": 338.69927367483683,
+          "visible": true
+        },
+        {
+          "name": "接应区",
+          "col": 8,
+          "row": 4,
+          "kind": "objective",
+          "x": 598.3441385691378,
+          "y": 296.5183641408489,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "scene": "clinic",
+      "mode": "tactical",
+      "view": "overview",
+      "audit": {
+        "version": 1,
+        "scene": "clinic",
+        "seed": 24031,
+        "cells": 247,
+        "walkable": 194,
+        "reachable": 194,
+        "routeLength": 11,
+        "routeCost": 10,
+        "violations": [],
+        "mode": "tactical",
+        "meshes": 1224,
+        "triangles": 22844,
+        "drawCalls": 1131,
+        "geometryViolations": []
+      }
+    },
+    {
+      "scene": "clinic",
+      "mode": "tactical",
+      "view": "tactical",
+      "audit": {
+        "version": 1,
+        "scene": "clinic",
+        "seed": 24031,
+        "cells": 247,
+        "walkable": 194,
+        "reachable": 194,
+        "routeLength": 11,
+        "routeCost": 10,
+        "violations": [],
+        "mode": "tactical",
+        "meshes": 1224,
+        "triangles": 22844,
+        "drawCalls": 1131,
+        "geometryViolations": []
+      },
+      "labels": [
+        {
+          "name": "01  急救站",
+          "col": 7,
+          "row": 2,
+          "kind": "landmark",
+          "x": 507.8054683544304,
+          "y": 209.14654722665014,
+          "visible": true
+        },
+        {
+          "name": "02  后门侧巷",
+          "col": 2,
+          "row": 3,
+          "kind": "landmark",
+          "x": 339.8191392405063,
+          "y": 228.46403682657342,
+          "visible": true
+        },
+        {
+          "name": "03  便利店",
+          "col": 16,
+          "row": 3,
+          "kind": "landmark",
+          "x": 810.1808607594936,
+          "y": 228.46403682657342,
+          "visible": true
+        },
+        {
+          "name": "接应区",
+          "col": 8,
+          "row": 4,
+          "kind": "objective",
+          "x": 541.4027341772152,
+          "y": 273.7965960803948,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "scene": "clinic",
+      "mode": "tactical",
+      "view": "tactical",
+      "audit": {
+        "version": 1,
+        "scene": "clinic",
+        "seed": 24031,
+        "cells": 247,
+        "walkable": 194,
+        "reachable": 194,
+        "routeLength": 11,
+        "routeCost": 10,
+        "violations": [],
+        "mode": "tactical",
+        "meshes": 1224,
+        "triangles": 22844,
+        "drawCalls": 1080,
+        "geometryViolations": []
+      },
+      "labels": [
+        {
+          "name": "01  急救站",
+          "col": 7,
+          "row": 2,
+          "kind": "landmark",
+          "x": 552.6251888825201,
+          "y": 197.00510023158716,
+          "visible": true
+        },
+        {
+          "name": "02  后门侧巷",
+          "col": 2,
+          "row": 3,
+          "kind": "landmark",
+          "x": 266.6886645307041,
+          "y": 156.771672077103,
+          "visible": true
+        },
+        {
+          "name": "03  便利店",
+          "col": 16,
+          "row": 3,
+          "kind": "landmark",
+          "x": 1036.8500006820161,
+          "y": 326.7159176513315,
+          "visible": true
+        },
+        {
+          "name": "接应区",
+          "col": 8,
+          "row": 4,
+          "kind": "objective",
+          "x": 574.9999999999999,
+          "y": 368.3084958130959,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "scene": "clinic",
+      "action": "regenerate",
+      "ready": true,
+      "seed": 123456,
+      "audit": {
+        "version": 1,
+        "scene": "clinic",
+        "seed": 123456,
+        "cells": 247,
+        "walkable": 194,
+        "reachable": 194,
+        "routeLength": 11,
+        "routeCost": 10,
+        "violations": [],
+        "mode": "scene",
+        "meshes": 1224,
+        "triangles": 22844,
+        "drawCalls": 397,
+        "geometryViolations": []
+      }
+    },
+    {
+      "scene": "clinic",
+      "action": "select-cell",
+      "selected": "9,5"
+    },
+    {
+      "scene": "harbor",
+      "mode": "scene",
+      "view": "overview",
+      "ready": true,
+      "frames": 3,
+      "audit": {
+        "version": 1,
+        "scene": "harbor",
+        "seed": 90317,
+        "cells": 247,
+        "walkable": 194,
+        "reachable": 194,
+        "routeLength": 19,
+        "routeCost": 18,
+        "violations": [],
+        "mode": "scene",
+        "meshes": 1414,
+        "triangles": 25140,
+        "drawCalls": 395,
+        "geometryViolations": []
+      },
+      "canvas": {
+        "x": 21,
+        "y": 212.625,
+        "width": 1150,
+        "height": 723.59375,
+        "top": 212.625,
+        "right": 1171,
+        "bottom": 936.21875,
+        "left": 21
+      },
+      "labels": [
+        {
+          "name": "01  岸桥作业区",
+          "col": 10,
+          "row": 1,
+          "kind": "landmark",
+          "x": 728.4203917353277,
+          "y": 227.47038043568588,
+          "visible": true
+        },
+        {
+          "name": "02  登船舷梯",
+          "col": 14,
+          "row": 7,
+          "kind": "landmark",
+          "x": 677.9880497308612,
+          "y": 459.33086001996236,
+          "visible": true
+        },
+        {
+          "name": "03  货轮甲板",
+          "col": 17,
+          "row": 5,
+          "kind": "landmark",
+          "x": 787.7446618821286,
+          "y": 458.801536037685,
+          "visible": true
+        },
+        {
+          "name": "甲板接应",
+          "col": 17,
+          "row": 3,
+          "kind": "objective",
+          "x": 836.938284767001,
+          "y": 413.63894716517507,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "scene": "harbor",
+      "mode": "tactical",
+      "view": "overview",
+      "audit": {
+        "version": 1,
+        "scene": "harbor",
+        "seed": 90317,
+        "cells": 247,
+        "walkable": 194,
+        "reachable": 194,
+        "routeLength": 19,
+        "routeCost": 18,
+        "violations": [],
+        "mode": "tactical",
+        "meshes": 1414,
+        "triangles": 25140,
+        "drawCalls": 1105,
+        "geometryViolations": []
+      }
+    },
+    {
+      "scene": "harbor",
+      "mode": "tactical",
+      "view": "tactical",
+      "audit": {
+        "version": 1,
+        "scene": "harbor",
+        "seed": 90317,
+        "cells": 247,
+        "walkable": 194,
+        "reachable": 194,
+        "routeLength": 19,
+        "routeCost": 18,
+        "violations": [],
+        "mode": "tactical",
+        "meshes": 1414,
+        "triangles": 25140,
+        "drawCalls": 1105,
+        "geometryViolations": []
+      },
+      "labels": [
+        {
+          "name": "01  岸桥作业区",
+          "col": 10,
+          "row": 1,
+          "kind": "landmark",
+          "x": 608.5972658227848,
+          "y": 151.51815488110486,
+          "visible": true
+        },
+        {
+          "name": "02  登船舷梯",
+          "col": 14,
+          "row": 7,
+          "kind": "landmark",
+          "x": 742.9863291139241,
+          "y": 389.24782664402017,
+          "visible": true
+        },
+        {
+          "name": "03  货轮甲板",
+          "col": 17,
+          "row": 5,
+          "kind": "landmark",
+          "x": 843.7781265822784,
+          "y": 328.87558698604,
+          "visible": true
+        },
+        {
+          "name": "甲板接应",
+          "col": 17,
+          "row": 3,
+          "kind": "objective",
+          "x": 843.7781265822784,
+          "y": 251.1735266473807,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "scene": "harbor",
+      "mode": "tactical",
+      "view": "tactical",
+      "audit": {
+        "version": 1,
+        "scene": "harbor",
+        "seed": 90317,
+        "cells": 247,
+        "walkable": 194,
+        "reachable": 194,
+        "routeLength": 19,
+        "routeCost": 18,
+        "violations": [],
+        "mode": "tactical",
+        "meshes": 1414,
+        "triangles": 25140,
+        "drawCalls": 1004,
+        "geometryViolations": []
+      },
+      "labels": [
+        {
+          "name": "01  岸桥作业区",
+          "col": 10,
+          "row": 1,
+          "kind": "landmark",
+          "x": 685.5194254085271,
+          "y": -24.397159914175962,
+          "visible": false
+        },
+        {
+          "name": "02  登船舷梯",
+          "col": 14,
+          "row": 7,
+          "kind": "landmark",
+          "x": 558.5704925308228,
+          "y": 350.3397978235931,
+          "visible": true
+        },
+        {
+          "name": "03  货轮甲板",
+          "col": 17,
+          "row": 5,
+          "kind": "landmark",
+          "x": 752.3592370041639,
+          "y": 350.4251899220933,
+          "visible": true
+        },
+        {
+          "name": "甲板接应",
+          "col": 17,
+          "row": 3,
+          "kind": "objective",
+          "x": 848.6927183813702,
+          "y": 283.84337571835414,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "scene": "harbor",
+      "action": "regenerate",
+      "ready": true,
+      "seed": 123456,
+      "audit": {
+        "version": 1,
+        "scene": "harbor",
+        "seed": 123456,
+        "cells": 247,
+        "walkable": 194,
+        "reachable": 194,
+        "routeLength": 19,
+        "routeCost": 18,
+        "violations": [],
+        "mode": "scene",
+        "meshes": 1414,
+        "triangles": 25140,
+        "drawCalls": 395,
+        "geometryViolations": []
+      }
+    },
+    {
+      "scene": "harbor",
+      "action": "select-cell",
+      "selected": "9,5"
+    },
+    {
+      "scene": "salt",
+      "mode": "scene",
+      "view": "overview",
+      "ready": true,
+      "frames": 3,
+      "audit": {
+        "version": 1,
+        "scene": "salt",
+        "seed": 70329,
+        "cells": 247,
+        "walkable": 199,
+        "reachable": 199,
+        "routeLength": 12,
+        "routeCost": 11,
+        "violations": [],
+        "mode": "scene",
+        "meshes": 1122,
+        "triangles": 22896,
+        "drawCalls": 391,
+        "geometryViolations": []
+      },
+      "canvas": {
+        "x": 21,
+        "y": 212.625,
+        "width": 1150,
+        "height": 723.59375,
+        "top": 212.625,
+        "right": 1171,
+        "bottom": 936.21875,
+        "left": 21
+      },
+      "labels": [
+        {
+          "name": "01  七号中继站",
+          "col": 10,
+          "row": 2,
+          "kind": "landmark",
+          "x": 695.5889483292434,
+          "y": 218.05934787957372,
+          "visible": true
+        },
+        {
+          "name": "02  卤水池",
+          "col": 4,
+          "row": 4,
+          "kind": "landmark",
+          "x": 495.5644492886231,
+          "y": 196.91533648037182,
+          "visible": true
+        },
+        {
+          "name": "03  盐脊台阶",
+          "col": 9,
+          "row": 7,
+          "kind": "landmark",
+          "x": 547.1537664396362,
+          "y": 382.5095460305529,
+          "visible": true
+        },
+        {
+          "name": "信号接收区",
+          "col": 10,
+          "row": 4,
+          "kind": "objective",
+          "x": 651.0349746326614,
+          "y": 310.0260220441677,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "scene": "salt",
+      "mode": "tactical",
+      "view": "overview",
+      "audit": {
+        "version": 1,
+        "scene": "salt",
+        "seed": 70329,
+        "cells": 247,
+        "walkable": 199,
+        "reachable": 199,
+        "routeLength": 12,
+        "routeCost": 11,
+        "violations": [],
+        "mode": "tactical",
+        "meshes": 1122,
+        "triangles": 22896,
+        "drawCalls": 1071,
+        "geometryViolations": []
+      }
+    },
+    {
+      "scene": "salt",
+      "mode": "tactical",
+      "view": "tactical",
+      "audit": {
+        "version": 1,
+        "scene": "salt",
+        "seed": 70329,
+        "cells": 247,
+        "walkable": 199,
+        "reachable": 199,
+        "routeLength": 12,
+        "routeCost": 11,
+        "violations": [],
+        "mode": "tactical",
+        "meshes": 1122,
+        "triangles": 22896,
+        "drawCalls": 1071,
+        "geometryViolations": []
+      },
+      "labels": [
+        {
+          "name": "01  七号中继站",
+          "col": 10,
+          "row": 2,
+          "kind": "landmark",
+          "x": 608.5972658227848,
+          "y": 187.7333632227412,
+          "visible": true
+        },
+        {
+          "name": "02  卤水池",
+          "col": 4,
+          "row": 4,
+          "kind": "landmark",
+          "x": 407.0136708860759,
+          "y": 267.89840461350735,
+          "visible": true
+        },
+        {
+          "name": "03  盐脊台阶",
+          "col": 9,
+          "row": 7,
+          "kind": "landmark",
+          "x": 575,
+          "y": 408.17642449887387,
+          "visible": true
+        },
+        {
+          "name": "信号接收区",
+          "col": 10,
+          "row": 4,
+          "kind": "objective",
+          "x": 608.5972658227848,
+          "y": 271.70090167640916,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "scene": "salt",
+      "mode": "tactical",
+      "view": "tactical",
+      "audit": {
+        "version": 1,
+        "scene": "salt",
+        "seed": 70329,
+        "cells": 247,
+        "walkable": 199,
+        "reachable": 199,
+        "routeLength": 12,
+        "routeCost": 11,
+        "violations": [],
+        "mode": "tactical",
+        "meshes": 1122,
+        "triangles": 22896,
+        "drawCalls": 1001,
+        "geometryViolations": []
+      },
+      "labels": [
+        {
+          "name": "01  七号中继站",
+          "col": 10,
+          "row": 2,
+          "kind": "landmark",
+          "x": 618.5156171911042,
+          "y": 188.6830296505775,
+          "visible": true
+        },
+        {
+          "name": "02  卤水池",
+          "col": 4,
+          "row": 4,
+          "kind": "landmark",
+          "x": 244.93085593515187,
+          "y": 239.9604845546115,
+          "visible": true
+        },
+        {
+          "name": "03  盐脊台阶",
+          "col": 9,
+          "row": 7,
+          "kind": "landmark",
+          "x": 443.83614590475946,
+          "y": 517.6908758413823,
+          "visible": true
+        },
+        {
+          "name": "信号接收区",
+          "col": 10,
+          "row": 4,
+          "kind": "objective",
+          "x": 574.9999999999999,
+          "y": 368.3084958130959,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "scene": "salt",
+      "action": "regenerate",
+      "ready": true,
+      "seed": 123456,
+      "audit": {
+        "version": 1,
+        "scene": "salt",
+        "seed": 123456,
+        "cells": 247,
+        "walkable": 199,
+        "reachable": 199,
+        "routeLength": 12,
+        "routeCost": 11,
+        "violations": [],
+        "mode": "scene",
+        "meshes": 1122,
+        "triangles": 22896,
+        "drawCalls": 391,
+        "geometryViolations": []
+      }
+    },
+    {
+      "scene": "salt",
+      "action": "select-cell",
+      "selected": "9,6"
+    }
+  ],
+  "consoleErrors": [],
+  "pageErrors": []
+}
